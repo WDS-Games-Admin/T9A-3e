@@ -1,0 +1,374 @@
+[
+  {
+    "Id": "ong-armed_to_the_teeth",
+    "Name": "Armed to the Teeth",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-weapon_master\">Weapon Master</link></u> and its Armour value is <b>set</b> to 2.\n\nAt the start of each Round of Combat that the model is fighting, if the model is within 12\" of one or more friendly models that are equipped with a <u><link=\"rulebook-great_weapon\">Great Weapon</link></u>, <u><link=\"rulebook-paired_weapons\">Paired weapons</link></u>, and/or <u><link=\"rulebook-shield\">Shield</link></u>, the 'Giant' model part gains the corresponding equipment, with Duration: Round of Combat."
+  },
+  {
+    "Id": "ong-attack_gnasher",
+    "Name": "Attack Gnasher",
+    "Type": "Rule",
+    "Description": "The wielder gains 3 additional <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attacks</link></u>, whose Str is <b>always</b> 5 and AP is <b>always</b> 2."
+  },
+  {
+    "Id": "ong-beastie_whisperer",
+    "Name": "Beastie Whisperer",
+    "Type": "Rule",
+    "Description": "Immediately before choosing a unit to join using the <u><link=\"rulebook-hidden\">Hidden</link></u> rule, the model <b>may</b> gain a 'Beastie' mount without any upgrades for free.\nIf the model joins a unit with at least one Rank-and-File model with <u><link=\"ong-creepycrawlies\">Creepy-Crawlies</link></u>, its mount also gains <u><link=\"ong-creepycrawlies\">Creepy-Crawlies</link></u>."
+  },
+  {
+    "Id": "ong-beloved_mascot",
+    "Name": "Beloved Mascot",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-afflict\">Afflict (-3 Def)</link></u>."
+  },
+  {
+    "Id": "ong-big_wing",
+    "Name": "Big Wing",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-stomp_attack\">Stomp Attack (D3+1)</link></u> and its base size is changed to 75×100 mm."
+  },
+  {
+    "Id": "ong-born_in_fire",
+    "Name": "Born in Fire",
+    "Type": "Rule",
+    "Description": "During Combat Choices, Mokrog <b>may</b> gain <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>. Duration: Round of Combat."
+  },
+  {
+    "Id": "ong-bridge_troll",
+    "Name": "Bridge Troll",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-distracting\">Distracting</link></u> and <u><link=\"rulebook-strider\">Strider</link></u> (<u><link=\"rulebook-water_terrain\">Water Terrain</link></u>)."
+  },
+  {
+    "Id": "ong-brilliant_agitator",
+    "Name": "Brilliant Agitator",
+    "Type": "Rule",
+    "Description": "The Splendid Leader counts as a Goblin Demagogue for the purpose of <u><link=\"ong-war_cry\">War Cry!</link></u>"
+  },
+  {
+    "Id": "ong-brood_rivalry",
+    "Name": "Brood Rivalry",
+    "Type": "Rule",
+    "Description": "Melee.\nThe model part gains +1 Att while another friendly unit is <u><link=\"rulebook-engaged_in_combat\">Engaged in Combat</link></u>, anywhere on the Battlefield. \nOnly units containing a Rank-and-File model <b>can</b> benefit from this rule.\nNote: when Engaged in Combat, any non-Rank-and-File unit still counts as a unit Engaged in Combat for other units."
+  },
+  {
+    "Id": "ong-cave_troll",
+    "Name": "Cave Troll",
+    "Type": "Rule",
+    "Description": "The model's Armour is <b>set</b> to 3 and it gains <u><link=\"rulebook-strider\">Strider</link></u> (<u><link=\"rulebook-ruins\">Ruins</link></u>)."
+  },
+  {
+    "Id": "ong-chosen_warlord",
+    "Name": "Chosen Warlord",
+    "Type": "Rule",
+    "Description": "Mokrog counts as an Orc Warlord for the purpose of <u><link=\"ong-war_cry\">War Cry!</link></u>"
+  },
+  {
+    "Id": "ong-creepers",
+    "Name": "Creepers",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u>, <u><link=\"rulebook-light_troops\">Light Troops</link></u>, <u><link=\"rulebook-scout\">Scout</link></u>, <u><link=\"rulebook-skirmisher\">Skirmisher</link></u>, and <u><link=\"rulebook-strider\">Strider</link></u>."
+  },
+  {
+    "Id": "ong-creepycrawlies",
+    "Name": "Creepy-Crawlies",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-ghost_step\">Ghost Step</link></u>, and model parts with <i>Mount</i> gain <u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>."
+  },
+  {
+    "Id": "ong-crude_weapons",
+    "Name": "Crude Weapons",
+    "Type": "Rule",
+    "Description": "Melee.\nThe model can <b>never</b> benefit from <u><link=\"rulebook-parry\">Parry</link></u>.\nAfter the First Round of Combat, all of the model's Melee Weapons parts count as 'Hand Weapon' for all rules purposes, with Duration: End of Combat."
+  },
+  {
+    "Id": "ong-darrmu",
+    "Name": "Darrmu",
+    "Type": "Rule",
+    "Description": "If the General is a <u>Darrmu</u>, apply the following changes to Army List creation:\n\n• Max. 10% of the Army Points may be spent on units entirely with <i>Orc</i>.\n\n• The Rarity and Duplication Limits ‘Max. X items/army’ (i.e. ‘max. X units/army’, ‘max. X models/army’, and ‘max. X/army’) in the unit profiles of certain units entirely with <i>Goblin</i> are modified, as indicated by ‘D X’.\nFor example, Uncommon (D Regular) means that if the <u><link=\"rulebook-general\">General</link></u> is a <u>Darrmu</u>, the Rarity becomes Regular, whereas ‘max. 1 (D 2) units/army’ means that if the General is a <u>Darrmu</u>, the Duplication Limit becomes 'max. 2 units/army'"
+  },
+  {
+    "Id": "ong-dashers",
+    "Name": "Dashers",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-fly\">Fly</link></u>, <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u>, <u><link=\"rulebook-light_troops\">Light Troops</link></u>, and <u><link=\"rulebook-skirmisher\">Skirmisher</link></u>."
+  },
+  {
+    "Id": "ong-force_of_destruction",
+    "Name": "Force of Destruction",
+    "Type": "Rule",
+    "Description": "Melee.\nCharges cannot be declared against the model with <u>Force of Destruction</u>. This model is ignored by other units and ignores them for the purpose of <u><link=\"rulebook-unit_spacing\">Unit Spacing</link></u>. It may come into contact and move through other units, and other units may come into contact and move through it (excluding <u><link=\"rulebook-ambush\">Ambush</link></u>).\nWhen model with <u>Force of Destruction</u> comes into contact with another unit, the other unit immediately suffers X hits with the model’s Strength and Armour Penetration, and the model with <u>Force of Destruction</u> is immediately removed as a casualty.\nIf several units come into contact simultaneously the model with Force of Destruction chooses which unit suffers the hits.\nIf the model was removed due to another unit moving into contact with it, that unit suffers an additional D6 hits. Health Point losses caused by <u>Force of Destruction</u> in the Charge Phase do not cause <u><link=\"rulebook-panic_tests\">Panic Test</link></u>."
+  },
+  {
+    "Id": "ong-forest_troll",
+    "Name": "Forest Troll",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-magic_resistance\">Magic Resistance (3)</link></u> and <u><link=\"rulebook-strider\">Strider</link></u> (<u><link=\"rulebook-forest\">Forest</link></u>)."
+  },
+  {
+    "Id": "ong-giant_see_giant_do",
+    "Name": "Giant See, Giant Do (OnG)",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-unruly\">Unruly</link></u> and <i>Orc</i>. In addition, the 'Giant' model part gains <u><link=\"rulebook-brood_rivalry\">Brood Rivalry</link></u>."
+  },
+  {
+    "Id": "ong-git_launcher",
+    "Name": "Git Launcher",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 48\", Shots 1, Str -, AP -, <u><link=\"rulebook-artillery\">Artillery</link></u>\n\nA unit hit by a <u>Git Launcher</u> suffers 2D6 hits with Str 4 and AP 2.\nOn a to-hit roll of '6', you <b>may</b> instead place a Mad Git within 3\" of the target and more than 1\" away from any <u><link=\"rulebook-impassable_terrain\">Impassable Terrain</link></u> and from any other units, following the rules for <u><link=\"rulebook-summoned_units\">Summoned Units</link></u>."
+  },
+  {
+    "Id": "ong-gnasher_bait",
+    "Name": "Gnasher Bait",
+    "Type": "Rule",
+    "Description": "One use only Duration: End of Turn.\nFriendly Gnashers units within 18\" gain <u><link=\"rulebook-frenzy\">Frenzy</link></u>, and their Charge Range rolls are <b>Maximised</b>.\nModel parts with ‘Gnasher’ gain <u><link=\"rulebook-fury\">Fury</link></u>."
+  },
+  {
+    "Id": "ong-gnasher_dashers",
+    "Name": "Gnasher Dashers",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-fly\">Fly</link></u>, <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u>, <u><link=\"rulebook-light_troops\">Light Troops</link></u>, <u><link=\"rulebook-skirmisher\">Skirmisher</link></u>, and <u><link=\"rulebook-extra_support\">Extra Support (2)</link></u>."
+  },
+  {
+    "Id": "ong-goblin_cunning",
+    "Name": "Goblin Cunning",
+    "Type": "Rule",
+    "Description": "Immediately before taking any <u><link=\"rulebook-courage_tests\">Courage Test</link></u>, that is not automatically passed, any unit consisting entirely of models with Goblin Cunning may choose to fail the <u><link=\"rulebook-courage_tests\">Courage Test</link></u> instead of rolling for it."
+  },
+  {
+    "Id": "ong-goblin_gardens",
+    "Name": "Goblin Gardens",
+    "Type": "Rule",
+    "Description": "Duration: Permanent.\nDuring Pre-game Selections, you may choose any Terrain ('X') from: <u><link=\"rulebook-fields\">Field</link></u>, <u><link=\"rulebook-forests\">Forest</link></u>, <u><link=\"rulebook-ruins\">Ruins</link></u>, or <u><link=\"rulebook-water_terrain\">Water Terrain</link></u>.\nAll Terrain Features following the rules for 'X' are treated as <u><link=\"rulebook-dangerous_terrain\">Dangerous Terrain (6+)</link></u> instead of any other instance of Dangerous Terrain.\nIn addition, friendly models with <i>Goblin</i> gain <u><link=\"rulebook-strider\">Strider (X)</link></u>."
+  },
+  {
+    "Id": "ong-goga_cauldron",
+    "Name": "Goga Cauldron",
+    "Type": "Rule",
+    "Description": "One use only.\nMay be activated at the start of any phase, or during Combat Choices: the bearer’s unit gains <u><link=\"rulebook-dying_blow\">Dying Blow</link></u>, <u><link=\"rulebook-fearless\">Fearless</link></u>, and <u><link=\"rulebook-unstable\">Unstable</link></u>, with Duration: End of Turn."
+  },
+  {
+    "Id": "ong-green_tide",
+    "Name": "Green Tide",
+    "Type": "Rule",
+    "Description": "To-wound rolls of '1' with <u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u> from friendly units within 8\" <b>must</b> be rerolled."
+  },
+  {
+    "Id": "ong-green_tide_aura",
+    "Name": "Green Tide",
+    "Type": "Rule",
+    "Description": "/subsection{green_tide}"
+  },
+  {
+    "Id": "ong-guile_and_fury",
+    "Name": "Guile and Fury",
+    "Type": "Rule",
+    "Description": "Can be cast in one of two versions:\nAugment:\n\tCannot be cast by a Goblin.\n\tThe target gains +1 to hit, and its Charge Range, Flee Distance, and Pursuit Distance are increased by 1\".\n\nHex:\n\tCannot be cast by an Orc.\nThe target suffers -1 to hit, and its Charge Range, Flee Distance, and Pursuit Distance are reduced by 1\"."
+  },
+  {
+    "Id": "ong-headbashers",
+    "Name": "Headbashers",
+    "Type": "Rule",
+    "Description": "Units containing <u>Headbashers</u> gain <u><link=\"rulebook-bodyguard\">Bodyguard</link></u> (<u><link=\"ong-tribe_leader\">Tribe Leader</link></u>), and Rank-and-File model parts with <i>Orc</i> in the unit gain <u><link=\"rulebook-lethal_stike\">Lethal Strike</link></u>.\nAdditionally, units entirely with Headbashers that count towards 'Core' count towards 'Special' instead."
+  },
+  {
+    "Id": "ong-headhunter",
+    "Name": "Headhunter",
+    "Type": "Rule",
+    "Description": "The model part with <i>Goblin</i> gains <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>, <u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u> (Melee and Shooting), and gains <u><link=\"rulebook-throwing_weapons\">Throwing Weapons</link></u> (4+) with Shots 3."
+  },
+  {
+    "Id": "ong-higher_standards",
+    "Name": "Higher Standards",
+    "Type": "Rule",
+    "Description": "Rank and File units containing <i>Troll</i> in an Army List containing Lerrgog are upgraded with a <u><link=\"rulebook-standard_bearer\">Standard Bearer</link></u>. Duration: Permanent. This affects <u><link=\"rulebook-battle_preparations\">Battle Preparations</link></u>."
+  },
+  {
+    "Id": "ong-huntsman_spider",
+    "Name": "Huntsman Spider",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"ong-creepycrawlies\">Creepy-Crawlies</link></u>, and its base size is changed to 50×50 mm."
+  },
+  {
+    "Id": "ong-immense_bulk",
+    "Name": "Immense Bulk",
+    "Type": "Rule",
+    "Description": "HP <b>set</b> to 8, its base size is changed to 100×150 mm, and the number of 'Rider' model parts is <b>set</b> to 8."
+  },
+  {
+    "Id": "ong-ironmaul_limb",
+    "Name": "Ironmaul Limb",
+    "Type": "Rule",
+    "Description": "Each time <u><link=\"ong-troll_toll\">Troll Toll</link></u>’s effect is triggered, Lerrgog performs two <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attacks</link></u> instead of a single one."
+  },
+  {
+    "Id": "ong-mauler",
+    "Name": "Mauler",
+    "Type": "Rule",
+    "Description": "The model part with <i>Goblin</i> gains <u><link=\"rulebook-fury\">Fury</link></u>, <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u>), and gains a <u><link=\"rulebook-great_weapon\">Great Weapon</link></u>."
+  },
+  {
+    "Id": "ong-monster_munch",
+    "Name": "Monster Munch",
+    "Type": "Rule",
+    "Description": "The bearer can cast <u><link=\"rulebook-totemic_summon\">Totemic Summon</link></u> (Shamanism) as a <u><link=\"rulebook-bound_spell\">Bound Spell</link></u> (6+)."
+  },
+  {
+    "Id": "ong-moon_shrooms",
+    "Name": "Moon Shrooms",
+    "Type": "Rule",
+    "Description": "One use only. Duration: End of Turn.\nCannot be activated at the same turn as <u><link=\"ong-war_cry\">War Cry!</link></u>\nThe bearer's unit gains the effects of War Cry! as if the <u><link=\"rulebook-general\">General</link></u> had used it this turn."
+  },
+  {
+    "Id": "ong-netter",
+    "Name": "Netter",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-afflict\">Afflict (-3 Off)</link></u>"
+  },
+  {
+    "Id": "ong-omen_of_the_apocalypse",
+    "Name": "Omen of the Apocalypse",
+    "Type": "Rule",
+    "Description": "+X Att, +X Str, and +X AP.\n'X' is equal to the number of friendly units containing <i>Orc</i> that are <u><link=\"rulebook-engaged_in_combat\">Engaged in Combat</link></u> anywhere on the Battlefield, up to a maximum of +3."
+  },
+  {
+    "Id": "ong-omen_of_the_apocalypse_aura",
+    "Name": "Omen of the Apocalypse",
+    "Type": "Rule",
+    "Description": "/subsection{omen_of_the_apocalypse}"
+  },
+  {
+    "Id": "ong-orc_horde",
+    "Name": "Orc Horde",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-fearless\">Fearless</link></u>.\nUnits entirely with <i>Orc</i> do not cause <u><link=\"rulebook-panic_tests\">Panic Test</link></u> on units entirely with <i>Orc</i> when making <u><link=\"rulebook-flee_move\">Flee Moves</link></u> through them."
+  },
+  {
+    "Id": "ong-pan_of_protection_pinchin",
+    "Name": "Pan of Protection Pinchin'",
+    "Type": "Rule",
+    "Description": "When successfully wounded, the wearer may choose to use the attacker's Armour value and/or its Special Save:\n\n• Use the total Armour value that the attacking model would have against the attack that inflicted the wound (including conditional application, modifiers, etc..).\nIf so, the wearer cannot use its own Armour value (including any modifiers), if available.\n\n• Use the Special Save that the attacking model would have against the attack that inflicted the wound (including conditional application, modifiers, etc..).\nIf so, the wearer cannot use its own Special Save (including any modifiers), if available."
+  },
+  {
+    "Id": "ong-poisoned_spear",
+    "Name": "Poisoned Spear",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-spear\">Spear</link></u>. <u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>."
+  },
+  {
+    "Id": "ong-scarred_carapace",
+    "Name": "Scarred Carapace",
+    "Type": "Rule",
+    "Description": "+2 Arm."
+  },
+  {
+    "Id": "ong-skewerer",
+    "Name": "Skewerer",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 48\", Shots 1, Str 3, AP 10, <u><link=\"rulebook-area_attack\">Area Attack (1×5)</link></u>, <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (Str 6, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3)</link></u>)\n\nThe model's base size is changed to 60×60 mm."
+  },
+  {
+    "Id": "ong-skull_fetish",
+    "Name": "Skull Fetish",
+    "Type": "Rule",
+    "Description": "During the 'Siphon the Veil' step of your Magic Phase, the wearer may gain Channel (D3), with Duration: One Phase. If a '3' is rolled for this, all units within 6\" of the wearer, suffer the 'Witchfire' Miscast effect, as if 5 dice had been used."
+  },
+  {
+    "Id": "ong-slithering_frame",
+    "Name": "Slithering Frame",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-regeneration\">Regeneration (5+)</link></u>, <u><link=\"rulebook-random_movement\">Random Movement (3D6\")</link></u>."
+  },
+  {
+    "Id": "ong-spies",
+    "Name": "Spies",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-light_troops\">Light Troops</link></u> and <u><link=\"rulebook-vanguard\">Vanguard</link></u>."
+  },
+  {
+    "Id": "ong-splatterer",
+    "Name": "Splatterer",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 48\", Shots 1, Str 7, AP 3, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"rulebook-area_attack\">Area Attack (2×2)</link></u>, <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (<u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2)</link></u>)"
+  },
+  {
+    "Id": "ong-still_kickin",
+    "Name": "Still Kickin",
+    "Type": "Rule",
+    "Description": "At the beginning of any Player Turn when the Splendid Leader is not on the Battlefield (i.e. because he has been removed as a casualty), you can <u><link=\"summon\">Summon</link></u> a new Splendid Leader using the <u><link=\"rulebook-hidden\">Hidden</link></u> rule, with the following exceptions: you can select whether the new Splendid Leader will be mounted on a Beastie, the Splendid Palanquin or a Beastie Chariot before choosing the unit he appears in.\nIf the Splendid Palanquin is selected, ignore the Base Size limitation and select six Rank-and-File models in the unit to be joined instead of a single model. After choosing an eligible unit, remove the six Rank-and-File models so that the Splendid Leader is placed in the Front Rank, where the removed models were positioned."
+  },
+  {
+    "Id": "ong-surprise",
+    "Name": "Surprise",
+    "Type": "Rule",
+    "Description": "The model cannot be deployed normally.\nInstead, at the start of any Player Turn, the owner <b>may</b> choose a friendly non-<u><link=\"rulebook-shaken\">Shaken</link></u> Unengaged unit of Goblin Rabble or Gogtuk Neophytes. Any unit can be chosen up to three times per Player Turn: deploy the model with <b>Surprise</b> within 3\" of the chosen unit and more than 1\" away from any <u><link=\"rulebook-impassabl_terrain\">Impassable Terrain</link></u> and away from other units.\nIf the model is not deployed by the end of Game Turn 4, it is removed as a casualty."
+  },
+  {
+    "Id": "ong-symbol_of_the_warborn_alliance",
+    "Name": "Symbol of the Warborn Alliance",
+    "Type": "Rule",
+    "Description": "The model can cast <u><link=\"guile_and_fury\">Guile and Fury</link></u> (Hereditary Spell) as a <u><link=\"rulebook-bound_spell\">Bound Spell</link></u> (4+). Each time the model attempts to cast this Bound Spell, the owner must decide which of the two versions to cast:\n\n• Augment: cannot be cast by a <i>Goblin</i>.\nThe target gains +1 to hit, and its Charge Range, Flee Distance, and Pursuit Distance are increased by 1\".\n\n• Hex: cannot be cast by an <i>Orc</i>.\nThe target suffers -1 to hit, and its Charge Range, Flee Distance, and Pursuit Distance are reduced by 1\"."
+  },
+  {
+    "Id": "ong-tazreks_guard",
+    "Name": "Tazrek's Guard",
+    "Type": "Rule",
+    "Description": "The bearer’s model gains +1 HP and its Res is <b>set</b> to 6."
+  },
+  {
+    "Id": "ong-the_bigger_the_axe",
+    "Name": "The bigger the Axe…",
+    "Type": "Rule",
+    "Description": "Great Weapon.\nDuring Combat Choices, Mokrog <b>may</b> choose to gain either <u><link=\"rulebook-hatred\">Hatred</link></u> or <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2)</link></u>. Duration: Round of Combat."
+  },
+  {
+    "Id": "ong-the_only_king",
+    "Name": "The Only King",
+    "Type": "Rule",
+    "Description": "All models in the Only King's unit benefit from <u><link=\"rulebook-dying_blow\">Dying Blow</link></u>.\nIn addition, if The Only King is removed as a casualty, all friendly units lose <u><link=\"ong-brood_rivalry\">Brood Rivalry</link></u>.\nThis effect persists for the Duration of One Turn after Mokrog is removed as a casualty.\nThis is an exception to the rule 4.C of the “Attacks” chapter: “Losing the Last Health Point”."
+  },
+  {
+    "Id": "ong-tribe_leader",
+    "Name": "Tribe Leader",
+    "Type": "Rule",
+    "Description": "If the General is a <u>Tribe Leader</u>, apply the following changes to Army List creation:\n\n• Max. 10% of the Army Points may be spent on units entirely with <i>Goblin</i>.\n\n• The Rarity and Duplication Limits ‘Max. X items/army’ (i.e. ‘max. X units/army’, ‘max. X models/army’, and ‘max. X/army’) in the unit profiles of certain units entirely with <i>Orc</i> are modified, as indicated by ‘TL X’.\nFor example, Uncommon (TL Regular) means that if the <u><link=\"rulebook-general\">General</link></u> is a <u>Tribe Leader</u>, the Rarity becomes Regular, whereas ‘max. 1 (TL 2) units/army’ means that if the <u><link=\"rulebook-general\">General</link></u> is a <u>Tribe Leader</u>, the Duplication Limit becomes ‘max. 2 units/army.’"
+  },
+  {
+    "Id": "ong-troll_hide",
+    "Name": "Troll Hide",
+    "Type": "Rule",
+    "Description": "Mobility is <b>set</b> to 6\".\nThe model's base is changed to 40×40 mm, the model gains <i>Troll</i>, and its Height is <b>set</b> to 3.\nThe model's base size change cannot be ignored."
+  },
+  {
+    "Id": "ong-troll_toll",
+    "Name": "Troll Toll",
+    "Type": "Rule",
+    "Description": "Each time a model with <u>Troll Toll</u> fails a <u><link=\"rulebook-regeneration\">Regeneration Save</link></u> against an enemy <u><link=\"rulebook-melee_attack\">Melee Attack</link></u>, the model part with <u>Troll Toll</u>, may immediately perform a <u><link=\"rulebook-melee_attack\">Standard Melee Attack</link></u> towards the Health Pool of the model that caused the wound.\nThis attack is resolved at the end of the same Agility Step, before any casualties are removed, and does not count against the number of attacks the model with </u>Troll Toll</u> can make due to Restricted Attacks."
+  },
+  {
+    "Id": "ong-trolls_bellow",
+    "Name": "Troll’s Bellow",
+    "Type": "Rule",
+    "Description": "When you activate the <u><link=\"ong-war_cry\">War Cry!</link></u>, all friendly model parts with <i>Troll</i> gain <u><link=\"rulebook-fury\">Fury</link></u>. Duration: One Turn."
+  },
+  {
+    "Id": "ong-unprofessional_courtesy",
+    "Name": "Unprofessional Courtesy",
+    "Type": "Rule",
+    "Description": "Each unit can only be chosen up to three times per Player Turn for the deployment of models with <u><link=\"rulebook-hidden\">Hidden</link></u>, <u><link=\"ong-surprise\">Surprise</link></u>"
+  },
+  {
+    "Id": "ong-war_cry",
+    "Name": "War Cry!",
+    "Type": "Rule",
+    "Description": "One use only.\nMay be activated at the start of any friendly Player Turn, provided the <u><link=\"rulebook-general\">General</link></u> is on the Battlefield and not <u><link=\"rulebook-shaken\">Shaken</link></u>: apply the following effects, with Duration: One Turn.\n\n• Friendly units gain +1\" Charge Speed and +1\" Mobility.\n\n• If the General is a Goblin Demagogue or a Goblin Witch,  friendly units entirely with <i>Goblin</i> gain Light Troops, as long as they are not <u><link=\"rulebook-engaged_in_combat\">Engaged in Combat</link></u>.\n\n• If the General is an Orc Warlord or an Orc Shaman, friendly units entirely with <i>Orc</i> have their Charge Range rolls <b>Maximised</b>."
+  },
+  {
+    "Id": "ong-wicked_horns",
+    "Name": "Wicked Horns",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-frenzy\">Frenzy</link></u>, <u><link=\"rulebook-impact_hits\">Impact Hits (D6)</link></u>, and <u><link=\"rulebook-unruly\">Unruly</link></u>."
+  }
+]

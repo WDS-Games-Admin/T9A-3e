@@ -1,0 +1,332 @@
+[
+  {
+    "Id": "id-airborne_legends",
+    "Name": "Airborne Legends",
+    "Type": "Rule",
+    "Description": "All models with Fly share a common Max. 2 models/army restriction."
+  },
+  {
+    "Id": "id-banner_of_shamut",
+    "Name": "Banner of Shamut",
+    "Type": "Rule",
+    "Description": "Models in the bearer's unit gain +1 Off.\nIn addition, a unit containing a Banner of Shamut adds +1 to the Combat Score of its side."
+  },
+  {
+    "Id": "id-banner_of_the_twicebranded",
+    "Name": "Banner of the Twice-Branded",
+    "Type": "Rule",
+    "Description": "Models in the bearer's unit gain <u><link=\"rulebook-shoot_in_extra_rank\">Shoot in Extra Rank</link></u>."
+  },
+  {
+    "Id": "id-blaze_of_protection",
+    "Name": "Blaze of Protection",
+    "Type": "Rule",
+    "Description": "The bearer’s Armour value is <b>set</b> to 6.\nAt the end of Agility Step 0, each enemy model in contact with the bearer’s model that could have allocated attacks towards it, but chose not to, suffers 1 hit with Str 4, AP 0, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, and <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>."
+  },
+  {
+    "Id": "id-blivet_lance",
+    "Name": "Blivet Lance",
+    "Type": "Rule",
+    "Description": "Lance. <u><link=\"rulebook-devastating_charge\">Devastating Charge (+5 Agi)</link></u>.\nAttacks with the <u>Blivet Lance</u> ignore negative modifiers to to-hit rolls."
+  },
+  {
+    "Id": "id-blunderbuss",
+    "Name": "Blunderbuss",
+    "Type": "Rule",
+    "Description": "Aim 5+, Range 12\", Shots 1, Str 5, AP 3, <u><link=\"rulebook-accurate\">Accurate</link></u>, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>, <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>"
+  },
+  {
+    "Id": "id-bound_or_broken_effect",
+    "Name": "Bound or Broken",
+    "Type": "Rule",
+    "Description": "/subsection{bound_or_broken}"
+  },
+  {
+    "Id": "id-breath_of_the_brass_bull",
+    "Name": "Breath of the Brass Bull",
+    "Type": "Rule",
+    "Description": "The bearer's model gains +1 HP and <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-grind_attack\">Grind Attack</link></u> (X, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, <u><link=\"rulebook-toxic_attacks\">Toxic Attacks</link></u>)).\n'X' is equal to the number of models in contact with the bearer's unit's Front Facing."
+  },
+  {
+    "Id": "id-burning_armour",
+    "Name": "Burning Armour",
+    "Type": "Rule",
+    "Description": "Each time a <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attack</link></u> allocated against Ibat-Sokavum results in a to-hit roll of '1', the attacking model’s Health Pool suffers a hit with Str 4, AP 0, <u><link=\"rulebook-automatic_hits\">Automatic Hits</link></u> and <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>."
+  },
+  {
+    "Id": "id-chained_together",
+    "Name": "Chained Together",
+    "Type": "Rule",
+    "Description": "The model's unit may <b>never</b> voluntarily change its number of files.\nAfter performing a March Move, the unit loses 1D6 HP."
+  },
+  {
+    "Id": "id-curse_of_nezibkesh",
+    "Name": "Curse of Nezibkesh",
+    "Type": "Rule",
+    "Description": "The target gains <u><link=\"id-incendiary\">Incendiary</link></u>, and suffers -1 Def and -1 Off.\nIn addition, for as long as the target contains an <u><link=\"id-incendiary\">Incendiary</link></u> Marker, it suffers an additional -1 Def and -1 Off."
+  },
+  {
+    "Id": "id-defy_death",
+    "Name": "Defy Death",
+    "Type": "Rule",
+    "Description": "Melee attacks against the model can <b>never</b> wound on better than 4+."
+  },
+  {
+    "Id": "id-eye_of_the_bull",
+    "Name": "Eye of the Bull",
+    "Type": "Rule",
+    "Description": "Affects both Shooting and Standard Melee Attacks.\nAttack Value is <b>always</b> 1, Strength is <b>always</b> 5, and Armour Penetration is <b>always</b> 10.\n<u><link=\"rulebook-automatic_hits\">Automatic Hits</link></u> and <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2, Melee)</link></u>."
+  },
+  {
+    "Id": "id-firing_platform",
+    "Name": "Firing Platform",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-shooting_attacks\">Shooting Attacks</link></u> against the model's unit are all resolved against the Infernal Bastion.\nIn addition, as long as the unit has at least one <u><link=\"rulebook-proper_ranks\">Proper Rank</link></u>, apply the following to all models in the Infernal Bastion’s unit when they are shooting or casting spells:\n\n• <b>May</b> draw Line of Sight as if they were Height 5, and from any point of the Infernal Bastion’s Front Facing.\n• <b>May</b> measure their range from the Infernal Bastion.\n• A maximum of 20 models can shoot from the unit. They can shoot regardless of the rank they are positioned in."
+  },
+  {
+    "Id": "id-flame_of_the_east",
+    "Name": "Flame of the East",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u> and <u><link=\"id-volcanic_embrace\">Volcanic Embrace (D3+1)</link></u>."
+  },
+  {
+    "Id": "id-flames_of_vengeance",
+    "Name": "Flames of Vengeance",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-breath_attack\">Breath Attack</link></u> (Str 4, AP 1, <u><link=\"rulebook-divine_attacks\">Divine Attacks</link></u>, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>)"
+  },
+  {
+    "Id": "id-flintlock_axe",
+    "Name": "Flintlock Axe",
+    "Type": "Rule",
+    "Description": "Aim X+, Range 18\", Shots 1, Str 4, AP 2, Counts as <u><link=\"rulebook-halberd\">Halberd</link></u> when Engaged in Combat."
+  },
+  {
+    "Id": "id-full_steam_ahead",
+    "Name": "Full Steam Ahead!",
+    "Type": "Rule",
+    "Description": "The model cannot choose to <u><link=\"rulebook-pursue_moves\">Pursue</link></u>, unless it is its First Round of Combat and it is Charging. In that case it <b>must</b> <u><link=\"rulebook-pursue_moves\">Pursue</link></u> (including Overrun)."
+  },
+  {
+    "Id": "id-giant_see_giant_do",
+    "Name": "Giant See, Giant Do (ID)",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"id-infernal_armour\">Infernal Armour</link></u>, <u><link=\"rulebook-commanding_presence\">Commanding Presence</link></u> (12\", <u><link=\"rulebook-insignificant\">Insignificant</link></u>), <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-stubborn\">Stubborn</link></u>)."
+  },
+  {
+    "Id": "id-golden_idol_of_shamut",
+    "Name": "Golden Idol of Shamut",
+    "Type": "Rule",
+    "Description": "The bearer can cast <u><link=\"rulebook-flaming_swords\">Flaming Swords</link></u> (Pyromancy) as a <u><link=\"rulebook-bound_spell\">Bound Spell</link></u> (4+).\nIn addition, if the bearer’s model is Height 1, its Charge Speed is <b>set</b> to 4\", its Mobility is <b>set</b> to 6\", and it gains <u><link=\"rulebook-ghost_step\">Ghost Step</link></u>."
+  },
+  {
+    "Id": "id-helm_of_kadim_command",
+    "Name": "Helm of Kadim Command",
+    "Type": "Rule",
+    "Description": "Model parts with <i>Kadim</i> in friendly units within 12″ of Ibat-Sokavum gain <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u> (against <u><link=\"rulebook-weakness\">Weakness</link></u> (<u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>)))."
+  },
+  {
+    "Id": "id-higher_calibre",
+    "Name": "Higher Calibre",
+    "Type": "Rule",
+    "Description": "The Range of the model's Shooting Weapon is doubled.\nEnemy units hit by the weapon suffer -1\" Cha and -1\" Mob, both to a minimum of 3\", with Duration: One Turn."
+  },
+  {
+    "Id": "id-incendiary",
+    "Name": "Incendiary",
+    "Type": "Rule",
+    "Description": "Cummulative.\n\nGive one <u>Incendiary</u> Marker to the unit, with Duration: Permanent.\nA unit containing with one or more <b>Incendiary</b> Markers gains <u><link=\"rulebook-weakness\">Weakness</link></u> (<u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>).\nRemove one <u><link=\"id-incendiary\">Incendiary</link></u> Marker:\n\n• Immediately when the unit suffers one or more wounds (before saves are performed) from Ranged Attacks with <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>.\n• At the end of a Round of Combat in which the unit suffers one or more wounds (before saves are performed) from <u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u> with <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>.\n\nA Character leaving a unit affected by one or more Incendiary Markers is no longer affected, unless the Character was a single model unit when it gained Incendiary Markers: in that case, the Character keeps those Incendiary Markers."
+  },
+  {
+    "Id": "id-infernal_armour",
+    "Name": "Infernal Armour",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-resistance\">Resistance</link></u> (<u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>)."
+  },
+  {
+    "Id": "id-infernal_lash",
+    "Name": "Infernal Lash",
+    "Type": "Rule",
+    "Description": "+2 Agi.\nOnce per Melee Phase, during Combat Choices in a Combat within 6\" of the wielder, you <b>may</b> activate the following ability:\nSelect a single friendly unit within 6\" of the wielder (which can be the wielder itself).\nThe selected unit gains <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u> and <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, with Duration: One Phase."
+  },
+  {
+    "Id": "id-infernal_weapon",
+    "Name": "Infernal Weapon",
+    "Type": "Rule",
+    "Description": "+1 Str, +1 AP."
+  },
+  {
+    "Id": "id-kadim_binding",
+    "Name": "Kadim Binding",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-aegis\">Aegis</link></u> (+1, against <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, max. 3+) and <u><link=\"rulebook-handandahalf\">Hand-and-a-Half</link></u>."
+  },
+  {
+    "Id": "id-keys_to_the_citadel",
+    "Name": "Keys to the Citadel",
+    "Type": "Rule",
+    "Description": "The model <b>must</b> buy Weapon Enchantments for two of its mundane weapons.\nThe Point Cost of one of the Weapon Enchantments (the cheapest if applicable) is halved, rounding fractions up."
+  },
+  {
+    "Id": "id-lugars_dice",
+    "Name": "Lugar's Dice",
+    "Type": "Rule",
+    "Description": "A single model part of the bearer's model can reroll a single failed to-hit, to-wound, or Armour Save roll per Player Turn.\nThis cannot be used for <u><link=\"rulebook-crush_attack\">Crush Attack</link></u>."
+  },
+  {
+    "Id": "id-mask_of_ages",
+    "Name": "Mask of Ages",
+    "Type": "Rule",
+    "Description": "The wearer gains <u><link=\"rulebook-aegis\">Aegis</link></u> (5+, against <u><link=\"rulebook-grind_attack\">Grind Attack</link></u>, <u><link=\"rulebook-impact_hits\">Impact Hits</link></u>, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, <u><link=\"rulebook-stomp_attack\">Stomp Attacks</link></u>), <u><link=\"rulebook-terror\">Terror</link></u> and <u><link=\"rulebook-hatred\">Hatred</link></u>."
+  },
+  {
+    "Id": "id-naphtha_thrower",
+    "Name": "Naphtha Thrower",
+    "Type": "Rule",
+    "Description": "Aim 2+, Range 12\", Shots 1, Str 4, AP 1, <u><link=\"rulebook-accurate\">Accurate</link></u>, <u><link=\"rulebook-area_attack\">Area Attack (3×5)</link></u>, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>"
+  },
+  {
+    "Id": "id-oil_flasks",
+    "Name": "Oil Flasks",
+    "Type": "Rule",
+    "Description": "Attack Attribute – Melee, Shooting.\nAfter resolving all simultaneous attacks, any unit hit by at least one attack with <b>Oil Flasks</b> gains an <u><link=\"id-incendiary\">Incendiary</link></u> Marker."
+  },
+  {
+    "Id": "id-onyx_core",
+    "Name": "Onyx Core",
+    "Type": "Rule",
+    "Description": "Strength <b>always</b> 6. <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u> and <u><link=\"rulebook-multiple_wounds\">Multiple Wounds</link></u> (D3, towards <u><link=\"rulebook-weakness\">Weakness</link></u> (<u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>))."
+  },
+  {
+    "Id": "id-prophet_of_ashuruk",
+    "Name": "Prophet of Ashuruk",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-aegis\">Aegis</link></u>(4+), <u><link=\"rulebook-aegis\">Aegis</link></u> (3+, against <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>), and -3 Arm, and loses <i>Metal Armour</i> and <u><link=\"id-infernal_armour\">Infernal Armour</link></u>.\nThe model part gains <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u> and <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>."
+  },
+  {
+    "Id": "id-prophet_of_lugar",
+    "Name": "Prophet of Lugar",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-aegis\">Aegis</link></u>(4+), <u><link=\"rulebook-aegis\">Aegis</link></u>(3+, against u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>), and -3 Arm, and loses Metal Armour and <u><link=\"id-infernal_armour\">Infernal Armour</link></u>.\nThe model part gains u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>."
+  },
+  {
+    "Id": "id-prophet_of_nezibkesh",
+    "Name": "Prophet of Nezibkesh",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-engineer\">Engineer</link></u> (Gunnery Team, Infernal Artillery or Infernal Engine)."
+  },
+  {
+    "Id": "id-prophet_of_shamut",
+    "Name": "Prophet of Shamut",
+    "Type": "Rule",
+    "Description": "The model gains access to additional Mounts and Weapons options."
+  },
+  {
+    "Id": "id-riddle_of_the_lamassu",
+    "Name": "Riddle of the Lamassu",
+    "Type": "Rule",
+    "Description": "During enemy Pre-game Selections, the opponent must choose Power or Wisdom.\n-   Power: the model gains <u><link=\"rulebook-channel\">Channel</link></u>(1).\n-   Wisdom: Immediately choose up to two units from the opponent's Army List. The chosen units begin the game with an <u><link=\"id-incendiary\">Incendiary</link></u> Marker."
+  },
+  {
+    "Id": "id-ring_of_desiccation",
+    "Name": "Ring of Desiccation",
+    "Type": "Rule",
+    "Description": "During Combat Choices, each enemy unit in contact with the wearer's model gains an <u><link=\"id-incendiary\">Incendiary</link></u> Marker."
+  },
+  {
+    "Id": "id-rock_crusher",
+    "Name": "Rock Crusher",
+    "Type": "Rule",
+    "Description": "The Chassis's Str is <b>set</b> to 6 and its AP is <b>set</b> to 3."
+  },
+  {
+    "Id": "id-rocket_battery",
+    "Name": "Rocket Battery",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 18\", Shots 4, Str 6, AP 3, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2)</link></u>"
+  },
+  {
+    "Id": "id-tablet_of_vezodinezh",
+    "Name": "Tablet of Vezodinezh",
+    "Type": "Rule",
+    "Description": "When the bearer attempts to cast a Learned Spell using four or more Magic Dice, treat a single rolled ‘1’ or ‘2’ as a natural ‘3’."
+  },
+  {
+    "Id": "id-taurukh_ritual",
+    "Name": "Taurukh Ritual",
+    "Type": "Rule",
+    "Description": "Apply the following to the model:\n\n• It gains <u><link=\"rulebook-impact_hits\">Impact Hits (1 hit)</link></u>, <u><link=\"rulebook-swiftstride\">Swiftstride</link></u>, <i>Centauroid</i>, and its Height is <b>set</b> to 2.\n• Its Charge Speed and Mobility are both <b>set</b> to 7\".\n• Its base size is changed to 25×50 mm."
+  },
+  {
+    "Id": "id-the_riddle_of_peace",
+    "Name": "The Riddle of Peace",
+    "Type": "Rule",
+    "Description": "During Pre-game Selections, select a single Character on the opponent’s Army List.\nAny unit containing the selected Character suffers from <b>Minimised</b> (Charge Range Roll)."
+  },
+  {
+    "Id": "id-their_masters_banner",
+    "Name": "Their Master's Banner",
+    "Type": "Rule",
+    "Description": "Apply the following effects while the bearer's unit is within range of a friendly model's <u><link=\"rulebook-commanding_presence\">Commanding Presence</link></u>:\n\n• Model parts with <i>Vassal</i> gain <u><link=\"rulebook-fury\">Fury</link></u>.\n• The bearer's unit <b>must</b> reroll failed Charge Range rolls in the Charge Phase."
+  },
+  {
+    "Id": "id-theocratic_litigators",
+    "Name": "Theocratic Litigators",
+    "Type": "Rule",
+    "Description": "The model's unit and enemy units in contact with the model's unit gain <u><link=\"rulebook-magic_resistance\">Magic Resistance</link></u> (2), which is also applied to friendly spells. This <u>Magic Resistance</u> value cannot be increased."
+  },
+  {
+    "Id": "id-titan_mortar",
+    "Name": "Titan Mortar",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 18\", Shots 1, Str 5, AP 2, <u><link=\"rulebook-area_attack\">Area Attack (3×3)</link></u>, <u><link=\"rulebook-artillery\">Artillery</link></u>"
+  },
+  {
+    "Id": "id-tower_shield",
+    "Name": "Tower Shield",
+    "Type": "Rule",
+    "Description": "The model gains +1 Arm, <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u> and <u><link=\"rulebook-parry\">Parry</link></u>."
+  },
+  {
+    "Id": "id-unbranded",
+    "Name": "Unbranded",
+    "Type": "Rule",
+    "Description": "The model cannot take any Army specific Magic Items, and can never cast <u><link=\"id-curse_of_nezibkesh\">Curse of Nezibkesh</link></u>."
+  },
+  {
+    "Id": "id-unflame_aura",
+    "Name": "Unflame",
+    "Type": "Rule",
+    "Description": "/subsection{unflame}"
+  },
+  {
+    "Id": "id-vassal_governor",
+    "Name": "Vassal Governor",
+    "Type": "Rule",
+    "Description": "Friendly units entirely with <i>Vassal</i> within 12\" of one or more models with <u>Vassal Governor</u> gain +1\" Mobility."
+  },
+  {
+    "Id": "id-vassal_slingshot",
+    "Name": "Vassal Slingshot",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 48\", Shots 1, Str 3, AP 10, <u><link=\"rulebook-area_attack\">Area Attack (1×5)</link></u>, <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (Str 6, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3)</link></u>), <u><link=\"id-oil_flasks\">Oil Flasks</link></u>."
+  },
+  {
+    "Id": "id-volcanic_embrace",
+    "Name": "Volcanic Embrace",
+    "Type": "Rule",
+    "Description": "Special Attack.\nThe model part gains <u><link=\"rulebook-grind_attack\">Grind Attack</link></u> (X* hits, AP 4, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>, <u><link=\"rulebook-zeal\">Zeal</link></u> (towards <i>Metal Armour</i>)). * These hits <b>always</b> wound on a 4+."
+  },
+  {
+    "Id": "id-walking_earthquake",
+    "Name": "Walking Earthquake",
+    "Type": "Rule",
+    "Description": "The model Mobility is set to 7\" and it gains <u><link=\"rulebook-swiftstride\">Swiftstride</link></u> and <u><link=\"id-volcanic_embrace\">Volcanic Embrace</link></u> (D3+1)."
+  },
+  {
+    "Id": "id-walking_volcano",
+    "Name": "Walking Volcano",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"id-volcanic_embrace\">Volcanic Embrace</link></u> (2)."
+  }
+]

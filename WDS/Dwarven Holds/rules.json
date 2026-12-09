@@ -1,0 +1,452 @@
+[
+  {
+    "Id": "dh-ancient_grudge",
+    "Name": "Ancient Grudge",
+    "Type": "Rule",
+    "Description": "During Pre-game Selections, a Dwarven Holds army marks units on the opponent's Army List with Grudge Markers (note that Characters can be marked, too).\nThe number of Grudge Markers placed is equal to the number of instances of <u>Ancient Grudge</u> on units in your Army List.\nAll models with <i>Dwarf</i> in your army gain <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred (towards units with a Grudge Marker)</link></u>)."
+  },
+  {
+    "Id": "dh-battle_runes",
+    "Name": "Battle Runes",
+    "Type": "Rule",
+    "Description": "Battle Runes are <u><link=\"rulebook-bound_spells\">Bound Spells</link></u>, selected from the list below.\nNote which spells are selected on the Army List.\nUnless mentioned otherwise, the Range of these Bound Spells is 18\".\nNo model can be affected by more than one instance of the same Battle Rune Bound Spell simultaneously."
+  },
+  {
+    "Id": "dh-bitter_ale",
+    "Name": "Bitter Ale",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-fury\">Fury</link></u>, <u><link=\"rulebook-hatred\">Hatred</link></u>, and <u><link=\"rulebook-unruly\">Unruly</link></u>."
+  },
+  {
+    "Id": "dh-brothers_of_engeance",
+    "Name": "Brothers of Vengeance",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u>, <u><link=\"rulebook-light_troops\">Light Troops</link></u>, <u><link=\"rulebook-skirmisher\">Skirmisher</link></u>, and <u><link=\"rulebook-vanguard\">Vanguard</link></u>."
+  },
+  {
+    "Id": "dh-crag_warden",
+    "Name": "Crag Warden",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u>, <u><link=\"rulebook-light_troops\">Light Troops</link></u>, and <u><link=\"rulebook-skirmisher\">Skirmisher</link></u>."
+  },
+  {
+    "Id": "dh-dwarf_ballista",
+    "Name": "Dwarf Ballista",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 48\", Shots 1, Str 3, AP 10, <u><link=\"rulebook-area_attack\">Area Attack (1×5)</link></u>, <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (Str 6, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3)</link></u>)"
+  },
+  {
+    "Id": "dh-dwarf_cannon",
+    "Name": "Dwarf Cannon",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 48\", Shots 1, Str 5, AP 2, <u><link=\"rulebook-area_attack\">Area Attack (1×3)</link></u>, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (Str 10, AP 4, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3+1)</link></u>)"
+  },
+  {
+    "Id": "dh-dwarf_catapult",
+    "Name": "Dwarf Catapult",
+    "Type": "Rule",
+    "Description": "The model's Height is changed to 3.\n\nAim 4+, Range 48\", Shots 1, Str 7, AP 3, <u><link=\"rulebook-area_attack\">Area Attack (2×2)</link></u>, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (<u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2)</link></u>)"
+  },
+  {
+    "Id": "dh-entrench",
+    "Name": "Entrench",
+    "Type": "Rule",
+    "Description": "All friendly Field <u><link=\"rulebook-artillery\">Artillery</link></u> units within 6\" of a model with <u>Entrench</u> benefit from <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u>."
+  },
+  {
+    "Id": "dh-flame_cannon",
+    "Name": "Flame Cannon",
+    "Type": "Rule",
+    "Description": "Aim 2+, Range 24\", Shots 1, Str 4, AP 1, <u><link=\"rulebook-accurate\">Accurate</link></u>, <u><link=\"rulebook-area_attack\">Area Attack (3×5)</link></u>, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>"
+  },
+  {
+    "Id": "dh-flaming_shots",
+    "Name": "Flaming Shots",
+    "Type": "Rule",
+    "Description": "The model’s Shooting Attacks become <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u> and <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>."
+  },
+  {
+    "Id": "dh-forge_gun",
+    "Name": "Forge Gun",
+    "Type": "Rule",
+    "Description": "Aim 3+, Range 18\", Shots 1, Str 4, AP 0, Always hits on 3+, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>, <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>"
+  },
+  {
+    "Id": "dh-forge_repeater",
+    "Name": "Forge Repeater",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 18\", Shots 4, Str 5, AP 2, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>"
+  },
+  {
+    "Id": "dh-grim_resolve",
+    "Name": "Grim Resolve",
+    "Type": "Rule",
+    "Description": "The model gains +1 Att for each enemy model in contact with it.\nIn addition, when a unit containing this rule charges a unit containing a model with Height 0-2, its Charge Range roll is <b>Maximised</b>."
+  },
+  {
+    "Id": "dh-guildcrafted_handgun",
+    "Name": "Guild-Crafted Handgun",
+    "Type": "Rule",
+    "Description": "Aim X+, Range 24\", Shots 1, Str 4, AP 2, <u><link=\"rulebook-accurate\">Accurate</link></u>, <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>, <u><link=\"rulebook-unwieldy\">Unwieldy (1)</link></u>"
+  },
+  {
+    "Id": "dh-hewn_out_of_mountains",
+    "Name": "Hewn Out of Mountains",
+    "Type": "Rule",
+    "Description": "The player of this army has a +1 modifier on Dispel Rolls as long as at least one friendly model with <u><link=\"rulebook-channel\">Channel (X)</link></u> is on the Battlefield."
+  },
+  {
+    "Id": "dh-kingsoath",
+    "Name": "Kingsoath",
+    "Type": "Rule",
+    "Description": "The model part gains +1 Att.\nThe extra <u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u> resulting from <u>Kingsoath</u> can only be allocated towards targets in a unit containing a <u><link=\"dh-ancient_grudge\">Grudge Marker</link></u>."
+  },
+  {
+    "Id": "dh-master_brewer",
+    "Name": "Master Brewer",
+    "Type": "Rule",
+    "Description": "During each friendly Magic Phase, at any time before 'Casting and Dispelling Spells' (Magic Phase, step 5), the <u>Master Brewer</u> <b>may</b> select a single of the following Ales to affect his unit.\nDuration: One Turn.\n\n• <u><link=\"dh-stout_ale\">Stout Ale</link></u>: <u><link=\"rulebook-fearless\">Fearless</link></u>, <u><link=\"rulebook-stubborn\">Stubborn</link></u> and <u><link=\"rulebook-unruly\">Unruly</link></u>.\n• <u><link=\"dh-bitter_ale\">Bitter Ale</link></u>: <u><link=\"rulebook-fury\">Fury</link></u>, <u><link=\"rulebook-hatred\">Hatred</link></u>, and <u><link=\"rulebook-unruly\">Unruly</link></u>.\n• <u><link=\"dh-red_ale\">Red Ale</link></u>: <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>, <u><link=\"rulebook-unruly\">Unruly</link></u>, and <u><link=\"rulebook-zeal\">Zeal</link></u>."
+  },
+  {
+    "Id": "dh-monster_seeker",
+    "Name": "Monster Seeker",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2, towards Height 3-5)</link></u>.\nIn addition, when a unit containing this rule charges a unit containing a model with Height 3-5, its Charge Range roll is <b>Maximised</b>."
+  },
+  {
+    "Id": "dh-organ_gun",
+    "Name": "Organ gun",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 30\", Shots 3D6, Str 5, AP 3"
+  },
+  {
+    "Id": "dh-red_ale",
+    "Name": "Red Ale",
+    "Type": "Rule",
+    "Description": ": <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>, <u><link=\"rulebook-unruly\">Unruly</link></u>, and <u><link=\"rulebook-zeal\">Zeal</link></u>."
+  },
+  {
+    "Id": "dh-rune_craft_mastery",
+    "Name": "Rune Craft Mastery",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u> from models in a unit containing <u>Rune Craft Mastery</u> gain +1 AP."
+  },
+  {
+    "Id": "dh-rune_crafted",
+    "Name": "Rune Crafted",
+    "Type": "Rule",
+    "Description": "The model’s Shooting Weapon gains <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u> and the effects within brackets:\n\n• Dwarf Ballista: +1 to hit towards Fly\n• Flame Cannon: +1 AP\n• Dwarf Catapult: +1 Str, +2 AP\n• Dwarf Cannon: <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (Str 10, AP 4, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3+2)</link></u>) towards Height 5\n• Organ Gun: +1 to wound"
+  },
+  {
+    "Id": "dh-rune_of_anger",
+    "Name": "Rune of Anger",
+    "Type": "Rule",
+    "Description": "+1 Att."
+  },
+  {
+    "Id": "dh-rune_of_channeling",
+    "Name": "Rune of Channeling",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-channel\">Channel (1)</link></u>.\nThis Rune can only be used if the model’s army total combined value for <u><link=\"rulebook-channel\">Channel</link></u> is 3 or less (excluding <u><link=\"rulebook-channel\">Channel</link></u> from this Rune)."
+  },
+  {
+    "Id": "dh-rune_of_channelling",
+    "Name": "Rune of Channelling",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-channel\">Channel (1)</link></u>.\nThis Rune can only be used if the model’s army total combined value for <u><link=\"rulebook-channel\">Channel</link></u> is 3 or less (excluding <u><link=\"rulebook-channel\">Channel</link></u> from this Rune)."
+  },
+  {
+    "Id": "dh-rune_of_courage",
+    "Name": "Rune of Courage",
+    "Type": "Rule",
+    "Description": "One use only. Duration: Round of Combat.\nCan be activated during Combat Choices.\nThe bearer gains <u><link=\"rulebook-stubborn\">Stubborn</link></u>."
+  },
+  {
+    "Id": "dh-rune_of_craftsmanship",
+    "Name": "Rune of Craftsmanship",
+    "Type": "Rule",
+    "Description": "The weapon follows the rules for Great Weapon instead of its original Weapon Rules.\nThis does not prevent it from being engraved with additional Runic Weapon Enchantments."
+  },
+  {
+    "Id": "dh-rune_of_denial",
+    "Name": "Rune of Denial",
+    "Type": "Rule",
+    "Description": "One use only.\nThe player can choose to use this Rune instead of performing a Dispelling Roll.\nThe spell is automatically dispelled."
+  },
+  {
+    "Id": "dh-rune_of_destruction",
+    "Name": "Rune of Destruction",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3)</link></u>."
+  },
+  {
+    "Id": "dh-rune_of_devouring",
+    "Name": "Rune of Devouring",
+    "Type": "Rule",
+    "Description": "One use only.\nThe player can choose to use this Rune instead of performing a Dispelling Roll.\nThe spell is cast as normal, but the Caster <b>may</b> not cast it again for the rest of the game."
+  },
+  {
+    "Id": "dh-rune_of_dragons_breath",
+    "Name": "Rune of Dragon's Breath",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-breath_attack\">Breath Attack</link></u> (Str 4, AP 1, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u> and <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>)."
+  },
+  {
+    "Id": "dh-rune_of_fire",
+    "Name": "Rune of Fire",
+    "Type": "Rule",
+    "Description": "During Combat Choices, the wielder may gain <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, with Duration: Round of Combat."
+  },
+  {
+    "Id": "dh-rune_of_grounding",
+    "Name": "Rune of Grounding",
+    "Type": "Rule",
+    "Description": "One use only. Can be activated during Combat Choices.\nAll spells with Duration: One Turn that affect any of the following units come to an end:\n\n• The bearer’s unit.\n• Enemy units in contact with the bearer’s unit."
+  },
+  {
+    "Id": "dh-rune_of_harnessing",
+    "Name": "Rune of Harnessing",
+    "Type": "Rule",
+    "Description": "In each of your opponent’s Magic Phases, immediately after Excess Magic, they must discard 1 Magic Dice."
+  },
+  {
+    "Id": "dh-rune_of_iron",
+    "Name": "Rune of Iron",
+    "Type": "Rule",
+    "Description": "+1 Arm."
+  },
+  {
+    "Id": "dh-rune_of_kinship",
+    "Name": "Rune of Kinship",
+    "Type": "Rule",
+    "Description": "The bearer gains <u><link=\"rulebook-ambush\">Ambush (Battlefield Edge)</link></u>, <u><link=\"rulebook-scout\">Scout</link></u>, and <u><link=\"rulebook-vanguard\">Vanguard</link></u>."
+  },
+  {
+    "Id": "dh-rune_of_lightning",
+    "Name": "Rune of Lightning",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-grind_attack\">Grind Attack</link></u> (D3 hits, Str 4, AP 1, <u><link=\"rulebook-lightning_attacks\">Lightning Attacks</link></u>, <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>).\nA model with two instances of this Rune increases the number of hits to 2D3.\nNote that these hits are not affected by the effects of other Runic Weapon Enchantments."
+  },
+  {
+    "Id": "dh-rune_of_might",
+    "Name": "Rune of Might",
+    "Type": "Rule",
+    "Description": "+1 Str, +1 AP."
+  },
+  {
+    "Id": "dh-rune_of_mining",
+    "Name": "Rune of Mining",
+    "Type": "Rule",
+    "Description": "During Pre-game Selections, choose a Terrain Feature on the Battlefield.\nAs long as the bearer is on the Battlefield, all friendly models <b>may</b> treat this Terrain Feature as Open Terrain when making a Move Manoeuvre (Reform, Advance or March Move), but <b>must</b> still follow the Unit Spacing rule at the end of their move."
+  },
+  {
+    "Id": "dh-rune_of_penetration",
+    "Name": "Rune of Penetration",
+    "Type": "Rule",
+    "Description": "+3 AP."
+  },
+  {
+    "Id": "dh-rune_of_precision",
+    "Name": "Rune of Precision",
+    "Type": "Rule",
+    "Description": "+1 to hit."
+  },
+  {
+    "Id": "dh-rune_of_quickening",
+    "Name": "Rune of Quickening",
+    "Type": "Rule",
+    "Description": "+3 Agi."
+  },
+  {
+    "Id": "dh-rune_of_readiness",
+    "Name": "Rune of Readiness",
+    "Type": "Rule",
+    "Description": "One use only.\nCan be activated at the end of the Charge Phase, immediately after all Charge Moves have been resolved.\nIf the bearer’s unit was successfully charged during this phase, it may perform a Combat Reform (following the normal rules for Combat Reforms)."
+  },
+  {
+    "Id": "dh-rune_of_resistance",
+    "Name": "Rune of Resistance",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-resistance\">Resistance</link></u>."
+  },
+  {
+    "Id": "dh-rune_of_retribution",
+    "Name": "Rune of Retribution",
+    "Type": "Rule",
+    "Description": "When a model successfully makes an <u><link=\"rulebook-aegis\">Aegis Save</link></u> from <u><link=\"dh-shield_wall\">Shield Wall</link></u>, it immediately inflicts 1 hit towards the Health Pool of the model that caused the wound, using the same Strength and Armour Penetration as the saved attack with <u><link=\"rulebook-automatic_his\">Automatic Hits</link></u>. This hit is resolved before any casualties are removed and does not benefit from Weapon Rules or <u><link=\"dh-runic_weapon_enchantments\">Runic Weapon Enchantments</link></u>."
+  },
+  {
+    "Id": "dh-rune_of_returning",
+    "Name": "Rune of Returning",
+    "Type": "Rule",
+    "Description": "Can be used as a Shooting Weapon with the following profile:\nAim 2+, Range 8\", Shots 1, Str User, AP User, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>, <u><link=\"rulebook-accurate\">Accurate</link></u>\nThe effects of other <u><link=\"dh-runic_weapon_enchantments\">Runic Weapon Enchantments</link></u> apply to Shooting Attacks made with this weapon (even if the effects are normally restricted to Melee Attacks, including Special Attacks)."
+  },
+  {
+    "Id": "dh-rune_of_shielding",
+    "Name": "Rune of Shielding",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-aegis\">Aegis (+1, max. 4+)</link></u>, which can <b>only</b> stack with itself and <u><link=\"dh-shield_wall\">Shield Wall</link></u>."
+  },
+  {
+    "Id": "dh-rune_of_smashing",
+    "Name": "Rune of Smashing",
+    "Type": "Rule",
+    "Description": "Attacks allocated towards a model with Resilience 5 or more have both their Strength and their Armour Penetration <b>set</b> to 10"
+  },
+  {
+    "Id": "dh-rune_of_steel",
+    "Name": "Rune of Steel",
+    "Type": "Rule",
+    "Description": "Must reroll failed Armour Save rolls."
+  },
+  {
+    "Id": "dh-rune_of_storms",
+    "Name": "Rune of Storms",
+    "Type": "Rule",
+    "Description": "One use only. Can be activated at the start of the opponent’s Player Turn.\nChoose a single enemy unit within 24\" of the bearer.\nThe Charge Speed and Mobility of all models with <u><link=\"rulebook-fly\">Fly</link></u> in that unit are halved, rounding fractions up. Duration: End of Turn."
+  },
+  {
+    "Id": "dh-rune_of_the_courage",
+    "Name": "Rune of the Courage",
+    "Type": "Rule",
+    "Description": "One use only. Duration: Round of Combat.\nMay be activated when Choosing Equipment and Abilities. The bearer gains <u><link=\"rulebook-stubborn\">Stubborn</link></u>."
+  },
+  {
+    "Id": "dh-rune_of_the_forge",
+    "Name": "Rune of the Forge",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-aegis\">Aegis</link></u> (3+, against <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>)."
+  },
+  {
+    "Id": "dh-runic_anvil",
+    "Name": "Runic Anvil",
+    "Type": "Rule",
+    "Description": "The model must select three different <u><link=\"dh-battle_runes\">Battle Runes</link></u>. Note which spells are selected on the Army List.\nThe Range of these spells is <b>set</b> to 36\".\nThe model <b>cannot cast</b> <u><link=\"rulebook-bound_spells\">Bound Spells</link></u> in the same Player Turn that it performed a Move Manoeuvre."
+  },
+  {
+    "Id": "dh-runic_armour_enchantments",
+    "Name": "Runic Armour Enchantments",
+    "Type": "Rule",
+    "Description": "Runic Armour Enchantments follow the rules for Armour Enchantments, with the following differences:\n\n• Up to three Runic Armour Enchantments can be applied to a model.\n\n• Each combination of Runic Armour Enchantments is Legendary.\n\n• Multiple instances of the same Runic Armour Enchantment are cumulative, unless specifically mentioned other wise.• When noting Runes on the ArmyList, use the following format: Runic Armour (Rune A, Rune B, Rune C)."
+  },
+  {
+    "Id": "dh-runic_banner_enchantments",
+    "Name": "Runic Banner Enchantments",
+    "Type": "Rule",
+    "Description": "Dwarven Holds armies may use Banner Enchantments from the list of Common Banner Enchantments as well as the Runic Banner Enchantments listed below."
+  },
+  {
+    "Id": "dh-runic_engravings",
+    "Name": "Runic Engravings",
+    "Type": "Rule",
+    "Description": "During Pre-game Selections, each Hold Guardians unit must select one of the following effects, with Duration: Permanent.\n\n• +1 Str, +1 AP.\n• +3 Agi, <u><link=\"rulebook-vanguard\">Vanguard</link></u>."
+  },
+  {
+    "Id": "dh-runic_special_items",
+    "Name": "Runic Special Items",
+    "Type": "Rule",
+    "Description": "Dwarven Holds armies cannot pick from the list of Common or Shared Magic Items, except for Common Banner Enchantments.\nInstead, they have their own version of Magic Items called 'Runic Items', which are items bearing 'Runic Enchantments' (also called 'Runes'). These follow the rules for Magic Items, with the exceptions listed under each type."
+  },
+  {
+    "Id": "dh-runic_standard_of_dismay",
+    "Name": "Runic Standard of Dismay",
+    "Type": "Rule",
+    "Description": "Charge Range rolls against the bearer's unit are <b>Minimised</b>."
+  },
+  {
+    "Id": "dh-runic_standard_of_grudges",
+    "Name": "Runic Standard of Grudges",
+    "Type": "Rule",
+    "Description": "<u><link=\"dh-ancient_grudge\">Ancient Grudge (1)</link></u>."
+  },
+  {
+    "Id": "dh-runic_standard_of_steadiness",
+    "Name": "Runic Standard of Steadiness",
+    "Type": "Rule",
+    "Description": "One use only. Duration: End of Turn.\nCan be activated at the start of any Movement Phase.\nThe bearer’s unit loses <u><link=\"rulebook-unwieldy\">Unwieldy</link></u>."
+  },
+  {
+    "Id": "dh-runic_standard_of_swiftness",
+    "Name": "Runic Standard of Swiftness",
+    "Type": "Rule",
+    "Description": "The bearer's unit gains <u><link=\"rulebook-vanguard\">Vanguard</link></u>."
+  },
+  {
+    "Id": "dh-runic_standard_of_the_anvil",
+    "Name": "Runic Standard of the Anvil",
+    "Type": "Rule",
+    "Description": "Whenever a friendly unit Charges an enemy unit already Engaged in Combat with the bearer’s unit and fails its Charge Range roll, it must reroll that roll."
+  },
+  {
+    "Id": "dh-runic_standard_of_the_hold",
+    "Name": "Runic Standard of the Hold",
+    "Type": "Rule",
+    "Description": "All models in the bearer’s unit benefit from <u><link=\"rulebook-resolute\">Resolute</link></u>.\nIf the unit contains a model that already has <u><link=\"rulebook-resolute\">Resolute</link></u> from another source, the unit is considered to have two additional Proper Ranks instead of one."
+  },
+  {
+    "Id": "dh-runic_standard_of_wisdom",
+    "Name": "Runic Standard of Wisdom",
+    "Type": "Rule",
+    "Description": "Select a single Battle Rune and write it on your Army List.\nThis Battle Rune can be cast by the bearer as a Bound Spell.\nIt can only target the bearer’s own unit."
+  },
+  {
+    "Id": "dh-runic_weapon_enchantments",
+    "Name": "Runic Weapon Enchantments",
+    "Type": "Rule",
+    "Description": "Runic Weapon Enchantments follow the rules for Weapon Enchantments, with the following differences:\n\n• All Runic Weapon Enchantments are enchantments for Hand Weapons and Paired Weapons.\n• Up to three Runic Weapon Enchantments can be applied to a single weapon.\n• Each combination of Runic Weapon Enchantments is Legendary.\n• Multiple instances of the same Runic Weapon Enchantment are cumulative, unless mentioned other wise.\n• When noting Runes on the Army List, use the following format: Runic Weapon (Rune A, Rune B, Rune C)."
+  },
+  {
+    "Id": "dh-shield_wall",
+    "Name": "Shield Wall",
+    "Type": "Rule",
+    "Description": "Models of Height 1–3 using a Hand Weapon and a Shield simultaneously gain <u><link=\"rulebook-aegis\">Aegis (6+, against Melee Attacks from models Engaged in their Front Facing)</link></u>, as well as <u><link=\"rulebook-aegis\">Aegis (5+, against Melee Attacks from Charging models Engaged in their Front Facing)</link></u>."
+  },
+  {
+    "Id": "dh-shrapnel_bombs",
+    "Name": "Shrapnel Bombs",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-sweeping_attack\">Sweeping Attack (2D6, Str 3, AP 1)</link></u>."
+  },
+  {
+    "Id": "dh-shrapnel_grenades",
+    "Name": "Shrapnel Grenades",
+    "Type": "Rule",
+    "Description": "One use only. Duration: One Phase. Can be activated in the Movement Phase: when activated, the model gains <u><link=\"rulebook-sweeping_attack\">Sweeping Attack (D3 hits, Str 3, AP 1)</link></u>."
+  },
+  {
+    "Id": "dh-stout_ale",
+    "Name": "Stout Ale",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-fearless\">Fearless</link></u>, <u><link=\"rulebook-stubborn\">Stubborn</link></u> and <u><link=\"rulebook-unruly\">Unruly</link></u>."
+  },
+  {
+    "Id": "dh-the_aleward_crew",
+    "Name": "The Aleward Crew",
+    "Type": "Rule",
+    "Description": "When Tador Berafrig is Deployed, all Rank-and-File models in his unit gains +1 Armour and <u><link=\"rulebook-aegis\">Aegis</link></u> (3+, against <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>). Duration: Permanent."
+  },
+  {
+    "Id": "dh-the_living_law",
+    "Name": "The Living Law",
+    "Type": "Rule",
+    "Description": "At the beginning of each friendly Melee Phase, select an enemy unit (as appearing on the Army List).\nThe selected unit becomes marked for the purpose of <u><link=\"dh-ancient_grudge\">Ancient Grudge</link></u>. Duration: Permanent."
+  },
+  {
+    "Id": "dh-whirling_chains_of_doom",
+    "Name": "Whirling Chains of Doom",
+    "Type": "Rule",
+    "Description": "The wielder gains +1D3 <u><link=\"rulebook-grind_attack\">Grind Attacks</link></u> when engaged with an enemy unit containing a <u><link=\"dh-ancient_grudge\">Grudge Marker</link></u>."
+  },
+  {
+    "Id": "dh-wonders_of_the_age",
+    "Name": "Wonders of the Age",
+    "Type": "Rule",
+    "Description": "Duna Bregold’s Paired Weapons have the following Runic Enchantments: Rune of Anger, Rune of Might, Rune of Precision.\nIn addition, Duna Bregold has the following Runic Artefacts: Rune of Denial, Rune of Devouring, and Rune of Grounding. This is in addition to the usual limitation of Runic Items, however the Rune of Denial, Rune of Devouring, and Rune of Grounding cannot be activated by other friendly models."
+  },
+  {
+    "Id": "dh-wyrm_slayer_rocket",
+    "Name": "Wyrm-Slayer Rocket",
+    "Type": "Rule",
+    "Description": "Aim 3+, Range 24\", Shots 1, Str 6, AP 3, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3)</link></u>"
+  }
+]

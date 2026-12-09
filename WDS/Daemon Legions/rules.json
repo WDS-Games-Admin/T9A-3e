@@ -1,0 +1,482 @@
+[
+  {
+    "Id": "dl-abandon_all_hope",
+    "Name": "Abandon All Hope",
+    "Type": "Rule",
+    "Description": "During Tristitia's Shooting Phase, they can make a Shooting Attack that targets all enemy units within 12\" of Tristitia (including those <u><link=\"rulebook-engaged_in_combat\">Engaged in Combat</link></u> and outside <u><link=\"rulebook-arcs\">Front Arc</link></u> and/or <u><link=\"rulebook-line_of_sight\">Line of Sight</link></u>).\nEach target suffers 1 hit for each Rank it has, with Strength 9, Armour Penetration 10, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u> and <u><link=\"rulebook-psychic_attacks\">Psychic Attacks</link></u>. This attack can be used even if Tristitia is <u><link=\"rulebook-engaged_in_combat\">Engaged in Combat</link></u>."
+  },
+  {
+    "Id": "dl-acid_blood",
+    "Name": "Acid Blood",
+    "Type": "Rule",
+    "Description": "Each time a model with <u>Acid Blood</u> loses a Health Point after <b>failing</b> a <u><link=\"rulebook-regeneration\">Regeneration</link></u> Save against an enemy <u><link=\"rulebook-melee_attacks\">Melee Attack</link></u>, it immediately inflicts 1 hit with <u><link=\"rulebook-toxic_attacks\">Toxic Attacks</link></u> towards the Health Pool of the attacking model, before any casualties are removed."
+  },
+  {
+    "Id": "dl-aether_battery",
+    "Name": "Aether Battery",
+    "Type": "Rule",
+    "Description": "Aim 3+, Range 18\", Shots 3D6, Str 4, AP 1, If the model did not move this turn, the number of Shots gain Maximised. <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>"
+  },
+  {
+    "Id": "dl-allseeing_eye",
+    "Name": "All-Seeing Eye",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-accurate\">Accurate</link></u>."
+  },
+  {
+    "Id": "dl-bribed_enchantments",
+    "Name": "Bribed Enchantments",
+    "Type": "Rule",
+    "Description": "If the model is in contact with an enemy unit containing a Magic Item during Step2.b of each Round of Combat (‘Calculate Static Combat Score’), add+1 to Combat Score."
+  },
+  {
+    "Id": "dl-brimstone_secretions",
+    "Name": "Brimstone Secretions",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-immune\">Immune</link></u> (<u><link=\"rulebook-divine_attacks\">Divine Attacks</link></u>)."
+  },
+  {
+    "Id": "dl-bronze_backbone",
+    "Name": "Bronze Backbone",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u>)."
+  },
+  {
+    "Id": "dl-centipede_legs",
+    "Name": "Centipede Legs",
+    "Type": "Rule",
+    "Description": "+2\" Mob."
+  },
+  {
+    "Id": "dl-charged_tendrils",
+    "Name": "Charged Tendrils",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-lightning_attacks\">Lightning Attacks</link></u>."
+  },
+  {
+    "Id": "dl-chitinous_scales",
+    "Name": "Chitinous Scales",
+    "Type": "Rule",
+    "Description": "+2 Arm, to a maximum of 3."
+  },
+  {
+    "Id": "dl-clinging_ichor",
+    "Name": "Clinging Ichor",
+    "Type": "Rule",
+    "Description": "Enemy units in base contact with the model lose <u><link=\"rulebook-devastating_charge\">Devastating Charge</link></u>."
+  },
+  {
+    "Id": "dl-commander_of_the_steppes",
+    "Name": "Commander of the Steppes",
+    "Type": "Rule",
+    "Description": "Duration: One Turn.\nAt the start of each friendly Player Turn, you may select a friendly unit within 12\" of Tergon Khan entirely with <i>Mount</i>. The selected unit gains <u><link=\"rulebook-extra_support\">Extra Support (+1)</link></u> and <u><link=\"rulebook-strider\">Strider</link></u>."
+  },
+  {
+    "Id": "dl-curved_tusks",
+    "Name": "Curved Tusks",
+    "Type": "Rule",
+    "Description": "The model part’s <u><link=\"rulebook-melee Attacks\">Melee Attacks</link></u> gain +1 Str and +1 AP.\nFor each Melee Attack where a '1' is rolled to wound, the model with <b>Curved Tusks</b> suffers a hit that wounds automatically, with AP 10."
+  },
+  {
+    "Id": "dl-daemonic_manifestations",
+    "Name": "Daemonic Manifestations",
+    "Type": "Rule",
+    "Description": "Daemonic Manifestations are Magic Items with the following exceptions:\n\n• They do not belong to any category.\n\n• They are not Legendary.\n\n• Models cannot be affected by more than one instance of each <b>Daemonic Manifestation</b>.\n\n• Unless specifically noted otherwise, the rules listed in each <b>Daemonic Manifestation</b>, including Characteristics modifiers and <u><link=\"rulebook-attack_attributes\">Attack Attributes</link></u>, are applied to the entire model, including model parts with <i>Mount</i>.\n\n• A model can only have a single Daemonic Manifestation with Dominant."
+  },
+  {
+    "Id": "dl-dark_fire",
+    "Name": "Dark Fire",
+    "Type": "Rule",
+    "Description": "Aim X+, Range 18\", Shots 2, Str 4, AP 0, Armour Save rolls of ‘1’, ‘2’, ‘3’, and ‘4’ are <b>always</b> considered failed when saving wounds caused by <b>Dark Fire</link></b>, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>."
+  },
+  {
+    "Id": "dl-dark_hide",
+    "Name": "Dark Hide",
+    "Type": "Rule",
+    "Description": "At the beginning of 'Vanguard Units' (Battle Setup, step 3.F), you may remove any unit entirely with this Manifestation from the Battlefield and Deploy them again elsewhere, following the general Deployment restrictions."
+  },
+  {
+    "Id": "dl-devour",
+    "Name": "Devour",
+    "Type": "Rule",
+    "Description": "For each Health Point loss the model causes with <u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u>, roll a D6 at the end of the Agility Step. For each 4+ rolled, the model gains +1 Health Point.\nIf the model’s Health Points reach 20 or more, all units within 9\" immediately suffer 2D6 hits with <u><link=\"rulebook-toxic_attacks\">Toxic Attacks</link></u>, and the model is removed as a casualty."
+  },
+  {
+    "Id": "dl-digestive_vomit",
+    "Name": "Digestive Vomit",
+    "Type": "Rule",
+    "Description": "The first time a model with <b>Digestive Vomit</b> is on on the winning side of a Combat, it gains +1 Str and +1 AP, with Duration: Permanent."
+  },
+  {
+    "Id": "dl-divine_right",
+    "Name": "Divine Right",
+    "Type": "Rule",
+    "Description": "During Combat Choices, the opponent must select a Character from one of their units that is in contact with the model's unit. The selected Character and the model with <u>Divine Right</u> count as being in contact with each other.\nIn addition, while the model with Divine Right is in contact with an enemy Character, do not roll for determining its stats: all random characteristics are instead considered to have rolled the maximum possible value."
+  },
+  {
+    "Id": "dl-elusive",
+    "Name": "Elusive",
+    "Type": "Rule",
+    "Description": "Units consisting entirely of models with Elusive may declare a Flee Charge Reaction despite being Fearless."
+  },
+  {
+    "Id": "dl-energy_bolts",
+    "Name": "Energy Bolts",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 24\", Shots 1, Str 5, AP 0, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>"
+  },
+  {
+    "Id": "dl-engine_of_damnation",
+    "Name": "Engine of Damnation",
+    "Type": "Rule",
+    "Description": "The model’s base size is changed to 150×100 mm, its Height is changed to 5, its Health Points are <b>set</b> to 9, its Charge Speed is <b>set</b> to 5.\nIn addition, it loses <u><link=\"rulebook-attached\">Attached</link></u>, <u><link=\"rulebook-exclusive\">Exclusive</link></u> and <u><link=\"rulebook-war_platform\">War Platform</link></u>, and it gains <u><link=\"rulebook-solitary\">Solitary</link></u>, <u><link=\"rulebook-stomp_attack\">Stomp Attack (D6 hits)</link></u>, and <u><link=\"rulebook-terror\">Terror</link></u>."
+  },
+  {
+    "Id": "dl-falling_star",
+    "Name": "Falling Star",
+    "Type": "Rule",
+    "Description": "At the start of ‘Determine Agility Order’ (Melee Phase, 3.A), the model's Agility is <b>set</b> to twice the model’s current number of Health Points.\nAt the start of each Agility Step, the model’s Defensive Skill and Offensive Skill are <b>set</b> to twice the model’s current number of Health Points."
+  },
+  {
+    "Id": "dl-favoured_of_envy",
+    "Name": "Favoured of Envy",
+    "Type": "Rule",
+    "Description": "Can only be taken in an army with a Kuulima’s Deceiver as the <u><link=\"rulebook-general\">General</link></u>.\nThe unit gains <u><link=\"rulebook-solitary\">Solitary</link></u> and may select up to two <u><link=\"dl-daemonic_manifestations\">Manifestations</link></u> instead of one."
+  },
+  {
+    "Id": "dl-favoured_of_gluttony",
+    "Name": "Favoured of Gluttony",
+    "Type": "Rule",
+    "Description": "Can only be taken in an army with a Maw of Akaan as the <u><link=\"rulebook-general\">General</link></u>.\nThe unit gains <u><link=\"rulebook-solitary\">Solitary</link></u> and may select up to two <u><link=\"dl-daemonic_manifestations\">Manifestations</link></u> instead of one."
+  },
+  {
+    "Id": "dl-favoured_of_greed",
+    "Name": "Favoured of Greed",
+    "Type": "Rule",
+    "Description": "Can only be taken in an army with a Miser of Sugulag as the <u><link=\"rulebook-general\">General</link></u>.\nThe unit gains <u><link=\"rulebook-solitary\">Solitary</link></u> and may select up to two <u><link=\"dl-daemonic_manifestations\">Manifestations</link></u> instead of one."
+  },
+  {
+    "Id": "dl-favoured_of_lust",
+    "Name": "Favoured of Lust",
+    "Type": "Rule",
+    "Description": "Can only be taken in an army with a Courtesan of Cibaresh as the <u><link=\"rulebook-general\">General</link></u>.\nThe unit gains <u><link=\"rulebook-solitary\">Solitary</link></u> and may select up to two <u><link=\"dl-daemonic_manifestations\">Manifestations</link></u> instead of one."
+  },
+  {
+    "Id": "dl-favoured_of_pride",
+    "Name": "Favoured of Pride",
+    "Type": "Rule",
+    "Description": "Can only be taken in an army with an Omen of Savar as the <u><link=\"rulebook-general\">General</link></u>.\nThe unit may select up to two <u><link=\"dl-daemonic_manifestations\">Manifestations</link></u> instead of one."
+  },
+  {
+    "Id": "dl-favoured_of_sloth",
+    "Name": "Favoured of Sloth",
+    "Type": "Rule",
+    "Description": "Can only be taken in an army with a Sentinel of Nukuja as the <u><link=\"rulebook-general\">General</link></u>.\nThe unit may select up to two <u><link=\"dl-daemonic_manifestations\">Manifestations</link></u> instead of one."
+  },
+  {
+    "Id": "dl-favoured_of_wrath",
+    "Name": "Favoured of Wrath",
+    "Type": "Rule",
+    "Description": "Can only be taken in an army with a Vanadra’s Scourge as the <u><link=\"rulebook-general\">General</link></u>.\nThe unit gains <u><link=\"rulebook-solitary\">Solitary</link></u> and may select up to two <u><link=\"dl-daemonic_manifestations\">Manifestations</link></u> instead of one."
+  },
+  {
+    "Id": "dl-firestarter",
+    "Name": "Firestarter",
+    "Type": "Rule",
+    "Description": "The unit can cast the spell stated in brackets as a Bound Spell (4+).\nWhen casting the spell choose one Rank-and-File model to be the Caster."
+  },
+  {
+    "Id": "dl-golden_helm",
+    "Name": "Golden Helm",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-courage_tests\">Courage Tests</link></u> taken by the unit gain <b>Minimised</b>."
+  },
+  {
+    "Id": "dl-greater_dominion",
+    "Name": "Greater Dominion",
+    "Type": "Rule",
+    "Description": "At the beginning of your Player Turn, choose a unit entirely with Daemon within 18\" of the model. The chosen unit gains Disciplined, with Duration One Turn."
+  },
+  {
+    "Id": "dl-growing_despair",
+    "Name": "Growing Despair",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-afflict\">Afflict</link></u> (−1 Dis, −X Def, and −X Off), where ’X’ is equal to the number of the current Game Turn."
+  },
+  {
+    "Id": "dl-guiding_manifestations",
+    "Name": "Guiding Manifestations",
+    "Type": "Rule",
+    "Description": "<u><link=\"dl-daemonic_manifestations\">Daemonic Manifestations</link></u> that have options for ‘Guiding Manifestations’ have two point costs: the 'Guided version' 's point cost and rules are written with [Dominant].\nGuiding versions must be noted on your Army List.\nGuiding Manifestations affect both the bearer and all Rank-and-File models in the bearer’s unit, as if the models themselves had the Daemonic Manifestation.\nNote that Guiding and non-Guiding Manifestations are considered to be the same <u><link=\"dl-daemonic_manifestations\">Daemonic Manifestations</link></u>."
+  },
+  {
+    "Id": "dl-hammer_hand",
+    "Name": "Hammer Hand",
+    "Type": "Rule",
+    "Description": "+1 Att."
+  },
+  {
+    "Id": "dl-hell_can_wait",
+    "Name": "Hell Can Wait",
+    "Type": "Rule",
+    "Description": "One use only. Duration: One Phase.\nMay be activated just before the model’s unit rolls a Break Test.\nThat Break Test is automatically failed, and the HP loss suffered from <u><link=\"rulebook-supernal\">Supernal</link></u> is halved, rounding fractions down."
+  },
+  {
+    "Id": "dl-hellish_larynx",
+    "Name": "Hellish Larynx",
+    "Type": "Rule",
+    "Description": "The model part gains <u><link=\"rulebook-breath_attack\">Breath Attack</link></u> (Str 3, AP 2, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>)."
+  },
+  {
+    "Id": "dl-hidden_knives",
+    "Name": "Hidden Knives",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-melee Attacks\">Melee Attacks</link></u> allocated by the model against an enemy unit's Flank or Rear Facing gain +1 Str and +1 AP."
+  },
+  {
+    "Id": "dl-horde_thresher",
+    "Name": "Horde Thresher",
+    "Type": "Rule",
+    "Description": "Changes to the model's profile:\n• Base size changed to <b>100×100 mm</b>.\n• HP <b>set</b> to <b>6</b>.\n• Number of Tillers and Hellsteeds is <b>set</b> to (<b>3</b>).\n• Tillers lose <u><link=\"dl-smother\">Smother (<b>1</b>)</link></u> and gain <u><link=\"dl-smother\">Smother (<b>2</b>)</link></u>.\n• Chassis gains <u><link=\"rulebook-impact_hits\">Impact Hits (<b>3D3 hits</b>)</link></u>.\n• Single model."
+  },
+  {
+    "Id": "dl-horns_of_hubris",
+    "Name": "Horns of Hubris",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-vanguard\">Vanguard (3 Mob)</link></u>."
+  },
+  {
+    "Id": "dl-horrifying_visage",
+    "Name": "Horrifying Visage",
+    "Type": "Rule",
+    "Description": "One use only. Duration: One Phase.\nMay be activated at the start of a friendly Charge Phase: when activated, the model gains <u><link=\"rulebook-horror\">Horror</link></u>, and its Charge Range rolls gain <b>Maximised</b>."
+  },
+  {
+    "Id": "dl-hot_blood",
+    "Name": "Hot Blood",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-devastating_charge\">Devastating Charge (+2 Agi)</link></u>."
+  },
+  {
+    "Id": "dl-immortal_denizens",
+    "Name": "Immortal Denizens",
+    "Type": "Rule",
+    "Description": "Casting Rolls made by a model with Daemon in this army using two or three Magic Dice gain a +1 modifier.\nIn games involving one or more Daemon Legions Army´s, the Active Player gains one additional Magic Dice, during the “Siphon the Veil” step in their Magic Phase (i.e. both players gain one additional Magic Dice in their Player Turn)."
+  },
+  {
+    "Id": "dl-incendiary_ichor",
+    "Name": "Incendiary Ichor",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-aegis\">Aegis</link></u> (3+, against <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>) and <u><link=\"rulebook-flaming_attacks\">Flaming Attacks (Melee & Shooting)</link></u>.\nThe model automatically fails all <u><link=\"rulebook-regeneration\">Regeneration</link></u> Saves."
+  },
+  {
+    "Id": "dl-kaleidoscopic_flesh",
+    "Name": "Kaleidoscopic Flesh",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-hard_target\">Hard Target (1)</link></u>."
+  },
+  {
+    "Id": "dl-know_thyself",
+    "Name": "Know Thyself",
+    "Type": "Rule",
+    "Description": "At the beginning of the Agility Step when the model’s <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attacks</link></u> are allocated, select one model part from each enemy model in contact with this model. Add their Attack Value Characteristics, excluding any modifiers, to the Attack Value of the Kuulima’s Deceiver. Duration: Round of Combat."
+  },
+  {
+    "Id": "dl-legion_thresher",
+    "Name": "Legion Thresher",
+    "Type": "Rule",
+    "Description": "Changes to the model's profile:\n• Base size changed to <b>100×150mm</b>.\n• HP <b>set</b> to <b>8</b>.\n• Number of Tillers and Hellsteeds is <b>set</b> to (<b>4</b>).\n• Tillers lose <u><link=\"dl-smother\">Smother (<b>1</b>)</link></u> and gain <u><link=\"dl-smother\">Smother (<b>2</b>)</link></u>.\n• Chassis gains <u><link=\"rulebook-impact_hits\">Impact Hits (<b>4D3 hits</b>)</link></u>.\n• Single model."
+  },
+  {
+    "Id": "dl-malodorous_swarm",
+    "Name": "Malodorous Swarm",
+    "Type": "Rule",
+    "Description": "The unit is never considered to have more than one Proper Rank."
+  },
+  {
+    "Id": "dl-manifestation",
+    "Name": "Manifestation",
+    "Type": "Rule",
+    "Description": "During Pre-game Selections, each Exalted Herald must choose two different Manifestations from the list below and apply the effects during the game. The model must select two spells out of those indicated for the chosen Manifestations, Wrath of God (Thaumaturgy), and Hellfire (Hereditary Spell). This replaces the normal rules for Spell Selection connected to being a Wizard Adept."
+  },
+  {
+    "Id": "dl-mark_of_the_eternal_champion",
+    "Name": "Mark of the Eternal Champion",
+    "Type": "Rule",
+    "Description": "The unit or model knows (or gains) <u><link=\"dl-spear_of_infinity\">Spear of Infinity</link></u> (Hereditary Spell) as an additional spell.\nIf the unit or model is not a Wizard, it instead gains <u><link=\"rulebook-wizard_conclave\">Wizard Conclave (1)</link></u> that knows <u><link=\"dl-spear_of_infinity\">Spear of Infinity</link></u> (Hereditary Spell)."
+  },
+  {
+    "Id": "dl-mesmerising_plumage",
+    "Name": "Mesmerising Plumage",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-afflict\">Afflict (-1 Def, -1 Off)</link></u>."
+  },
+  {
+    "Id": "dl-mirrored_scales",
+    "Name": "Mirrored Scales",
+    "Type": "Rule",
+    "Description": "Each Melee Attack allocated against the model that rolls a '1' to hit is instead allocated to the attacking model’s Health Pool, with <u><link=\"rulebook-automatic_hits\">Automatic Hits</link></u>."
+  },
+  {
+    "Id": "dl-morphlings",
+    "Name": "Morphlings",
+    "Type": "Rule",
+    "Description": "During Pre-game Selections, each unit of Veil Serpents must choose one of the following <u><link=\"dl-daemonic_manifestations\">Manifestations</link></u>: it gains the chosen Manifestations, with Duration: Permanent:\n\n• <u><link=\"dl-mesmerising_plumage\">Mesmerising Plumage</link></u>\n• <u><link=\"dl-torporous_tendrils\">Torporous Tendrils</link></u>\n• <u><link=\"dl-venom_sacs\">Venom Sacs</link></u>"
+  },
+  {
+    "Id": "dl-mountain_breaker",
+    "Name": "Mountain Breaker",
+    "Type": "Rule",
+    "Description": "The model's Charge Range rolls towards units containing Height 5 are <b>Maximised</b>.\n<u><link=\"rulebook-impact_hits\">Impact Hits</link></u> gain <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3, towards Height 5)</link></u>."
+  },
+  {
+    "Id": "dl-omniscience",
+    "Name": "Omniscience",
+    "Type": "Rule",
+    "Description": "If one or more models with <u>Omniscience</u> have neither Marched nor Charged in this Player Turn, the owner's limit on Excess Magic is increased by 2."
+  },
+  {
+    "Id": "dl-path_of_destruction",
+    "Name": "Path of Destruction",
+    "Type": "Rule",
+    "Description": "The model part can allocate its <u><link=\"rulebook-stomp_attack\">Stomp Attack</link></u> onto Health Pools of Height 4 or less (rather than 0-1). If the model part’s <u><link=\"rulebook-stomp_attack\">Stomp Attack</link></u> is allocated towards a Health Pool with Height (3–4), the total number of hits is halved, rounding fractions up."
+  },
+  {
+    "Id": "dl-piercing_spike",
+    "Name": "Piercing Spike",
+    "Type": "Rule",
+    "Description": "+1 AP."
+  },
+  {
+    "Id": "dl-razor_tentacles",
+    "Name": "Razor Tentacles",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-zeal\">Zeal</link></u> while Engaged with the Flank or Rear Facing of an enemy unit."
+  },
+  {
+    "Id": "dl-revoke_the_mandate_of_heaven",
+    "Name": "Revoke the Mandate of Heaven",
+    "Type": "Rule",
+    "Description": "Each Character or model with <i>Dragon</i> that either:\n\n• Breaks from a <u><link=\"rulebook-round_of_combat\">Round of Combat</link></u> in which a unit containing Tergon Khan was Engaged, or\n• Selects <u><link=\"rulebook-flee_move\">Flee!</link></u> as a <u><link=\"rulebook-charge_reactions\"></link>Charge Reaction</u> when a unit containing Tergon Khan declared a Charge,\n\nSuffers D3 hits with Str 6, AP 3, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u> and <u><link=\"rulebook-zeal\">Zeal</link></u> (<b>against</b> <i>Dragon</i>)."
+  },
+  {
+    "Id": "dl-rising_star",
+    "Name": "Rising Star",
+    "Type": "Rule",
+    "Description": "Each time attacks made by the model kill an enemy model in a Duel, the model gains a +1 Combat Score modifier for the rest of the game."
+  },
+  {
+    "Id": "dl-segmented_shell",
+    "Name": "Segmented Shell",
+    "Type": "Rule",
+    "Description": "Attacks with <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (X)</link></u> against the model reduce their 'X' by 1 (to a minimum of 1)."
+  },
+  {
+    "Id": "dl-smother",
+    "Name": "Smother",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-melee Attacks\">Melee Attacks</link></u> towards a model with Height (X) gain +1 to hit and +1 to wound."
+  },
+  {
+    "Id": "dl-smothering_coils",
+    "Name": "Smothering Coils",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-zeal\">Zeal (against Scoring)</link></u>."
+  },
+  {
+    "Id": "dl-sorcerous_antennae",
+    "Name": "Sorcerous Antennae",
+    "Type": "Rule",
+    "Description": "During the 'Siphon the Veil' step of your Magic Phase, gain one Magic Dice for each unit containing this Manifestation."
+  },
+  {
+    "Id": "dl-spear_of_infinity",
+    "Name": "Spear of Infinity (DL)",
+    "Type": "Rule",
+    "Description": "Casting Value: 6\nRange: 24\"\nDuration: Instant\nType: Damage, Hex, Missile, Replicable\n\nEffect:\nThe target suffers 1 hit with Str 2, AP 2, <u><link=\"rulebook-area_attack\">Area Attack</link></u> (1x5), <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (Str 4, AP 3, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds</link></u> (2)), and <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>.\nHits from Spear of Infinity gain +1 Str for each spell successfully cast before this spell in this Magic Phase (including other instances of Spear of Infinity)."
+  },
+  {
+    "Id": "dl-strixian_spirit",
+    "Name": "Strixian Spirit",
+    "Type": "Rule",
+    "Description": "The model’s Height is changed to 5.\nIn addition, its HP are <b>set</b> to 7, its Charge Speed and Mobility are both <b>set</b> to 7\", and it gains <u><link=\"rulebook-fly\">Fly</link></u>, <u><link=\"rulebook-light_troops\">Light Troops</link></u>, <u><link=\"rulebook-solitary\">Solitary</link></u>, <u><link=\"rulebook-stomp_attack\">Stomp Attack (D6 hits)</link></u>, and <u><link=\"rulebook-terror\">Terror</link></u>."
+  },
+  {
+    "Id": "dl-swift_anger",
+    "Name": "Swift Anger",
+    "Type": "Rule",
+    "Description": "Whenever the model loses a Health Point, it gains +1 Agi.\nWhenever it <u><link=\"rulebook-recover\">Recovers</link></u> or <u><link=\"rulebook-raise\">Raises</link></u> a Health Point, it suffers -1 Agi."
+  },
+  {
+    "Id": "dl-tightening_grasp",
+    "Name": "Tightening Grasp",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-grind_attack\">Grind Attack (X hits)</link></u>.\nAfter each Round of Combat, 'X' increases by 1 (e.g. <u><link=\"rulebook-grind_attack\">Grind Attack (1 hit)</link></u> becomes <u><link=\"rulebook-grind_attack\">Grind Attack (2 hits)</link></u>). When the model is not Engaged in Combat, 'X' is set to 1.\nWhen a model part with Tightening Grasp is in the second rank, and not in contact with any enemy model, it can make all its hits from <u><link=\"rulebook-grind_attack\">Grind Attack</link></u> across models directly in front of it in the Front Rank."
+  },
+  {
+    "Id": "dl-torporous_tendrils",
+    "Name": "Torporous Tendrils",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-afflict\">Afflict (-2 Agi)</link></u>."
+  },
+  {
+    "Id": "dl-trampling_hooves",
+    "Name": "Trampling Hooves",
+    "Type": "Rule",
+    "Description": "Model parts without <i>Mount</i> or <i>Construct</i> gain <u><link=\"rulebook-grind_attack\">Grind Attack</link></u> (D3, Str 5 AP 2, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>)."
+  },
+  {
+    "Id": "dl-trophy_for_the_collection",
+    "Name": "Trophy for the Collection",
+    "Type": "Rule",
+    "Description": "When an enemy Character is removed as a casualty as a result of <u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u> from a model part on this model without <i>Mount</i> or <i>Construct</i>, add+3 to the model’s side’s Combat Score during this Round of Combat."
+  },
+  {
+    "Id": "dl-unhinging_jaw",
+    "Name": "Unhinging Jaw",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-zeal\">Zeal (against Height 3-5)</link></u>."
+  },
+  {
+    "Id": "dl-unholy_appetite",
+    "Name": "Unholy Appetite",
+    "Type": "Rule",
+    "Description": "After a Round of Combat in which at least one attack with <b>Unholy Appetite</b> has caused a HP loss, all attacks with <b>Unholy Appetite</b> gain <u><link=\"rulebook-hatred\">Hatred</link></u> until the end of the next Player Turn."
+  },
+  {
+    "Id": "dl-unnatural_roots",
+    "Name": "Unnatural Roots",
+    "Type": "Rule",
+    "Description": "A unit containing Unnatural Roots gains <u><link=\"rulebook-resolute\">Resolute</link></u>."
+  },
+  {
+    "Id": "dl-veil_stalker",
+    "Name": "Veil Stalker",
+    "Type": "Rule",
+    "Description": "For every successfully cast spell in the opponents previous Magic Phase, this unit’s <u><link=\"rulebook-ambush\">Ambush</link></u> roll gains one instance of <b>Maximised</b>."
+  },
+  {
+    "Id": "dl-venom_sacs",
+    "Name": "Venom Sacs",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-poison_attacks\">Poison Attacks (Melee & Shooting)</link></u>."
+  },
+  {
+    "Id": "dl-whipcrack_tail",
+    "Name": "Whipcrack Tail",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u> gain +1 to hit."
+  },
+  {
+    "Id": "dl-wings",
+    "Name": "Wings",
+    "Type": "Rule",
+    "Description": "The model’s Charge Speed and Mobility are both <b>set</b> to 7\", and it gains <u><link=\"rulebook-fly\">Fly</link></u>."
+  },
+  {
+    "Id": "dl-writhing_nightmares",
+    "Name": "Writhing Nightmares",
+    "Type": "Rule",
+    "Description": "Enemy units in contact with one or more models with Writhing Nightmares suffer -1 Dis."
+  }
+]
