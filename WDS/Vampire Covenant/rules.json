@@ -1,0 +1,344 @@
+[
+  {
+    "Id": "vc-ancient_blood_power",
+    "Name": "Ancient Blood Power",
+    "Type": "Rule",
+    "Description": "Bloodline Vampire Counts can take the Ancient Blood Power of their Bloodline instead of taking a Blood Power. All Ancient Blood Powers are Legendary."
+  },
+  {
+    "Id": "vc-arcane_knowledge",
+    "Name": "Arcane Knowledge",
+    "Type": "Rule",
+    "Description": "The bearer selects a second Path of Magic: it knows one spell from this Path, in addition to its other spells, selected from the Apprentice Spell or Adept Spells (#1 - #4), and is otherwise not allowed to choose spells from this Path.\nIgnore this Path for the purpose of <u><link=\"vc-gates_of_the_netherworld\">Gates of the Netherworld</link></u>."
+  },
+  {
+    "Id": "vc-arise",
+    "Name": "Arise!",
+    "Type": "Rule",
+    "Description": "Choose one of the following effects, for each target:\n\n• The Rank-and-File part of the target <u><link=\"rulebook-raise\">Raises</link></u> HP equal to its Rsr value.\n• One Attachable Model in the target <u><link=\"rulebook-recover\">Recovers</link></u> HP equal to its Rsr value.\n\nThe following models cannot <u><link=\"rulebook-recover\">Recover</link></u> more than 2 HP from this spell each Magic Phase:\n\n• Height 4-5 models with <u><link=\"rulebook-solitary\">Solitary</link></u>\n• Characters and models with <u><link=\"rulebook-war_platform\">War Platform</link></u>."
+  },
+  {
+    "Id": "vc-ashes_to_ashes",
+    "Name": "Ashes to Ashes",
+    "Type": "Rule",
+    "Description": "Units entirely with <u>Autonomous</u> may perform <u><link=\"rulebook-march_move\">March Moves</link></u> as normal despite being <u><link=\"rulebook-undead\">Undead</link></u>, even when outside the range of <u><link=\"rulebook-commanding_presence\">Commanding Presence</link></u> of any friendly models."
+  },
+  {
+    "Id": "vc-aura_of_undeath",
+    "Name": "Aura of Undeath",
+    "Type": "Rule",
+    "Description": "During its Shooting Phase, the model part can make a Shooting Attack that targets all enemy units within 12\" of the model (including those Engaged in Combat and outside Front Arc and/or Line of Sight).\nThis attack can be used even if the Altar is Engaged in Combat.\nEach target suffers D6 hits with a Strength equal to the current Game Turn number, Armour Penetration 2, and <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>."
+  },
+  {
+    "Id": "vc-autonomous",
+    "Name": "Autonomous",
+    "Type": "Rule",
+    "Description": "Units entirely with <u><link=\"vc-autonomous\">Autonomous</link></u> may perform March Moves as normal despite being Undead, even when outside the range of <u><link=\"rulebook-commanding_presence\">Commanding Presence</link></u> of any friendly models."
+  },
+  {
+    "Id": "vc-awaken",
+    "Name": "Awaken",
+    "Type": "Rule",
+    "Description": "The model can <u><link=\"rulebook-raise\">Raise</link></u> Health Points above a unit's starting size for the units stated within brackets (X). However, units cannot be increased beyond  the unmodified maximum unit size (that is written in their unit entry). A unit's starting size is the size of the unit as written on the Army List or the size of the unit when it is <u><link=\"rulebook-summoned_units\">Summoned</link></u>."
+  },
+  {
+    "Id": "vc-banner_of_eldritch_might",
+    "Name": "Banner of Eldritch Might",
+    "Type": "Rule",
+    "Description": "Each turn, if the unit has been a target of at least one successfully cast friendly spell it gains <u><link=\"rulebook-fight_in_extra_rank\">Fight in Extra Rank</link></u>, with Duration: One Turn.\n\nIn addition, during your Magic Phase, all spells targeting <b>only</b> the bearer’s unit gain a +1 modifier to their Casting Rolls."
+  },
+  {
+    "Id": "vc-bestial_bulk",
+    "Name": "Bestial Bulk",
+    "Type": "Rule",
+    "Description": "The model’s Height is changed to 3, its base size is changed to 40×40 mm, it gains <u><link=\"vc-unholy_appetite\">Unholy Appetite</link></u>, and +1 Res."
+  },
+  {
+    "Id": "vc-black_standard_of_zagvozd",
+    "Name": "Black Standard of Zagvozd",
+    "Type": "Rule",
+    "Description": "Melee Attacks made by <i>Skeleton</i> model parts without <i>Mount</i> in the bearer’s unit gain +1 to-hit."
+  },
+  {
+    "Id": "vc-blood_magic",
+    "Name": "Blood Magic",
+    "Type": "Rule",
+    "Description": "The bearer cannot know the Hereditary Spell, or have it as a <u><link=\"rulebook-bound_spells\">Bound Spell</link></u>, in any way.\nEach time the bearer successfully casts a Learned Spell, you <b>may</b> discard one Magic Dice to successfully cast <u><link=\"vc-arise\">Arise!</link></u>, targeting only the bearer's unit."
+  },
+  {
+    "Id": "vc-blood_powers",
+    "Name": "Blood Powers",
+    "Type": "Rule",
+    "Description": "Vampire Counts and Vampire Courtiers <b>must purchase</b> unique model rules called '<u>Blood Powers</u>'."
+  },
+  {
+    "Id": "vc-cacophony_of_suffering",
+    "Name": "Cacophony of Suffering",
+    "Type": "Rule",
+    "Description": "Shooting Weapon.\nAim X+, Range 12\", Shots HP/2 *, Str **, AP 10\n\n<u><link=\"rulebook-automatic_hits\">Automatic Hits</link></u>, * Half of Varyag's HP (rounded up), ** To-wound-rolls are set to 5+, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>, <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>, <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>"
+  },
+  {
+    "Id": "vc-chilling_howl",
+    "Name": "Chilling Howl",
+    "Type": "Rule",
+    "Description": "Aim Auto, Range 8\", Shots HP*, Str 9, AP 10\n\nAttack Attributes: <u><link=\"rulebook-automatic_hits\">Automatic Hits</link></u>, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>, <u><link=\"rulebook-psychic_attacks\">Psychic Attacks</link></u>, <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>\n\n* The number of shots is equal to the model's current number of HP."
+  },
+  {
+    "Id": "vc-chilling_shriek",
+    "Name": "Chilling Shriek",
+    "Type": "Rule",
+    "Description": "When the model part allocates Attacks, it may choose to exchange all of its <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attacks</link></u> for a <u><link=\"rulebook-grind_attack\">Grind Attack</link></u> (HP*, Str 9, AP 10, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, <u><link=\"rulebook-psychic_attacks\">Psychic Attacks</link></u>, <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>)\n\n* The number of hits is equal to the model's current number of HP."
+  },
+  {
+    "Id": "vc-commandment",
+    "Name": "Commandment",
+    "Type": "Rule",
+    "Description": "The Defensive Skill and Offensive Skill of Rank-and-File models in the bearer's unit are <b>set</b> to 6."
+  },
+  {
+    "Id": "vc-coven_of_skulls",
+    "Name": "Coven of Skulls",
+    "Type": "Rule",
+    "Description": "When the Collective of Varyag casts Arise! (Hereditary Spell), they may choose to set the spell’s Range to 6\" and give it the Type: Aura. This choice is declared when choosing targets."
+  },
+  {
+    "Id": "vc-crimson_rage",
+    "Name": "Crimson Rage",
+    "Type": "Rule",
+    "Description": "The bearer gains <u><link=\"rulebook-hatred\">Hatred</link></u>, and its <u><link=\"vc-vampiric\">Vampiric</link></u> rolls are <b>Maximised</b>."
+  },
+  {
+    "Id": "vc-cursed_medallion",
+    "Name": "Cursed Medallion",
+    "Type": "Rule",
+    "Description": "During Pre-game Selections, choose a single model unit on the opponent's Army List. (Remember that all Characters are single model units).\nThe wearer gains <u><link=\"rulebook-hatred\">Hatred</link></u> (chosen model) and <u><link=\"rulebook-zeal\">Zeal</link></u> (chosen model)."
+  },
+  {
+    "Id": "vc-dance_of_death",
+    "Name": "Dance of Death",
+    "Type": "Rule",
+    "Description": "For every Health Point Lady Chryselie inflicts with a <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attack</link></u>:\n\n• Immediately roll another Standard Melee Attack allocated at the same Health Pool as the initial attack.\n• Resolve these attacks before removing any casualties.\n• These new attacks do not generate any further attacks."
+  },
+  {
+    "Id": "vc-eternal_duellist",
+    "Name": "Eternal Duellist",
+    "Type": "Rule",
+    "Description": "The bearer’s <u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u> ignore <u><link=\"rulebook-parry\">Parry</link></u>, and <b>must</b> reroll natural to-hit and to-wound rolls of '1'."
+  },
+  {
+    "Id": "vc-eternity_gem",
+    "Name": "Eternity Gem",
+    "Type": "Rule",
+    "Description": "The bearer's model gains <u><link=\"rulebook-immune\">Immune</link></u> (<u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>).\nWhen the model suffers a wound from an attack with <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (X)</link></u>, reduce the amount of wounds by 1, to a minimum of 1."
+  },
+  {
+    "Id": "vc-ever_growing",
+    "Name": "Ever Growing",
+    "Type": "Rule",
+    "Description": "Whenever the Collective of Varyag is the target of <u><link=\"vc-arise\">Arise!</link></u> (Hereditary Spell), they can <u><link=\"rulebook-raise\">Raise</link></u> Health Points above their number of starting Health Points, to a maximum of twice their starting Health Points."
+  },
+  {
+    "Id": "vc-extended_chassis",
+    "Name": "Extended Chassis",
+    "Type": "Rule",
+    "Description": "The Dark Coach's base size is changed to 50×150mm, and gains one additional Phantom Host."
+  },
+  {
+    "Id": "vc-flying_horror",
+    "Name": "Flying Horror",
+    "Type": "Rule",
+    "Description": "The model gains +2\" Cha and +2\" Mob, <u><link=\"rulebook-fly\">Fly</link></u> and <u><link=\"rulebook-swiftstride\">Swiftstride</link></u>."
+  },
+  {
+    "Id": "vc-gates_of_the_netherworld",
+    "Name": "Gates of the Netherworld",
+    "Type": "Rule",
+    "Description": "A Vampire Covenant army <b>must</b> include at least 1 Character with <u>Gates of the Netherworld</u>.\n\n• If the model has selected Evocation as its Path of Magic: whenever the model successfully casts the Hereditary Spell, the target of the spell is considered to have +1 Rsr.\n\n• If the model has seleted a different path than Evocation as its Path of Magic: the model knows the Apprentice Spell (#1) in Evocation in addition to its other spells."
+  },
+  {
+    "Id": "vc-ghostly_form",
+    "Name": "Ghostly Form",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-aegis\">Aegis</link></u> (3+, against non-<u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>) and <u><link=\"rulebook-aegis\">Aegis (5+)</link></u>."
+  },
+  {
+    "Id": "vc-ghoul_lord",
+    "Name": "Ghoul Lord",
+    "Type": "Rule",
+    "Description": "The bearer and all Rank-and-File models in the bearer's unit gain <u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>."
+  },
+  {
+    "Id": "vc-great_monstrous_revenant",
+    "Name": "Great Monstrous Revenant",
+    "Type": "Rule",
+    "Description": "The Monstrous Revenant gains <u><link=\"rulebook-stomp_attack\">Stomp Attacks</link></u>(D3) and its base size is changed to 60×100mm."
+  },
+  {
+    "Id": "vc-hypnotic_pendant",
+    "Name": "Hypnotic Pendant",
+    "Type": "Rule",
+    "Description": "The wearer and all Rank-and-File models with Height 1-2 in its unit gain <u><link=\"rulebook-parry\">Parry</link></u>."
+  },
+  {
+    "Id": "vc-lahmia",
+    "Name": "Lahmia",
+    "Type": "Rule",
+    "Description": "The bearer’s Armour is <b>set</b> to 1, it gains <u><link=\"rulebook-elven_finesse\">Elven Finesse</link></u> and loses <i>Metal Armour</i>.\nAdditionally, if the model is of Height 1–2, it gains <u><link=\"rulebook-distracting\">Distracting (1)</link></u>."
+  },
+  {
+    "Id": "vc-legend_of_the_black_king",
+    "Name": "Legend of the Black King",
+    "Type": "Rule",
+    "Description": "+1 Arm, <u><link=\"rulebook-aegis\">Aegis (4+)</link></u>."
+  },
+  {
+    "Id": "vc-lich",
+    "Name": "Lich",
+    "Type": "Rule",
+    "Description": "If Height 1–4, the model gains <u><link=\"rulebook-regeneration\">Regeneration</link></u> (5+).\nWhen the model casts Arise!, it may choose to set the spell’s Range to 6\" and give it the Type: Aura (this choice is declared when selecting targets).\nIn addition, the model has access to Cosmology in addition to its normal Paths."
+  },
+  {
+    "Id": "vc-meeting_of_minds",
+    "Name": "Meeting of Minds (VC)",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"vc-necromantic_aura\">Necromantic Aura</link></u>."
+  },
+  {
+    "Id": "vc-mesmerising_gaze",
+    "Name": "Mesmerising Gaze",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-afflict\">Afflict (-1 Att, -1 Off)</link></u>. Only Character models are affected by this instance of <u><link=\"rulebook-afflict\">Afflict</link></u>."
+  },
+  {
+    "Id": "vc-monster_hunter",
+    "Name": "Monster Hunter",
+    "Type": "Rule",
+    "Description": "The bearer gains <u><link=\"rulebook-multiple_wounds\">Multiple Wounds</link></u> (2, towards Height 4-5)."
+  },
+  {
+    "Id": "vc-mysteries_of_the_night",
+    "Name": "Mysteries of the Night",
+    "Type": "Rule",
+    "Description": "The bearer's Path Access is replaced with Shamanism and Witchcraft."
+  },
+  {
+    "Id": "vc-necromantic_aura",
+    "Name": "Necromantic Aura",
+    "Type": "Rule",
+    "Description": "All friendly units within 6\" of one or more models with <u>Necromantic Aura</u> reduce the number of Health Point losses caused by <u><link=\"vc-ashes_to_ashes\">Ashes to Ashes</link></u> and <u><link=\"rulebook-unstable\">Unstable</link></u> by 1."
+  },
+  {
+    "Id": "vc-necromantic_staff",
+    "Name": "Necromantic Staff",
+    "Type": "Rule",
+    "Description": "The wielder gains <u><link=\"rulebook-channel\">Channel</link></u>(1) and can cast <u><link=\"vc-arise\">Arise!</link></u> (Hereditary Spell) as a <u><link=\"rulebook-bound_spell\">Bound Spell (5+)</link></u>, with the following changes : Range is <b>set</b> to 6\", and it gains Type: Aura."
+  },
+  {
+    "Id": "vc-nights_crown",
+    "Name": "Night's Crown",
+    "Type": "Rule",
+    "Description": "Attacks against the bearer suffer -1 to-wound."
+  },
+  {
+    "Id": "vc-no_rest_for_the_wicked",
+    "Name": "No Rest for the Wicked",
+    "Type": "Rule",
+    "Description": "Friendly Rank-and-File models in units within 6\" benefit from <u><link=\"rulebook-regeneration\">Regeneration (6+)</link></u>.\n\nIn addition:\n\n• Ghasts benefit from Regeneration (4+).\n• Models from 'Core' benefit from <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-regeneration\">Regeneration</link></u> (+1, max. 5+))"
+  },
+  {
+    "Id": "vc-reapers_harvest",
+    "Name": "Reaper's Harvest",
+    "Type": "Rule",
+    "Description": "Strength <b>set</b> to 10, Armour Penetration <b>set</b> to 10, <u><link=\"rulebook-divine_attacks\">Divine Attacks</link></u> and <u><link=\"rulebook-psychic_attacks\">Psychic Attacks</link></u>."
+  },
+  {
+    "Id": "vc-sangreal",
+    "Name": "Sangreal",
+    "Type": "Rule",
+    "Description": "The bearer gains +1 Arm and the model part with <i>Vampire</i> gains <u><link=\"rulebook-fury\">Fury</link></u>."
+  },
+  {
+    "Id": "vc-soul_tether",
+    "Name": "Soul Tether",
+    "Type": "Rule",
+    "Description": "The model can cast <u><link=\"vc-arise\">Arise!</link></u> as a Bound Spell (5+), with the following changes: Range is set to 6\", and it gains Type: Aura."
+  },
+  {
+    "Id": "vc-storm_caller",
+    "Name": "Storm Caller",
+    "Type": "Rule",
+    "Description": "All units within 12\" of the bearer's model gains <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u>."
+  },
+  {
+    "Id": "vc-strigoi",
+    "Name": "Strigoi",
+    "Type": "Rule",
+    "Description": "The bearer’s Armour is <b>set</b> to 0, its HP are <b>set</b> to 4, it gains <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u>) and loses <i>Metal Armour</i>. Additionally, if it is without <i>Mount</i>, it gains <u><link=\"rulebook-regeneration\">Regeneration (4+)</link></u>."
+  },
+  {
+    "Id": "vc-the_dead_arise",
+    "Name": "The Dead Arise",
+    "Type": "Rule",
+    "Description": "The model can cast <u>The Dead Arise</u> as a <u><link=\"rulebook-bound_spell\">Bound Spell</link></u> (5+):\n\n<b>The Dead Arise</b>: Range: 12\", Type : Ground, Duration : Instant.\n\n<u><link=\"rulebook-summoned_units\">Summon</link></u> a Skeletons or Zombies unit. Declare which when selecting the target. The unit has a number of Health Points corresponding to the Rsr value of the unit. All upgrades except Command Group Options are allowed. Note: All models must be placed within the spell's Range, with at least one model touching the target point."
+  },
+  {
+    "Id": "vc-thirsty_rapiers",
+    "Name": "Thirsty Rapiers",
+    "Type": "Rule",
+    "Description": "Paired Weapons. <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>.\nFor every Health Point loss dealt with this Weapon, immediately roll a D6: on 5+, Lady Chrysélie <u><link=\"rulebook-recover\">Recovers</link></u> a single Health Point. However, all <u><link=\"vc-vampiric\">Vampiric</link></u> rolls she makes automatically fail."
+  },
+  {
+    "Id": "vc-true_thirst",
+    "Name": "True Thirst",
+    "Type": "Rule",
+    "Description": "+1 Str, +1 AP, <u><link=\"vc-unholy_appetite\">Unholy Appetite</link></u> and <u><link=\"vc-vampiric\">Vampiric (3+)</link></u>.\nIf the wielder's model has Height 4 or more, the wielder gain <u><link=\"vc-vampiric\">Vampiric (5+)</link></u> instead of <u><link=\"vc-vampiric\">Vampiric (3+)</link></u>."
+  },
+  {
+    "Id": "vc-unbreakable_will",
+    "Name": "Unbreakable Will",
+    "Type": "Rule",
+    "Description": "During Combat Choices, select a single friendly unit Engaged in the same Combat as the bearer (this can be its own unit): this unit gains <u><link=\"rulebook-stubborn\">Stubborn</link></u>, with Duration: End of Turn."
+  },
+  {
+    "Id": "vc-unholy_appetite",
+    "Name": "Unholy Appetite",
+    "Type": "Rule",
+    "Description": "After a Round of Combat in which at least one attack with <u>Unholy Appetite</u> caused any HP loss, all attacks from the same unit with <u>Unholy Appetite</u> gain <u><link=\"rulebook-hatred\">Hatred</link></u> until the end of the next Player Turn."
+  },
+  {
+    "Id": "vc-unholy_conduit",
+    "Name": "Unholy Conduit",
+    "Type": "Rule",
+    "Description": "Friendly units within 6\" of the model benefit from <u><link=\"autonomous\">Autonomous</link></u>."
+  },
+  {
+    "Id": "vc-unliving_shield",
+    "Name": "Unliving Shield",
+    "Type": "Rule",
+    "Description": "Enemy models cannot allocate Melee Attacks towards a Necromancer as long as they can allocate Attacks towards a model with Unliving Shield in the same unit as the Necromancer. This rule cannot be used if there are also models with Vampiric in the same unit as the Necromancer."
+  },
+  {
+    "Id": "vc-unnatural_activity",
+    "Name": "Unnatural Activity",
+    "Type": "Rule",
+    "Description": "Friendly units within 6\" of one or more models with <u>Unnatural Activity</u> benefit from +2 Off and +2 Agi."
+  },
+  {
+    "Id": "vc-vampiric",
+    "Name": "Vampiric",
+    "Type": "Rule",
+    "Description": "At the end of each Melee Phase, check and resolve the following effects for all models with <u>Vampiric</u>:\n\n• <u>Character</u> (or <u><link=\"rulebook-attachable_models\">Attachable Model</link></u>): if at least one attack with <u>Vampiric</u> made by the Character (or Attachable Model) caused any HP loss against enemy units,the model with <u>Vampiric</u> can make a single <u>Vampiric</u> roll.\nIf successful, the model <u><link=\"rulebook-recover\">Recovers</link></u> a single HP.\n\n• <u>Rank-and-File model</u>: if at least one attack with <u>Vampiric</u> made by a Rank-and-File model in the unit caused any HP loss against enemy units, the unit can make a single <u>Vampiric</u> roll.\nIf successful, the units Rank-and-File Health Pool <u><link=\"rulebook-raise\">Raises</link></u> a single HP.\n\nA <u>Vampiric</u> roll is successful if the D6 scores X+, where 'X' is the number stated within brackets. If a unit or Character has multiple model parts with this <u><link=\"rulebook-attack_attributes\">Attack Attribute</link></u> that each caused a HP loss,use the best value."
+  },
+  {
+    "Id": "vc-vetala",
+    "Name": "Vetala",
+    "Type": "Rule",
+    "Description": "The bearer gains <u><link=\"vc-awaken\">Awaken</link></u> (Bat Swarms, Dire Wolves, Great Bats, Zombies), <u><link=\"rulebook-disciplined\">Disciplined</link></u>, <u><link=\"vc-unholy_conduit\">Unholy Conduit</link></u>, and <u><link=\"vc-vampiric\">Vampiric (4+)</link></u>."
+  },
+  {
+    "Id": "vc-wail_of_woe",
+    "Name": "Wail of Woe",
+    "Type": "Rule",
+    "Description": "Aim Auto, Range 8\", Shots D6+2, Str 4, AP 1, Hits automatically, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>"
+  }
+]

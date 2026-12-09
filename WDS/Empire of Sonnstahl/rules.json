@@ -1,0 +1,362 @@
+[
+  {
+    "Id": "eos-a_koelhunds_chase",
+    "Name": "A Koelhund's chase",
+    "Type": "Rule",
+    "Description": "Rolls for Charge Range and Pursue Distance by the model’s unit gain <b>Maximized</b>."
+  },
+  {
+    "Id": "eos-aim_for_the_weak_spot",
+    "Name": "Aim for the Weak Spot!",
+    "Type": "Rule",
+    "Description": "If an attack with Aim for the Weak Spot! wounds with a to-wound roll of '6', neither <u><link=\"rulebook-aegis\">Aegis</link></u> nor <u><link=\"rulebook-regeneration\">Regeneration</link></u> Saves can be taken against it, including against models with <u><link=\"rulebook-aegis\">Aegis</link></u> or <u><link=\"rulebook-regeneration\">Regeneration</link></u> Saves with conditional applications."
+  },
+  {
+    "Id": "eos-aura_of_power",
+    "Name": "Aura of Power",
+    "Type": "Rule",
+    "Description": "Units within 8\" of one or more friendly models with <>Aura of Power</u> benefit from +2 Def and +2 Off.\nModel parts with <i>Mount</i> are not affected."
+  },
+  {
+    "Id": "eos-banner_of_unity",
+    "Name": "Banner of Unity",
+    "Type": "Rule",
+    "Description": "Whenever the bearer's unit is targeted by an Order, it may immediately give that same Order (for free) to up to two <u><link=\"eos-support_unit\">Support Unit</link></u> within 8\" (of itself)."
+  },
+  {
+    "Id": "eos-blacksteel",
+    "Name": "Blacksteel",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-immune\">Immune</link></u> (<u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>). +1 Arm, and if the wearer is without <i>Mount</i>, it gains an additional +1 Arm."
+  },
+  {
+    "Id": "eos-blessings",
+    "Name": "Blessings",
+    "Type": "Rule",
+    "Description": "A unit containing <u>Blessings</u> gains <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u>). Model parts with <i>Mount</i> are not affected. The model can cast the following three Bound Spells (3+), with Type: Caster, and Duration: One Turn.\n\n<u>Blessings</u>:\t\t\t<u>Effects</u>:\n\n• Ullor's Blessing\t\tThe target's unit gains <u><link=\"rulebook-aegis\">Aegis</link></u> (5+, against <u><link=\"rulebook-melee_attack\">Melee Attacks</link></u>).\n\n• Sunna's Blessing\t\tThe target's unit gains <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>.\n\t\t\t\tEach enemy unit in contact with the target's unit when the spell is cast,\n\t\t\t\tsuffers D6 hits with Str 4, AP 0, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, and <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>.\n\n• Volund's Blessing\tThe target's unit gains <u><link=\"rulebook-zeal\">Zeal</link></u>."
+  },
+  {
+    "Id": "eos-brace_for_impact",
+    "Name": "Brace For Impact!",
+    "Type": "Rule",
+    "Description": "The target gains <u><link=\"rulebook-fight_in_extra_rank\">Fight in Extra Rank</link></u> and <u><link=\"rulebook-shoot_in_extra_rank\">Shoot in Extra Rank</link></u>."
+  },
+  {
+    "Id": "eos-brace_of_pistols",
+    "Name": "Brace of Pistols",
+    "Type": "Rule",
+    "Description": "Aim X+, Range 12\", Shots 2, Str 4, AP 2, Counts as Paired Weapons when Engaged in Combat, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>, <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>"
+  },
+  {
+    "Id": "eos-cannon",
+    "Name": "Cannon",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 48\", Shots 1, Str 5, AP 2, <u><link=\"rulebook-area_attack\">Area Attack (1×3)</link></u>, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (Str 10, AP 4, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3+1)</link></u>)"
+  },
+  {
+    "Id": "eos-cavalry_pick",
+    "Name": "Cavalry Pick",
+    "Type": "Rule",
+    "Description": "+2 AP."
+  },
+  {
+    "Id": "eos-cut_the_head_of_the_snake",
+    "Name": "Cut the head of the Snake!",
+    "Type": "Rule",
+    "Description": "The target gains <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u> (against Characters) and <u><link=\"rulebook-fury\">Fury</link></u> (against units containing a Character)"
+  },
+  {
+    "Id": "eos-death_warrant",
+    "Name": "Death Warrant",
+    "Type": "Rule",
+    "Description": "+1 Att, +1 Str, and +1 AP, for each friendly <u><link=\"eos-parent_unit\">Parent Units</link></u> and <u><link=\"eos-support_unit\">Support Units</link></u> of Height 1 Engaged in the same Combat, including the wielder’s unit if applicable."
+  },
+  {
+    "Id": "eos-divine_jurisdiction",
+    "Name": "Divine Jurisdiction",
+    "Type": "Rule",
+    "Description": "All Inquisitors may give <u><link=\"eos-steady_men\">Steady, Men!</link></u> Order to their own Units.\nIn addition, an Army List containing Heinrich Falkenbach changes the following Orders:\n\n• <u><link=\"eos-brace_for_impact\">Brace For Impact!</link></u> changes into: <u><link=\"eos-cut_the_head_of_the_snake\">Cut the head of the Snake!</link></u>: The target gains <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u> (against Characters) and <u><link=\"rulebook-fury\">Fury</link></u> (Units containing a Character).\n\n• <u><link=\"eos-ready_aim_fire\">Ready! Aim! Fire!</link></u> changes into <u><link=\"eos-aim_for_the_weak_spot\">Aim for the Weak Spot!</link></u>: If an attack with Aim for the Weak Spot! wounds with a to-wound roll of ‘6’, neither <u><link=\"rulebook-aegis\">Aegis</link></u> nor <u><link=\"rulebook-regeneration\">Regeneration</link></u> Saves can be taken against it."
+  },
+  {
+    "Id": "eos-exemplars_flame",
+    "Name": "Exemplar's Flame",
+    "Type": "Rule",
+    "Description": "The bearer can cast <u><link=\"rulebook-corruption_of_tin\">Corruption of Tin</link></u> (Alchemy) as a <u><link=\"rulebook-bound_spell\">Bound Spell</link></u> (3+)."
+  },
+  {
+    "Id": "eos-fanatical_devotion",
+    "Name": "Fanatical Devotion",
+    "Type": "Rule",
+    "Description": "Models in a Unit containing Brother Tomaz benefit from <u><link=\"rulebook-regeneration\">Regeneration (6+)</link></u> and Model Parts without <i>Mount</i> benefit from <u><link=\"rulebook-hatred\">Hatred</link></u>."
+  },
+  {
+    "Id": "eos-fire_on_impact",
+    "Name": "Fire on Impact!",
+    "Type": "Rule",
+    "Description": "The model part gains <u><link=\"rulebook-devastating_charge\">Devastating Charge</link></u> (always Str 4, always AP 2, always Agi 10)."
+  },
+  {
+    "Id": "eos-first_knight",
+    "Name": "First Knight",
+    "Type": "Rule",
+    "Description": "While the model is joined to a unit of Knightly Orders or Electoral Cavalry, the unit benefits from <u><link=\"eos-parent_unit\">Parent Unit</link></u>."
+  },
+  {
+    "Id": "eos-great_tactician",
+    "Name": "Great Tactician",
+    "Type": "Rule",
+    "Description": "The model may give one additional Order."
+  },
+  {
+    "Id": "eos-gregors_holy_hammer",
+    "Name": "Gregor's Holy Hammer",
+    "Type": "Rule",
+    "Description": "Hand weapon, +1 Str +1 AP, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds</link></u> (2, against <u><link=\"rulebook-aegis\">Aegis</link></u> or <u><link=\"rulebook-regeneration\">Regeneration</link></u>*).\n*Including against models with <u><link=\"rulebook-aegis\">Aegis</link></u> or <u><link=\"rulebook-regeneration\">Regeneration</link></u> Saves with conditional applications."
+  },
+  {
+    "Id": "eos-hammer_of_witches",
+    "Name": "Hammer of Witches",
+    "Type": "Rule",
+    "Description": "Att <b>set</b> to 5.\nIn addition, the wielder benefits from +1 Str, and +1 AP when attacking a unit containing a model with a <u><link=\"rulebook-learned_spell\">Learned Spell</link></u>, or a unit that is under the effect of a spell with type <u><link=\"special-spell_type\">Augment</link></u>."
+  },
+  {
+    "Id": "eos-holy_relic",
+    "Name": "Holy Relic",
+    "Type": "Rule",
+    "Description": "Friendly units within 8\" of the model gain <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u>).\nModel parts with <i>Mount</i> are not affected.\n<u><link=\"rulebook-bound_spells\">Bound Spells</link></u> from <u><link=\"eos-blessings\">Blessings</link></u> cast by the rider have their Range <b>set</b> to 8\" and gain Types: Augment and Aura.\nThe model can cast <u><link=\"rulebook-fates_judgement\">Fate’s Judgement</link></u> (Divination) as a </u>Bound Spell (4+)</u>."
+  },
+  {
+    "Id": "eos-imperial_authority",
+    "Name": "Imperial Authority",
+    "Type": "Rule",
+    "Description": "At the start of each friendly Player Turn, each model with <u>Imperial Authority</u> may select one of the following effects, called 'Orders', and apply it to a single unit with duration: One Turn. The target unit must:\n\n• Be a <u><link=\"eos-parent_unit\">Parent</link></u> or <u><link=\"eos-support_unit\">Support Unit</link></u>.\n• Be the model's own unit or be within Range of the model's <u><link=\"rulebook-commading_presence\">Commanding Presence</link></u> or <u><link=\"rulebook-beacon_of_courage\">Beacon of Courage</link></u> (if it has one of these rules).\n• The chosen target cannot already be under the effect of an Order.\n\nOrders\t\t\tEffect:\n\n• <u><link=\"eos-brace_for_impact\">Brace For Impact!</link></u>\tThe target gains <u><link=\"rulebook-fight_in_extra_rank\">Fight in Extra Rank</link></u> and <u><link=\"rulebook-shoot_in_extra_rank\">Shoot in Extra Rank</link></u>.\n• <u><link=\"eos-on_the_double\">On The Double!</link></u>\t\tThe target gains +1\" Cha and +2\" Mob.\n• <u><link=\"eos-ready_aim_fire\">Ready! Aim! Fire!</link></u>\tThe target gains <u><link=\"rulebook-accurate\">Accurate</link></u>.\n• <u><link=\"eos-steady_men\">Steady, Men!</link></u>\t\tThe target gains <u><link=\"rulebook-disciplined\">Disciplined</link></u>, and its <u><link=\"rulebook-courage_tests\">Courage Tests</link></u> are Minimised."
+  },
+  {
+    "Id": "eos-imperial_detachment",
+    "Name": "Imperial Detachment",
+    "Type": "Rule",
+    "Description": "The unit replaces Parent Unit with Support Unit."
+  },
+  {
+    "Id": "eos-imperial_prince",
+    "Name": "Imperial Prince",
+    "Type": "Rule",
+    "Description": "The model part is equipped with a Hand Weapon enchanted with <u><link=\"eos-the_light_of_sonnstahl\">The Light of Sonnstahl</link></u>, and can only take up to 50 pts of Magic Items."
+  },
+  {
+    "Id": "eos-imperial_rocketeer",
+    "Name": "Imperial Rocketeer",
+    "Type": "Rule",
+    "Description": "Aim 5+, Range 48\", Shots 3, Str 6, AP 3, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2)</link></u>"
+  },
+  {
+    "Id": "eos-imperial_seal",
+    "Name": "Imperial Seal",
+    "Type": "Rule",
+    "Description": "+1 Dis, Arm is <b>set</b> to 6. <u><link=\"rulebook-fearless\">Fearless</link></u>."
+  },
+  {
+    "Id": "eos-irregulars",
+    "Name": "Irregulars",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u> and <u><link=\"rulebook-skirmisher\">Skirmisher</link></u>."
+  },
+  {
+    "Id": "eos-liberal_magics",
+    "Name": "Liberal Magics",
+    "Type": "Rule",
+    "Description": "During Pre-game Selections, if a Caster from the Empire of Sonnstahl either selects the Hereditary Spell or gains it by any other means, it must instead choose a single Path of Magic from the ones available to it other than its chosen Path: the Caster gains the Apprentice Spell (#1) from that Path as a Learned Spell."
+  },
+  {
+    "Id": "eos-locket_of_sunna",
+    "Name": "Locket of Sunna",
+    "Type": "Rule",
+    "Description": "During Combat Choices, select one enemy Character in contact with the wearer’s unit. Choose a model part on the chosen Character: it suffers: −2 Att, −2 Off, −2 Str, and −2 AP, with Duration: <u><link=\"rulebook-round_of_combat\">Round of Combat</link></u>."
+  },
+  {
+    "Id": "eos-long_rifle",
+    "Name": "Long Rifle",
+    "Type": "Rule",
+    "Description": "Aim 2+, Range 36\", Shots 1, Str 5, AP 3, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2, towards Height 1-2)</link></u>, <u><link=\"rulebook-unwieldy\">Unwieldy (2)</link></u>"
+  },
+  {
+    "Id": "eos-marksmans_pennant",
+    "Name": "Marksman's Pennant",
+    "Type": "Rule",
+    "Description": "The bearer's unit gains <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>."
+  },
+  {
+    "Id": "eos-master_artificer",
+    "Name": "Master Artificer",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"eos-imperial_authority\">Imperial Authority</link></u>, but is limited to the Order <u><link=\"eos-ready_aim_fire\">Ready! Aim! Fire!</link></u>.\nIn addition, for the purpose of this rule, any unit of Reiters the model has joined is considered to be a <u><link=\"eos-parent_unit\">Parent Unit</link></u>."
+  },
+  {
+    "Id": "eos-meeting_of_minds",
+    "Name": "Meeting of Minds (EoS)",
+    "Type": "Rule",
+    "Description": "The model may give one additional <u><link=\"eos-imperial_authority\">Order</link></u>."
+  },
+  {
+    "Id": "eos-mortar",
+    "Name": "Mortar",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 48\", Shots 1, Str 4, AP 1, <u><link=\"rulebook-area_attack\">Area Attack (3×3)</link></u>, <u><link=\"rulebook-artillery\">Artillery</link></u>"
+  },
+  {
+    "Id": "eos-officially_not_a_miracle",
+    "Name": "Officially Not A Miracle",
+    "Type": "Rule",
+    "Description": "The Rank-and-File Health Pool Brother Tomaz is joined to <u><link=\"rulebook-raise\">Raises</link></u> 1 HP at the start of each friendly Magic Phase."
+  },
+  {
+    "Id": "eos-on_the_double",
+    "Name": "On the Double!",
+    "Type": "Rule",
+    "Description": "The target gains +1″ Advance Rate and +4″ March Rate."
+  },
+  {
+    "Id": "eos-parent_unit",
+    "Name": "Parent Unit",
+    "Type": "Rule",
+    "Description": "A unit containing a model with this rule is referred to as a 'Parent Unit'.\nParent Unit gains <u><link=\"rulebook-fight_in_extra_rank\">Fight in Extra Rank</link></u> while there is at least one <u><link=\"eos-support_unit\">Support Unit</link></u> engaged in the same combat."
+  },
+  {
+    "Id": "eos-ready_aim_fire",
+    "Name": "Ready! Aim! Fire!",
+    "Type": "Rule",
+    "Description": "The target gains <u><link=\"rulebook-accurate\">Accurate</link></u>."
+  },
+  {
+    "Id": "eos-repeater_gun",
+    "Name": "Repeater Gun",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 24\", Shots 3, Str 4, AP 2, <u><link=\"rulebook-unwieldy\">Unwieldy (1)</link></u>"
+  },
+  {
+    "Id": "eos-repeater_pistol",
+    "Name": "Repeater Pistol",
+    "Type": "Rule",
+    "Description": "Aim 3+, Range 12\", Shots 3, Str 4, AP 2, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>, <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>"
+  },
+  {
+    "Id": "eos-repent",
+    "Name": "Repent!",
+    "Type": "Rule",
+    "Description": "+1 Attack, <u><link=\"rulebook-crush_attack\">Crush Attack</link></u>."
+  },
+  {
+    "Id": "eos-reserves",
+    "Name": "Reserves",
+    "Type": "Rule",
+    "Description": "."
+  },
+  {
+    "Id": "eos-scroll_of_conquest",
+    "Name": "Scroll of Conquest",
+    "Type": "Rule",
+    "Description": "One use only. Duration: End of Turn.\nUnits within 6\" of the bearer <b>must</b> reroll failed Charge Range rolls."
+  },
+  {
+    "Id": "eos-shepherding_the_flock",
+    "Name": "Shepherding the Flock",
+    "Type": "Rule",
+    "Description": "Brother Tomaz can join Flagellants as if <u><link=\"rulebook-unstable\">Unstable</link></u>. As long as he is joined to Flagellants he is <u><link=\"rulebook-unstable\">Unstable</link></u>."
+  },
+  {
+    "Id": "eos-shield_of_volund",
+    "Name": "Shield of Volund",
+    "Type": "Rule",
+    "Description": "The bearer gains <u><link=\"rulebook-aegis\">Aegis</link></u> (3+, against <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>), <u><link=\"rulebook-aegis\">Aegis (5+)</link></u>, <u><link=\"rulebook-distracting\">Distracting (1)</link></u>, and automatically fails all <u><link=\"rulebook-regeneration\">Regeneration</link></u> Saves."
+  },
+  {
+    "Id": "eos-silver_shots",
+    "Name": "Silver Shots",
+    "Type": "Rule",
+    "Description": "Shooting Attacks made by the model part with <u><link=\"eos-brace_of_pistols\">Brace of Pistols</link></u>, <u><link=\"rulebook-crossbow\">Crossbow</link></u>, or <u><link=\"eos-repeater_pistol\">Repeater Pistol</link></u> gain <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u> and <u><link=\"rulebook-zeal\">Zeal</link></u>."
+  },
+  {
+    "Id": "eos-state_detachment",
+    "Name": "State Detachment",
+    "Type": "Rule",
+    "Description": "The unit replaces Parent Unit and Metal Armour with Support Unit and Light Armour. Its Arm is set to 1."
+  },
+  {
+    "Id": "eos-steady_men",
+    "Name": "Steady, Men!",
+    "Type": "Rule",
+    "Description": "Discipline Tests taken by the target are subject to Minimised Roll. A unit that receives this Order and passes a Rally Test doesn’t become Shaken, and the Reform that is madeafter Rallying doesn’t prevent the unit from moving and/or shooting (but it still counts as having moved for shooting purposes)."
+  },
+  {
+    "Id": "eos-steam_cannon",
+    "Name": "Steam Cannon",
+    "Type": "Rule",
+    "Description": "Aim 3+, Range 36\", Shots 1, Str 5, AP 2, <u><link=\"rulebook-area_attack\">Area Attack (1×3)</link></u>, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (Str 10, AP 4, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3+1)</link></u> ), <u><link=\"rulebook-unwieldy\">Unwieldy (1)</link></u>"
+  },
+  {
+    "Id": "eos-steam_powered",
+    "Name": "Steam Powered",
+    "Type": "Rule",
+    "Description": "The model’s rolls for <u><link=\"rulebook-random_movement\">Random Movement</link></u> gain <b>Maximised</b>.\nThe model may choose not to move despite having <u><link=\"rulebook-random_movement\">Random Movement</link></u>.\nThe model cannot choose to Pursue, unless it is its First Round of Combat and it is <u><link=\"rulebook-declaring_charges\">Charging</link></u>. In that case it, must <u><link=\"rulebook-pursue_moves\">Pursue</link></u> (including Overrun)."
+  },
+  {
+    "Id": "eos-support_unit",
+    "Name": "Support Unit",
+    "Type": "Rule",
+    "Description": "A unit containing a model with this rule is referred to as a 'Support Unit'.\nSupport Units within 8\" of a <u><link=\"eos-parent_unit\">Parent Unit</link></u> gain <u><link=\"eos-esolute\">Resolute</link></u>.\nDuring the opponent’s <u><link=\"rulebook-charge_phase\">Charge Phase</link></u>, <u><link=\"eos-suppport_unit\">Support Units</link></u> may perform one of the following actions:\n\n1. Supporting Fire: the Support Unit may perform an out of sequence <u><link=\"rulebook-shooting_attack\">Shooting Attack</link></u> towards an enemy unit that has successfully performed a <u><link=\"rulebook-charge_move\">Charge Move</link></u> against a friendly <u><link=\"rulebook-parent_unit\">Parent Unit</link></u> within 8″.\nApply the normal rules for <u><link=\"rulebook-shooting_attack\">Shooting Attacks</link></u>, ignoring the <u><link=\"eos-parent_unit\">Parent Unit</link></u> for <u><link=\"rulebook-cover\">Cover</link></u> and <u><link=\"rulebook-line_of_sight\">Line of Sight</link></u> purposes.\n\n2. Counter Charge: after enemy units finish their <u><link=\"rulebook-charge_move\">Charge Moves</link></u>, Support Units within 8″ of a successfully charged friendly <u><link=\"rulebook-parent_unit\">Parent Unit</link></u> may choose one enemy unit that has <u><link=\"rulebook-charge\">Charged</link></u> the <u><link=\"eos-parent_unit\">Parent Unit</link></u> and declare a <u><link=\"rulebook-charge\">Charge</link></u>, applying the normal rules for <u><link=\"rulebook-charge\">Charging</link></u> (<u><link=\"rulebook-line_of_sight\">Line of Sight</link></u>, <u><link=\"rulebook-front_arc\">Front Arc</link></u>, rolls for <u><link=\"rulebook-charge_range\">Charge Range</link></u>, etc.).\nA Support Unit that performs a <u><link=\"rulebook-charge\">Counter Charge</link></u> is considered to have at most one <u><link=\"rulebook-proper_ranks\">Proper Ranks</link></u> for the purpose of inflicting <u><link=\"rulebook-surrounded\">Surrounded</link></u>, with Duration: <u><link=\"rulebook-round_of_combat\">Round of Combat</link></u>."
+  },
+  {
+    "Id": "eos-the_light_of_sonnstahl",
+    "Name": "The Light of Sonnstahl",
+    "Type": "Rule",
+    "Description": "Wounds automatically, AP is <b>always</b> 10."
+  },
+  {
+    "Id": "eos-trained_ferocity",
+    "Name": "Trained Ferocity",
+    "Type": "Rule",
+    "Description": "While Engaged in the same <u><link=\"rulebook-combined_combats\">Combined Combat</link></u> as another friendly unit, the model part benefits from +1 Att and <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u>)."
+  },
+  {
+    "Id": "eos-ullors_horn",
+    "Name": "Ullor's Horn",
+    "Type": "Rule",
+    "Description": "Enemy units within 8\" of the bearer lose the Charging Momentum Agility bonus as well as the +1 Combat Score bonus from 'Charging'."
+  },
+  {
+    "Id": "eos-volley_gun",
+    "Name": "Volley Gun",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 24\", Shots 4D6, Str 5, AP 3"
+  },
+  {
+    "Id": "eos-war_college_banner",
+    "Name": "War College Banner",
+    "Type": "Rule",
+    "Description": "The bearer gains <u><link=\"eos-imperial_authority\">Imperial Authority</link></u>."
+  },
+  {
+    "Id": "eos-wilderness_guides",
+    "Name": "Wilderness Guides",
+    "Type": "Rule",
+    "Description": "At the beginning of 'Vanguard Units' (Battle Setup, step 3.F), choose one friendly <u><link=\"eos-parent_unit\">Parent</link></u> or <u><link=\"eos-suppport_unit\">Support Unit</link></u> within 8\" of a unit containing <b>Wilderness Guides</b>: the chosen unit gains <u><link=\"rulebook-vanguard\">Vanguard (3 Mob)</link></u>."
+  },
+  {
+    "Id": "eos-winter_cloak",
+    "Name": "Winter Cloak",
+    "Type": "Rule",
+    "Description": "The bearer gains <u><link=\"rulebook-aegis\">Aegis</link></u>(3+, against <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>), <u><link=\"rulebook-aegis\">Aegis (5+)</link></u>, <u><link=\"rulebook-distracting\">Distracting (1)</link></u>. The wearer automatically fails all <u><link=\"rulebook-regeneration\">Regeneration</link></u> Saves."
+  },
+  {
+    "Id": "eos-witchfire_guard",
+    "Name": "Witchfire Guard",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-aegis\">Aegis</link></u> (4+, against <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>)."
+  },
+  {
+    "Id": "eos-zealot",
+    "Name": "Zealot",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-dying_blow\">Dying Blow</link></u>, <u><link=\"rulebook-exclusive\">Exclusive</link></u> (Flagellants), <u><link=\"rulebook-fearless\">Fearless</link></u>, and <u><link=\"rulebook-unstable\">Unstable</link></u>."
+  }
+]

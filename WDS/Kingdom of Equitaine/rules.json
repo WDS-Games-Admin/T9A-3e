@@ -1,0 +1,440 @@
+[
+  {
+    "Id": "koe-archery_drills",
+    "Name": "Archery Drills",
+    "Type": "Rule",
+    "Description": "During a Player Turn in which the model has not moved, if the model's unit has at least one Full Rank, the model gains two instances of Shoot in Extra Rank."
+  },
+  {
+    "Id": "koe-band_of_brothers",
+    "Name": "Band of Brothers",
+    "Type": "Rule",
+    "Description": "Unless Charging out of the unit, Characters joined to units with one or more Knights of the Courts gain Devastating Charge(+1\" Cha)."
+  },
+  {
+    "Id": "koe-banner_of_roland",
+    "Name": "Banner of Roland",
+    "Type": "Rule",
+    "Description": "The bearer’s unit gains <u><link=\"rulebook-aegis\">Aegis</link></u> (5+, against Ranged Attacks).\nIn addition, enemy units with <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u> cannot use this rule against the bearer’s unit."
+  },
+  {
+    "Id": "koe-bannerman",
+    "Name": "Bannerman",
+    "Type": "Rule",
+    "Description": "The model becomes the <u><link=\"rulebook-battle_standard_bearer\">Battle Standard Bearer</link></u>."
+  },
+  {
+    "Id": "koe-bastard_sword",
+    "Name": "Bastard Sword",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-melee_weapons\">Melee Weapon</link></u>.\nCounts as a <u><link=\"rulebook-hand_weapon\">Hand Weapon</link></u>, with the following additional rules: +1 Str, and <u><link=\"rulebook-devastating_charge \">Devastating Charge (+1 AP)</link></u>."
+  },
+  {
+    "Id": "koe-beloved",
+    "Name": "Beloved",
+    "Type": "Rule",
+    "Description": "While the model is joined to a unit with at least one Full Rank, it gains Stand Behind."
+  },
+  {
+    "Id": "koe-black_knights_tonic",
+    "Name": "Black Knight's Tonic",
+    "Type": "Rule",
+    "Description": "One use only. Duration: One Phase.\nThe first time the bearer’s model suffers an unsaved wound from an attack with <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (X)</link></u>, the model gains <u><link=\"rulebook-immune\">Immune</link></u> (<u><link=\"rulebook-multiple_wounds\">Multiple Wounds</link></u>)."
+  },
+  {
+    "Id": "koe-borrowed_steed",
+    "Name": "'Borrowed Steed",
+    "Type": "Rule",
+    "Description": "Immediately before choosing a unit to join using the <u><link=\"rulebook-hidden\">Hidden</link></u> rule, Hernaut may gain a “Destrier” mount for free, without any upgrades."
+  },
+  {
+    "Id": "koe-braziers",
+    "Name": "Braziers",
+    "Type": "Rule",
+    "Description": "In each <u><link=\"rulebook-shooting_phase\">Shooting Phase</link></u>, before selecting its target, a unit containing Braziers <b>may</b> choose to gain <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u> (Shooting), with Duration: One Phase."
+  },
+  {
+    "Id": "koe-breath_of_the_lady",
+    "Name": "Breath of the Lady",
+    "Type": "Rule",
+    "Description": "Add 2 Blessing Tokens to your Blessing Token pool."
+  },
+  {
+    "Id": "koe-castellan",
+    "Name": "Castellan",
+    "Type": "Rule",
+    "Description": "The model part gains <u><link=\"rulebook-aptain\">Captain</link></u> and <u><link=\"rulebook-commanding_presence\">Commanding Presence</link></u> (6\", <u><link=\"koe-commonfolk\">Commonfolk</link></u>)."
+  },
+  {
+    "Id": "koe-castellans_crest",
+    "Name": "Castellan's Crest",
+    "Type": "Rule",
+    "Description": "One use only. May be activated immediately after failing a Charge Range roll with the bearer or the bearer’s unit in the Charge Phase: the bearer or the bearer’s unit <b>must</b> reroll its failed Charge Range roll. Other Characters Charging out of the bearer’s unit are not affected."
+  },
+  {
+    "Id": "koe-castle_guard",
+    "Name": "Castle Guard",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"koe-commonfolk\">Commonfolk</link></u> and the 'Men-at-Arms' model part gains <u><link=\"rulebook-spear\">Spear</link></u>."
+  },
+  {
+    "Id": "koe-champion_of_the_green_knight",
+    "Name": "Champion of the Green Knight",
+    "Type": "Rule",
+    "Description": "The 'Fey Rider' model part gains a <u><link=\"bastard_sword\">Bastard Sword</link></u>.\n\nPlace a Forest* underneath the model until the model is removed as a casualty. This Forest always extends up to the edges of the model’s Unit Boundary (and no further), even if the unit moves or changes its formation.\n* You may place a marker next to the unit instead."
+  },
+  {
+    "Id": "koe-chosen_of_the_snow_childe",
+    "Name": "Chosen of the Snow Childe",
+    "Type": "Rule",
+    "Description": "When performing its <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attacks</link></u>, the 'Fey Rider' model part gains +1 Att for each enemy model in contact with it. Moreover, its <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attacks</link></u> ignore <u><link=\"rulebook-parry\">Parry</link></u>."
+  },
+  {
+    "Id": "koe-clergy",
+    "Name": "Clergy",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-aegis\">Aegis</link></u> (5+, against <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>)."
+  },
+  {
+    "Id": "koe-cleric",
+    "Name": "Cleric",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-clergy\">Clergy</link></u>, <u><link=\"rulebook-ordo_minister\">Ordo Minister</link></u>, and <i>Holy Vows</i>, and loses <u><link=\"koe-commonfolk\">Commonfolk</link></u>."
+  },
+  {
+    "Id": "koe-commonfolk",
+    "Name": "Commonfolk",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-aegis\">Aegis (5+)</link></u> while Engaged in the same <u><link=\"rulebook-combined_combat\">Combined Combat</link></u> as other friendly units."
+  },
+  {
+    "Id": "koe-courtier_of_the_dawn",
+    "Name": "Courtier of the Dawn",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-fly\">Fly</link></u> and <u><link=\"rulebook-wizard_conclave\">Wizard Conclave (1)</link></u>.\nThe unit selects its spells from the following:\n\n• <u><link=\"rulebook-predators_instinct\">Predator's Instinct</link></u> (Shamanism)."
+  },
+  {
+    "Id": "koe-courtier_of_the_dusk",
+    "Name": "Courtier of the Dusk",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-wizard_conclave\">Wizard Conclave (2)</link></u>.\nThe unit selects its spells from the following:\n\n• <u><link=\"rulebook-fountain_of_youth\">Fountain of Youth</link></u> (Druidism)\n• <u><link=\"rulebook-stone_skin\">Stone Skin</link></u> (Druidism)\n• <u><link=\"rulebook-mind_fog\">Mind Fog</link></u> (Witchcraft)\n• <u><link=\"rulebook-shrouded_steps\">Shrouded Steps</link></u> (Witchcraft)."
+  },
+  {
+    "Id": "koe-crossbow",
+    "Name": "Crossbow",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 30\", Shots 1, Str 4, AP 1, <u><link=\"rulebook-unwieldy\">Unwieldy (1)</link></u>."
+  },
+  {
+    "Id": "koe-divine_judgement",
+    "Name": "Divine Judgement",
+    "Type": "Rule",
+    "Description": "If the wielder successfully completes a Charge, apply the following:+2 Str,+2 AP, with Duration: End of Combat."
+  },
+  {
+    "Id": "koe-excellence",
+    "Name": "Excellence",
+    "Type": "Rule",
+    "Description": "The bearer gains <u><link=\"rulebook-zeal\">Zeal</link></u>, and any <u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u> it allocates towards a Character gain +2 AP."
+  },
+  {
+    "Id": "koe-expert_bowmen",
+    "Name": "Expert Bowmen",
+    "Type": "Rule",
+    "Description": "Unless making a Stand and Shoot Charge Reaction, the model gains Accurate if it did not move during this Player Turn."
+  },
+  {
+    "Id": "koe-fae_breasplate",
+    "Name": "Fae Breasplate",
+    "Type": "Rule",
+    "Description": "+1 Arm and <u><link=\"rulebook-distracting\">Distracting (1)</link></u>."
+  },
+  {
+    "Id": "koe-faith",
+    "Name": "Faith",
+    "Type": "Rule",
+    "Description": "The bearer gains <u><link=\"rulebook-fearless\">Fearless</link></u> and <i>Holy Vows</i>.\nMoreover, if its unit is the target of an <u><link=\"koe-orisons\">Orison</link></u> while <u><link=\"rulebook-engaged_in_combat\">Engaged in Combat</link></u>, add one Blessing Token to your pool."
+  },
+  {
+    "Id": "koe-feyforged_lance",
+    "Name": "Feyforged Lance",
+    "Type": "Rule",
+    "Description": "Lance. <u><link=\"rulebook-devastating_charge\">Devastating Charge (+2 Att)</link></u>, <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>, and <u><link=\"rulebook-zeal\">Zeal</link></u>."
+  },
+  {
+    "Id": "koe-flickering_lights",
+    "Name": "Flickering Lights",
+    "Type": "Rule",
+    "Description": "Friendly units entirely with Height 1 and within 3\" of the model are considered to be in <u><link=\"rulebook-cover\">Soft Cover</link></u>."
+  },
+  {
+    "Id": "koe-forbearance",
+    "Name": "Forbearance",
+    "Type": "Rule",
+    "Description": "When using a Shield, the model gains <u><link=\"rulebook-distracing\">Distracting (1)</link></u>."
+  },
+  {
+    "Id": "koe-forest_guide",
+    "Name": "Forest Guide",
+    "Type": "Rule",
+    "Description": "The model's unit gains <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u> and <u><link=\"rulebook-strider\">Strider</link></u> (<u><link=\"rulebook-forests\">Forest</link></u>)."
+  },
+  {
+    "Id": "koe-fortress_of_faith",
+    "Name": "Fortress of Faith",
+    "Type": "Rule",
+    "Description": "The wearer gains <i>Holy Vows</i>, and all <u><link=\"rulebook-armour_saves\">Armour Save</link></u> rolls of a natural '1' made by the wearer must be rerolled."
+  },
+  {
+    "Id": "koe-generosity",
+    "Name": "Generosity",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-attached\">Attached</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Rank-and-File)</link></u>.\nRank-and-File models with <u><link=\"koe-nobility\">Nobility</link></u> in the unit that the bearer is deployed in gain a <u><link=\"koe-bastard _sword\">Bastard Sword</link></u> and <u><link=\"rulebook-weapon_master\">Weapon Master</link></u>, with Duration: Permanent."
+  },
+  {
+    "Id": "koe-honour",
+    "Name": "Honour",
+    "Type": "Rule",
+    "Description": "The model's part gains <u><link=\"rulebook-devastating_charge\">Devastating Charge (+2 Att)</link></u>, and its unit's Charge Range rolls are <b>Maximised</b>."
+  },
+  {
+    "Id": "koe-hooded_men",
+    "Name": "Hooded Men",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u> and <u><link=\"rulebook-skirmisher\">Skirmisher</link></u>."
+  },
+  {
+    "Id": "koe-infuriating_wit",
+    "Name": "Infuriating Wit",
+    "Type": "Rule",
+    "Description": "<b>Maximised</b> (Charge Range rolls) towards any unit containing Hernaut."
+  },
+  {
+    "Id": "koe-justice",
+    "Name": "Justice",
+    "Type": "Rule",
+    "Description": "At the end of Agility Step 0, the model part performs X additional <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attacks</link></u>, where 'X' is equal to the number of HP losses suffered in the Round of Combat by Rank-and-File models in the bearer’s unit. X can never be greater than 3.\nIf the model is unable to perform the additional attacks granted by Justice, those attacks are lost."
+  },
+  {
+    "Id": "koe-knight_banneret",
+    "Name": "Knight Banneret",
+    "Type": "Rule",
+    "Description": "A unit containing a Knight Banneret adds +1 to the Combat Score of its side.\nIn addition, it can take a single <u><link=\"rulebook-banner_enchantments\">Banner Enchantment</link></u> and can only do so from the list of Army Specific Magic Items."
+  },
+  {
+    "Id": "koe-knights_forlorn",
+    "Name": "Knights Forlorn",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"koe-nobility\">Nobility</link></u> and the 'Men-at-Arms' model part gains <u><link=\"koe-bastard_sword\">Bastard Sword</link></u>."
+  },
+  {
+    "Id": "koe-ladys_favour",
+    "Name": "Lady's Favour",
+    "Type": "Rule",
+    "Description": "One use only. May be activated when the bearer's unit is chosen as the target of an Orison.\nThe bearer's unit gains the effects of all Orisons (i.e. Dis <b>set</b> to 9, +2 Off,  <u><link=\"rulebook-aegis\">Aegis (5+)</link></u>, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, ignore <u><link=\"rulebook-parry\">Parry</link></u>), with Duration: One turn."
+  },
+  {
+    "Id": "koe-lance_formation",
+    "Name": "Lance Formation",
+    "Type": "Rule",
+    "Description": "A unit entirely with Lance Formation only needs to have three Files to form Proper Ranks.\nHowever, the unit is never considered to have more than one Proper Rank for the purpose of Rank Bonus. Moreover, when in a unit that has exactly three files, each model part on a model with Lance Formation gains two instances of <u><link=\"lance_fight_in_extra_rank\">Fight in Extra Rank</link></u>."
+  },
+  {
+    "Id": "koe-leprechaun_companion",
+    "Name": "Leprechaun Companion",
+    "Type": "Rule",
+    "Description": "Each <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attack</link></u> allocated against Hernaut that fails its to-hit roll is instead allocated to the attacking model’s Health Pool with <u><link=\"rulebook-automatic_hits\">Automatic Hits</link></u>."
+  },
+  {
+    "Id": "koe-lords_arms",
+    "Name": "Lord's Arms",
+    "Type": "Rule",
+    "Description": "The restriction on the maximum number of Proper Ranks  from Lance Formation is increased to three for the bearer's unit."
+  },
+  {
+    "Id": "koe-minstrel",
+    "Name": "Minstrel",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-musician\">Musician</link></u> and is a <u><link=\"rulebook-wizard_apprentice\">Wizard Apprentice</link></u> that uses Divination as its Path of Magic."
+  },
+  {
+    "Id": "koe-mortal_reminder",
+    "Name": "Mortal Reminder",
+    "Type": "Rule",
+    "Description": "+1 Str, +1 AP, and <u><link=\"rulebook-terror\">Terror</link></u>."
+  },
+  {
+    "Id": "koe-new_guard",
+    "Name": "New Guard",
+    "Type": "Rule",
+    "Description": "Dukes cannot be taken in an Army List containing King Henry the Young.\nIn addition, friendly units containing a Folk Hero with Castellan benefit from +1 Mob."
+  },
+  {
+    "Id": "koe-nobility",
+    "Name": "Nobility",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-aegis\">Aegis</link></u> (5+, against no Armour Save). This Aegis can only be used against attacks where the model cannot take an <u><link=\"rulebook-armour_saves\">Armour Save</link></u>, or would automatically fail it."
+  },
+  {
+    "Id": "koe-ordo_minister",
+    "Name": "Ordo Minister",
+    "Type": "Rule",
+    "Description": "Anytime during a friendly Magic Phase, before ‘Casting and Dispelling Spells’ (Magic Phase, step 5), each unit containing Ordo Minister <b>may</b> gain one of the following effects:\n\n• <u><link=\"rulebook-raise\">Raise</link></u> 1 HP on a Rank-and-File Health Pool in the unit.\n• Discard 1 Blessing Token and <u><link=\"rulebook-raise\">Raise</link></u> 1 HP on any model in the unit."
+  },
+  {
+    "Id": "koe-ordo_wardens",
+    "Name": "Ordo Wardens",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"koe-clergy\">Clergy</link></u> and the 'Men-at-Arms' model part gains <u><link=\"rulebook-great_weapon\">Great Weapon</link></u>."
+  },
+  {
+    "Id": "koe-oriflamme",
+    "Name": "Oriflamme",
+    "Type": "Rule",
+    "Description": "The bearer's unit gains <u><link=\"rulebook-afflict\">Afflict (-1 Dis)</link></u> and <u><link=\"rulebook-horror\">Horror</link></u>."
+  },
+  {
+    "Id": "koe-orison_of_discipline",
+    "Name": "Orison of Discipline",
+    "Type": "Rule",
+    "Description": "Discipline is <b>set</b> to 9."
+  },
+  {
+    "Id": "koe-orison_of_shielding",
+    "Name": "Orison of Shielding",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-aegis\">Aegis (5+)</link></u>"
+  },
+  {
+    "Id": "koe-orison_of_striking",
+    "Name": "Orison of Striking",
+    "Type": "Rule",
+    "Description": "+2 Off, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, and ignore <u><link=\"rulebook-parry\">Parry</link></u>. Model parts with Mount are not affected."
+  },
+  {
+    "Id": "koe-orisons",
+    "Name": "Orisons",
+    "Type": "Rule",
+    "Description": "During Pre-game Selections, a Kingdom of Equitaine army creates a pool of Blessing Tokens: one Blessing Token for each unit in your Army List with Holy Vows. There can never be more than 6 tokens in the pool. Blessing Tokens can be used in each Magic Phase, at any time before ‘Casting and Dispelling Spells’ (Magic Phase, step 5): discard a Token, choose a friendly unit anywhere on the battlefield, and grant one of the following Model Rules. All those effects have Duration: One Turn.\n\n• <u><link=\"koe-orison_of_discipline\">Orison of Discipline</link></u>: Discipline is <b>set</b> to 9.\n• <u><link=\"koe-orison_of_shielding\">Orison of Shielding</link></u>: <u><link=\"rulebook-aegis\">Aegis (5+)</link></u>.\n• <u><link=\"koe-orison_of_striking\">Orison of Striking</link></u>: +2 Off, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, and ignore <u><link=\"rulebook-parry\">Parry</link></u>. Model parts with Mount are not affected.\n\nNo model can be affected by more than one of the above effects simultaneously unless specifically stated.\nApplying an Orison to a model cancels any Orisons previously applied to it, unless specifically stated that it can be affected by them simultaneously."
+  },
+  {
+    "Id": "koe-our_brave_king",
+    "Name": "Our Brave King",
+    "Type": "Rule",
+    "Description": "Combats containing a friendly unit where the Rank-and-File models contains Common folk within 12\" of King Henry the Young gain a bonus to <u><link=\"rulebook-static_combat_score\">Static Combat Resolution</link></u> equal to the number of unsaved wounds inflicted by King Henry the Young in the current Melee Phase. This does not apply to combats King Henry is a part of."
+  },
+  {
+    "Id": "koe-percivals_panoply",
+    "Name": "Percival's Panoply",
+    "Type": "Rule",
+    "Description": "+2 Arm."
+  },
+  {
+    "Id": "koe-prayer_etched",
+    "Name": "Prayer Etched",
+    "Type": "Rule",
+    "Description": "+1 Arm and <u><link=\"rulebook-aegis\">Aegis (+1, max. 4+)</link></u>."
+  },
+  {
+    "Id": "koe-prepared_position",
+    "Name": "Prepared Position",
+    "Type": "Rule",
+    "Description": "When Deploying the unit, you may place a Wall fully within 1\" of the unit’s Front Facing, and not in contact with any other Terrain Features. This Wall cannot be wider than 8\". It follows the normal rules for Walls, with the exception that it is <u><link=\"rulebook-covering_terrain\">Covering Terrain (Height 1)</link></u> instead of (Height 3)."
+  },
+  {
+    "Id": "koe-quin",
+    "Name": "Quin",
+    "Type": "Rule",
+    "Description": "The model is a <u><link=\"rulebook-wizard_adept\">Wizard Adept</link></u> that chooses Witchcraft as its Path of Magic.\nIf without <i>Mount</i>, the model gains <u><link=\"rulebook-scout\">Scout</link></u>."
+  },
+  {
+    "Id": "koe-relic_shroud",
+    "Name": "Relic Shroud",
+    "Type": "Rule",
+    "Description": "The bearer can cast <u><link=\"koe-breath_of_the_lady\">Breath of the Lady</link></u> (<u><link=\"rulebook-hereditary_spell\">Hereditary Spell</link></u>) as a <u><link=\"rulebook-bound_spells\">Bound Spell (5+)</link></u>."
+  },
+  {
+    "Id": "koe-sacred_chalice",
+    "Name": "Sacred Chalice",
+    "Type": "Rule",
+    "Description": "The bearer gains <u><link=\"rulebook-magic_resistance\">Magic Resistance (1)</link></u>.\nIn addition, each time the bearer’s unit is the target of an enemy Spell, the bearer gains <u><link=\"rulebook-channel\">Channel (1)</link></u> until the end of following Magic Phase."
+  },
+  {
+    "Id": "koe-sacred_relic",
+    "Name": "Sacred Relic",
+    "Type": "Rule",
+    "Description": "A unit containing Sacred Relic benefits from <u><link=\"rulebook-fight_in_extra_rank\">Fight in Extra Rank</link></u>.\nIn addition, when the unit is the target of an <u><link=\"koe-orisons\">Orison</link></u> while <u><link=\"rulebook-engaged_in_combat\">Engaged in Combat</link></u>, add one <u><link=\"rulebook-koe-orisons\">Blessing Token</link></u> to the your pool.\ngnore this effect if a Character with the <u><link=\"koe-faith\">Faith</link></u> Knightly Principle is part of the model’s unit.\nThe 'Sacred Reliquary' model part gains all Weapons of the Rank-and-File models in the unit it is joined to, with Duration: Permanent."
+  },
+  {
+    "Id": "koe-sainted",
+    "Name": "Sainted",
+    "Type": "Rule",
+    "Description": "The model part gains +1 Att, and the model gains <u><link=\"rulebook-fearless\">Fearless</link></u>.\nThe model is <b>always</b> considered to be under the effect of all <u><link=\"koe-orisons\">Orisons</link></u> (i.e. Dis <b>set</b> to 9, +2 Off,  <u><link=\"rulebook-aegis\">Aegis (5+)</link></u>, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, ignore <u><link=\"rulebook-parry\">Parry</link></u>).\nThis does not prevent the model’s unit from being the target of an Orison, although the model itself does not benefit from this additional Orison."
+  },
+  {
+    "Id": "koe-scorpion",
+    "Name": "Scorpion",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 48\", Shots 1, Str 3, AP 10, <u><link=\"rulebook-area_attack\">Area Attack (1×5)</link></u>, <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (Str 6, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3)</link></u>)"
+  },
+  {
+    "Id": "koe-solemn_oath",
+    "Name": "Solemn Oath",
+    "Type": "Rule",
+    "Description": "The model benefits from <u><link=\"rulebook-courageous\">Courageous</link></u> while affected by a friendly model's <u><link=\"rulebook-commanding_presence\">Commanding Presence</link></u>."
+  },
+  {
+    "Id": "koe-stalwart_defence",
+    "Name": "Stalwart Defence",
+    "Type": "Rule",
+    "Description": "Enemy units in Contact with the model lose <u><link=\"rulebook-devastating_charge\">Devastating Charge</link></u>."
+  },
+  {
+    "Id": "koe-the_blessing",
+    "Name": "The Blessing",
+    "Type": "Rule",
+    "Description": "Unit profiles in this Army Book contain an additional Characteristic: 'Aegis (Aeg)'. This gives the unit rule <u><link=\"rulebook-aegis\">Aegis (X+)</link></u>, where X is the Aeg value.\nLack of an Aeg value does not prevent a unit from being affected by Aegis modifiers."
+  },
+  {
+    "Id": "koe-the_quest",
+    "Name": "The Quest",
+    "Type": "Rule",
+    "Description": "During Pre-game Selections, an army containing <u>The Quest</u> selects a unit entry from the opponent’s Army Book, which cannot be a Character mount (but can be a Character Entry).\nAll instances of the selected Unit Entry in the opponent's Army List are marked with a Quest Marker.\nModel parts with The Quest benefit from <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u> (against units containing a Quest Marker) and <u><link=\"rulebook-zeal\">Zeal</link></u> (against units containing a Quest Marker)."
+  },
+  {
+    "Id": "koe-traits_of_a_hero",
+    "Name": "Traits of a Hero",
+    "Type": "Rule",
+    "Description": "The Folk Hero <b>must</b> choose one or two different Heroic Traits."
+  },
+  {
+    "Id": "koe-trebuchet",
+    "Name": "Trebuchet",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 48\", Shots 1, Str 7, AP 3, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"rulebook-area_attack\">Area Attack (2×2)</link></u>, <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (<u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2)</link></u>)"
+  },
+  {
+    "Id": "koe-tristans_resolve",
+    "Name": "Tristan's Resolve",
+    "Type": "Rule",
+    "Description": "+1 Att and +1 AP.\nAfter a successful to-hit roll, the attacker <b>may</b> discard one of the hits with this weapon and choose an <u><link=\"rulebook-weapon_enchantments\">Enchanted Weapon</link></u> carried by the model the Attack was allocated against: at the end of the Agility Step, all <u><link=\"rulebook-weapon_enchantments\">Weapon Enchantments</link></u> on it are ignored and the weapon ceases to be an <u><link=\"rulebook-weapon_enchantments\">Enchanted Weapon</link></u>, with Duration: Permanent."
+  },
+  {
+    "Id": "koe-uthers_mettle",
+    "Name": "Uther's Mettle",
+    "Type": "Rule",
+    "Description": "+X Att, where 'X' is equal to the number of ranks of a single enemy unit in contact with the wielder, up to a maximum of 4; if in contact with multiple units, use the unit with the most ranks.\nThese extra attacks can only be allocated towards Rank-and-File models; if the Attacks cannot be allocated towards Rank-and-File models, they are lost."
+  },
+  {
+    "Id": "koe-valour",
+    "Name": "Valour",
+    "Type": "Rule",
+    "Description": "The bearer gains <u><link=\"rulebook-fearless\">Fearless</link></u> and its <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attacks</link></u> gain <u><link=\"rulebook-multiple_wounds\">Multiple Wounds</link></u> (2, towards Res 5 or more)."
+  },
+  {
+    "Id": "koe-warden_of_the_hooded_man",
+    "Name": "Warden of the Hooded Man",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-terror\">Terror</link></u>.\nThe 'Fey Rider' model part gains a <u><link=\"rulebook-lance\">Lance</link></u> and its <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attacks</link></u> gain <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2, towards Height 4-5)</link></u>."
+  }
+]
