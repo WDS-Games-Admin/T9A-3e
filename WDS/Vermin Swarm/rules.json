@@ -1,0 +1,410 @@
+[
+  {
+    "Id": "vs-bell_of_the_deep_roads",
+    "Name": "Bell of the Deep Roads",
+    "Type": "Rule",
+    "Description": "The bearer's unit gains <u><link=\"rulebook-ambush\">Ambush</link></u> (Terrain Feature with a friendly Tunnel Marker)."
+  },
+  {
+    "Id": "vs-bloodfur_praetorian",
+    "Name": "Bloodfur Praetorian",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-bodyguard\">Bodyguard</link></u> (<u><link=\"rulebook-general\"></link>General</u>), and the ‘Blackfur Veteran’ model part gains <u><link=\"rulebook-great_weapon\"></link>Great Weapon</u>, and loses <u><link=\"rulebook-halberd\">Halberd</link></u>."
+  },
+  {
+    "Id": "vs-bloodpox_blades",
+    "Name": "Bloodpox Blades",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-melee_weapon\">Melee Weapon</link></u>.\n<u><link=\"rulebook-paired_weapons\">Paired Weapons</link></u>. <u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>."
+  },
+  {
+    "Id": "vs-callous",
+    "Name": "Callous",
+    "Type": "Rule",
+    "Description": "The model may use Shooting Attacks against enemy units <u><link=\"rulebook-engaged_in_combat\">Engaged in Combat</link></u>, with the following rules and restrictions:\n\n• Friendly units <u><link=\"rulebook-engaged_in_combat\">Engaged in this Combat</link></u> are ignored for Cover purposes (but not for drawing <u><link=\"rulebook-line_of_sight\">Line of Sight</link></u>).\n\n• Roll to-hit as normal against the intended target. Immediately after determining the number of hits, roll a D6 for each hit. On a roll of 4+, the hit is distributed onto a randomly chosen friendly unit Engaged with the original target. Otherwise, proceed as normal."
+  },
+  {
+    "Id": "vs-canister_launcher",
+    "Name": "Canister Launcher",
+    "Type": "Rule",
+    "Description": "Only one model per unit may use a <u>Canister Launcher</u> in any one Shooting Phase.\nIncrease the Aim of the Canister Launcher by 1 for each other model in the unit armed with a Canister Launcher.\n\nAim X+, Range 18\", Shots 1, Str 3, AP 10, <u><link=\"rulebook-area_attack\">Area Attack (3×3)</link></u>, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"vs-maniacal_enthusiasm\">Maniacal Enthusiasm (To-hit roll)</link></u>, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>, <u><link=\"rulebook-toxic_attacks\">Toxic Attacks</link></u>"
+  },
+  {
+    "Id": "vs-cannon_fodder",
+    "Name": "Cannon Fodder",
+    "Type": "Rule",
+    "Description": "Shooting Attacks against enemy units in contact with one or more models with <u>Cannon Fodder</u> gain +1 to hit."
+  },
+  {
+    "Id": "vs-cohort_coordination",
+    "Name": "Cohort Coordination",
+    "Type": "Rule",
+    "Description": "While the unit has a Standard Bearer and the <u><link=\"rulebook-general\">General</link></u> is on the Battlefield, it:\n\n • Gains <u><link=\"rulebook-Fight in Extra Rank\">Fight in Extra Rank</link></u>.\n\n • May reroll a failed <u><link=\"rulebook-command_test\">Command Test</link></u>. If it chooses to do so, and still fails the test, the unit loses its <u><link=\"rulebook-standard_bearer\">Standard Bearer</link></u>, and you must remove one Rank-and-File model from the unit as a casualty (no saves allowed)."
+  },
+  {
+    "Id": "vs-countless_daggers",
+    "Name": "Countless Daggers",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-first_strike\">First Strike</link></u> (+2 Att), <u><link=\"rulebook-paired_weapons\"></link>Paired Weapons</u> and <u><link=\"rulebook-throwing_weapons\"></link>Throwing Weapons</u> (2+)."
+  },
+  {
+    "Id": "vs-crown_of_hubris",
+    "Name": "Crown of Hubris",
+    "Type": "Rule",
+    "Description": "At the start of any friendly <u><link=\"rulebook-magic_phase\">Magic Phase</link></u>, the bearer <b>may</b> choose to inflict 3 HP losses on its unit.\nWhen doing so, the bearer gains <u><link=\"rulebook-channel\">Channel (2)</link></u>, with Duration: One Phase."
+  },
+  {
+    "Id": "vs-cult_of_errahman",
+    "Name": "Cult of Errahman",
+    "Type": "Rule",
+    "Description": "Whenever a natural ‘1’ is rolled to hit for an enemy Close Combat Attack allocated towards a model with Cult of Errahman, the model part inflicts 1 hit with Toxic Attacks on the attacking model's unit in the same Initiative Step, before any casualties are removed.\n\t models with Cult of Errahman cannot be joined by models without Cult of Errahman."
+  },
+  {
+    "Id": "vs-cutting_corners",
+    "Name": "Cutting Corners",
+    "Type": "Rule",
+    "Description": "The model selects one Spell less than normal."
+  },
+  {
+    "Id": "vs-darkstone_detonator",
+    "Name": "Darkstone Detonator",
+    "Type": "Rule",
+    "Description": "At the end of any friendly <u><link=\"rulebook-movement_phase\">Movement Phase</link></u> after the first one, the bearer <b>may</b> remove all friendly <u><link=\"vs-tunnel_digger\">Tunnel Markers</link></u> placed on a single <u><link=\"rulebook-terraifeature\"></link>Terrain Feature</u> within 24\" of the bearer.\nWhen doing so, one Unengaged unit in contact with that <u><link=\"rulebook-terrain_feature\">Terrain Feature</link></u> suffers 2D6 hits with Str 4, AP 1, and <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>."
+  },
+  {
+    "Id": "vs-darkstone_generator",
+    "Name": "Darkstone Generator",
+    "Type": "Rule",
+    "Description": "Aim Auto, Range 12\", Shots D3+1, Str D6+1, AP 3, <u><link=\"rulebook-automatic_hits\">Automatic Hits</link></u>, <u><link=\"rulebook-lightning_attacks\">Lightning Attacks</link></u>, <u><link=\"rulebook-mManiacal_enthusiasm\">Maniacal Enthusiasm (To-wound roll)</link></u>, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>, <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>"
+  },
+  {
+    "Id": "vs-darkstone_rod",
+    "Name": "Darkstone Rod",
+    "Type": "Rule",
+    "Description": "+2 Str, <u><link=\"rulebook-lightning_attacks\"></link>Lightning Attacks</u> and <u><link=\"rulebook-multiple_wounds\">Multiple Wounds</link> (2)</u>."
+  },
+  {
+    "Id": "vs-deepfire_grenades",
+    "Name": "Deepfire Grenades",
+    "Type": "Rule",
+    "Description": "Aim 5+, Range 8\", Shots 2, Str 6, AP 2, <u><link=\"rulebook-accurate\">Accurate</link></u>, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>\n\nWhen shooting at an enemy unit <u><link=\"rulebook-engaged_in_combat\">Engaged in Combat</link></u> (using the <u><link=\"vs-callous\">Callous</link></u> rule), hits are distributed onto a randomly chosen friendly unit Engaged with the original target on a roll of 5+ instead of 4+."
+  },
+  {
+    "Id": "vs-deepfire_thrower",
+    "Name": "Deepfire Thrower",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-weakness\">Weakness</link></u> (<u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>).\nOnly one model per unit may use a Deepfire Thrower in any one Shooting Phase.\nIncrease the Aim of the Deepfire Thrower by 1 for each other model in the unit armed with a Deepfire Thrower.\n\nAim X+, Range 18\", Shots 1, Str 4, AP 1, <u><link=\"rulebook-accurate\">Accurate</link></u>, <u><link=\"rulebook-area_attack\">Area Attack (3×5)</link></u>, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, <u><link=\"vs-maniacal_enthusiasm\">Maniacal Enthusiasm (To-hit roll)</link></u>, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>"
+  },
+  {
+    "Id": "vs-diseased",
+    "Name": "Diseased",
+    "Type": "Rule",
+    "Description": "For each <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attack</link></u> allocated against a model with <u>Diseased</u> that rolls a to-hit roll of '1', the attacking model's Health Pool suffers 1 hit with <u><link=\"rulebook-toxic_attacks\">Toxic Attacks</link></u> at the end of the same Agility Step."
+  },
+  {
+    "Id": "vs-disorienting_scent",
+    "Name": "Disorienting Scent",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-afflict\">Afflict (-2 Off)</link></u>, against model parts with <i>Beast</i> or <i>Magnasaur</i>"
+  },
+  {
+    "Id": "vs-drill_down",
+    "Name": "Drill Down!",
+    "Type": "Rule",
+    "Description": "One use only.\nAt the beginning of 'Vanguard Units' (Battle Setup, step 3.F), a unit including <u>Drill Down!</u> <b>may</b> choose to be removed from the Battlefield. If so, the unit gains <u><link=\"rulebook-ambush\">Ambush</link></u> (Terrain Feature with a friendly <u><link=\"vs-tunnel_digger\">Tunnel Marker</link></u>)."
+  },
+  {
+    "Id": "vs-enlightened_by_favana",
+    "Name": "Enlightened by Favana",
+    "Type": "Rule",
+    "Description": "The model replaces <u><link=\"rulebook-wizard_apprentice\">Wizard Apprentice</link></u> with <u><link=\"rulebook-wizard_adept\">Wizard Adept</link></u> and can choose Witchcraft, Thaumaturgy instead of Occultism.\nThe model cannot take <u><link=\"rulebook-great_eapon\">Great Weapon</link></u>, <u><link=\"rulebook-halberd\">Halberd</link></u>, nor <u><link=\"rulebook-paired_weapons\">Paired Weapons</link></u>."
+  },
+  {
+    "Id": "vs-favanite_powder",
+    "Name": "Favanite Powder",
+    "Type": "Rule",
+    "Description": "One use only. Duration: One Phase.\nWhen casting a Hex spell, after seeing the result of the roll, the bearer <b>may</b> choose to gain <u><link=\"vs-maniacal_enthusiasm\">Maniacal Enthusiasm (Casting Roll)</link></u>."
+  },
+  {
+    "Id": "vs-fetthis_fleshmaster",
+    "Name": "Fetthis Fleshmaster",
+    "Type": "Rule",
+    "Description": "The Charge Range rolls of units entirely with <i>Mutant</i> within 12\" of at least one <u>Fetthis Fleshmaster</u> gain <b>Maximised</b>."
+  },
+  {
+    "Id": "vs-fire_rats",
+    "Name": "Fire Rats",
+    "Type": "Rule",
+    "Description": "The model gains Flaming Attacks, Weakness(Flaming Attacks), and its base size is changed to 25×50 mm. Immediately before the model is removed as a casualty as a result of any enemy Melee Attack, it inflicts 1 hit with Str 3, AP 0, and Flaming Attacks  on the Health Pool of the attacking model."
+  },
+  {
+    "Id": "vs-fortified_by_udius",
+    "Name": "Fortified by Udius",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-regeneration\">Regeneration (4+)</link></u>, <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u>."
+  },
+  {
+    "Id": "vs-furs_on_fire",
+    "Name": "Furs on Fire!",
+    "Type": "Rule",
+    "Description": "Immediately before the model is removed as a casualty as a result of an enemy <u><link=\"rulebook-melee_attack\">Melee Attack</link></u>, it inflicts 1 hit with Str 3, AP 0, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u> and <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u> towards the Health Pool of the model that caused the wound."
+  },
+  {
+    "Id": "vs-girded_by_acratos",
+    "Name": "Girded by Acratos",
+    "Type": "Rule",
+    "Description": "The model's Armour is <b>set</b> to 4, it gains <u><link=\"rulebook-magic_resistance\">Magic Resistance (2)</link></u> and <i>Metal Armour</i>."
+  },
+  {
+    "Id": "vs-gladius",
+    "Name": "Gladius",
+    "Type": "Rule",
+    "Description": "The model part gains +1 Str when using a Hand Weapon."
+  },
+  {
+    "Id": "vs-i_am_the_senate",
+    "Name": "I Am The Senate",
+    "Type": "Rule",
+    "Description": "When calculating Combat Score for combats containing one or more friendly unit within 12\" of the Ruinous Dictator, your side adds +1 to their Combat Score."
+  },
+  {
+    "Id": "vs-imperator",
+    "Name": "Imperator",
+    "Type": "Rule",
+    "Description": "Other friendly units within range of the model’s <u><link=\"rulebook-commanding_presence\">Commanding Presence</link></u> benefit from <u><link=\"rulebook-fearless\">Fearless</link></u>.\nDuring the <u><link=\"rulebook-melee_phase\">Melee Phase</link></u> they also benefit from <u><link=\"rulebook-unstable\">Unstable</link></u>."
+  },
+  {
+    "Id": "vs-inergon_injection",
+    "Name": "Inergon injection!",
+    "Type": "Rule",
+    "Description": "One use only. Duration: One Phase.\nIn the Movement Phase, before moving, Professor Mauss can gain <u><link=\"rulebook-random_movement\">Random Movement (3D6\")</link></u>."
+  },
+  {
+    "Id": "vs-jezail",
+    "Name": "Jezail",
+    "Type": "Rule",
+    "Description": "Aim X+, Range 36\", Shots 1, Str 5, AP 3, <u><link=\"rulebook-accurate\">Accurate</link></u>, <u><link=\"vs-maniacal_enthusiasm\">Maniacal Enthusiasm (To-hit roll)</link></u>, <u><link=\"rulebook-unwieldy\">Unwieldy (1)</link></u>"
+  },
+  {
+    "Id": "vs-life_is_cheap",
+    "Name": "Life is Cheap",
+    "Type": "Rule",
+    "Description": "When calculating Combat Score, ignore the first two Health Point losses of Health Pools with <u>Life is Cheap</u> in each Combat. Note: the number of ignored Health Point losses is not affected by the amount of Health Pools. Units containing <u>Life is Cheap</u> that are <u><link=\"rulebook-combat_formations\">Steady</link></u> and <u><link=\"rulebook-combat_formations\">Solid</link></u> get +2 Dis while taking Break Tests."
+  },
+  {
+    "Id": "vs-lord_of_the_legions",
+    "Name": "Lord of the Legions",
+    "Type": "Rule",
+    "Description": "The 'Ruinous Dictator' model part’s <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attacks</link></u> gain <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3)</link></u>."
+  },
+  {
+    "Id": "vs-maniacal_enthusiasm",
+    "Name": "Maniacal Enthusiasm",
+    "Type": "Rule",
+    "Description": "When models in a unit make a dice roll of the type defined in brackets ('X'), after seeing the result(s) of all simultaneous rolls of 'X', and rolling eventual re-rolls, it <b>may</b> choose to add 2 to 'X' for all simultaneous rolls with this attribute.\nIf this modifier is used, immediately roll a D6 and consult the table below:\n\n• 1-2: <u>Oops</u>: Change the target of all simultaneous Attacks or a spell with <u>Maniacal Enthusiasm</u> to a friendly unit within Range chosen by the controlling player (the model's own unit is always an eligible target).\n\n• 3-4: <u>Room for Improvement </u>: After fully resolving the simultaneous Attacks or a spell that triggered the roll on this table, the model's unit suffers 3 hits with Str 4 and AP 10 and <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>.\n\n• 5-6: <u>Glorious Success!</u>: No additional effect."
+  },
+  {
+    "Id": "vs-mistress_of_smoke",
+    "Name": "Mistress of Smoke",
+    "Type": "Rule",
+    "Description": "One use only.\nWhen the Shadowslice Stalker would be removed as a casualty or flee while joined to a unit, remove her from the Battlefield: she becomes <u><link=\"rulebook-hidden\">Hidden</link></u> again. If she uses this ability and hasn’t been removed as acasualty at the end of the game, the opponent still receives Victory Points as if she had been removed as a casualty."
+  },
+  {
+    "Id": "vs-orators_toga",
+    "Name": "Orator's Toga",
+    "Type": "Rule",
+    "Description": "The bearer gains Stand Behind."
+  },
+  {
+    "Id": "vs-pestilent_pulpit",
+    "Name": "Pestilent Pulpit",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"vs-diseased\">Diseased</link></u> and <u><link=\"rulebook-exclusive\">Exclusive (Plague Cultists)</link></u>.\nThe model's unit gains <u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>.\nThe Chassis model part's Agility is <b>set</b> to 4 and it gains <u><link=\"rulebook-devastating_charge\">Devastating Charge (+10 Agi)</link></u> and <u><link=\"rulebook-grind_attack\">Grind Attack (D3+1hits)</link></u>."
+  },
+  {
+    "Id": "vs-plague_disciples",
+    "Name": "Plague Disciples",
+    "Type": "Rule",
+    "Description": "The unit replaces its <u><link=\"vs-bloodpox_blades\">Bloodpox Blades</link></u> with Plague Flail."
+  },
+  {
+    "Id": "vs-plague_flail",
+    "Name": "Plague Flail",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-halberd\">Halberd</link></u>, <u><link=\"rulebook-grind_attack\">Grind Attack</link></u> (1, <u><link=\"rulebook-toxic_attacks\">Toxic Attacks</link></u>)"
+  },
+  {
+    "Id": "vs-plaguehermits_blessing",
+    "Name": "Plague-Hermit's Blessing",
+    "Type": "Rule",
+    "Description": "The model's number of HP is <b>set</b> to 6, it gains the <i>Cult of Errahman</i> property, and automatically fails all its <u><link=\"rulebook-armour_saves\">Armour Saves</link></u> rolls."
+  },
+  {
+    "Id": "vs-pontifex_maximus",
+    "Name": "Pontifex Maximus",
+    "Type": "Rule",
+    "Description": "The model may take (and pay the price for) one item from Artefacts or Potions and Scrolls, worth up to 50 pts, that is normally available to Vermin Swarm Characters."
+  },
+  {
+    "Id": "vs-potion_of_rat_form",
+    "Name": "Potion of Rat Form",
+    "Type": "Rule",
+    "Description": "The model replaces <u><link=\"rulebook-wizard_apprentice\">Wizard Apprentice</link></u> with <u><link=\"rulebook-wizard_adept\">Wizard Adept</link></u> and can choose Witchcraft, Thaumaturgy instead of Occultism.\nThe model cannot take <u><link=\"rulebook-great_eapon\">Great Weapon</link></u>, <u><link=\"rulebook-halberd\">Halberd</link></u>, nor <u><link=\"rulebook-paired_weapons\">Paired Weapons</link></u>."
+  },
+  {
+    "Id": "vs-prototype_mauss_rifle",
+    "Name": "Prototype Mauss Rifle",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 36\", Shots 1, Str 5, AP 2\n\n<u><link=\"rulebook-area_attack\">Area Attack (1x3)</link></u>, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (Str 10, AP 4, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3+1)</link></u>), <u><link=\"rulebook-lightning_attacks\">Lightning Attacks</link></u>, <u><link=\"vs-maniacal_enthusiasm\">Maniacal Enthusiasm</link></u> (To-hit roll)."
+  },
+  {
+    "Id": "vs-rakachit_mauss_rifle",
+    "Name": "Rakachit Mauss Rifle",
+    "Type": "Rule",
+    "Description": "Aim 5+, Range 48\", Shots 1, Str 5, AP 2, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"rulebook-lightning_attacks\">Lightning Attacks</link></u>, <u><link=\"rulebook-area_attack\">Area Attack (1×3)</link></u>, <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (Str 10, AP 4, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3+1)</link></u>)"
+  },
+  {
+    "Id": "vs-rakachit_technocrat",
+    "Name": "Rakachit Technocrat",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-engineer\">Engineer</link></u> (Experimental Weapon Teams, Vermin Artillery)."
+  },
+  {
+    "Id": "vs-rodentium_bullets",
+    "Name": "Rodentium Bullets",
+    "Type": "Rule",
+    "Description": "Range 18\", Shots 3, AP 3, <u><link=\"rulebook-accurate\">Accurate</link></u>."
+  },
+  {
+    "Id": "vs-rotary_gun",
+    "Name": "Rotary Gun",
+    "Type": "Rule",
+    "Description": "Aim X+, Range 18\", Shots D6, Str 4, AP 2, <u><link=\"vs-maniacal_enthusiasm\">Maniacal Enthusiasm (To-hit roll)</link></u>, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>"
+  },
+  {
+    "Id": "vs-sacred_aquila",
+    "Name": "Sacred Aquila",
+    "Type": "Rule",
+    "Description": "The bearer and Rank-and-File models in the bearer’s unit gain <u><link=\"rulebook-fury\">Fury</link></u>.\nIn addition, for each to-hit roll of ‘1’ with a <u><link=\"rulebook-melee_attacks\">Melee Attack</link></u> made by the bearer or a Rank-and-File model in its unit, the bearer’s unit suffers 1 hit with Str 3, AP 0 and <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u> at the end of the Agility Step in which this effect is triggered."
+  },
+  {
+    "Id": "vs-scepter_of_the_usurper",
+    "Name": "Scepter of the Usurper",
+    "Type": "Rule",
+    "Description": "The bearer's unit gains <u><link=\"rulebook-fearless\">Fearless</link></u>.\nIf the <u><link=\"rulebook-general\">General</link></u> is removed as a casualty, the bearer becomes the <u><link=\"rulebook-general\">General</link></u>.\nIf the slain <u><link=\"rulebook-general\">General</link></u> was a Ruinous Dictator, the bearer also <b>sets</b> their Discipline to 9. Duration: Permanent."
+  },
+  {
+    "Id": "vs-secrets_of_the_doom_blade",
+    "Name": "Secrets of the Doom Blade",
+    "Type": "Rule",
+    "Description": "+1 Att, +2 AP.\n<u><link=\"vs-maniacal_enthusiasm\">Maniacal Enthusiasm (To-wound roll)</link></u> and <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3)</link></u>.\nRolls this model makes on the <u><link=\"vs-maniacal_enthusiasm\">Maniacal Enthusiasm</link></u> chart gain a +2 modifier."
+  },
+  {
+    "Id": "vs-senators_toga",
+    "Name": "Senator's Toga",
+    "Type": "Rule",
+    "Description": "+2 Dis, <u><link=\"rulebook-commanding_presence\">Commanding Presence</link></u> (6\")."
+  },
+  {
+    "Id": "vs-shadowslices_panoply",
+    "Name": "Shadowslice's Panoply",
+    "Type": "Rule",
+    "Description": "The Shadowslice Stalker is equipped with the most advanced selection of murderous weaponry known to any species.\nEach time the Stalker is Deployed using <u><link=\"rulebook-hidden\">Hidden</link></u>, she gains one of the following Magic Items. Duration: Permanent.\n\n • <u><link=\"vs-countless_daggers\">Countless Daggers</link></u>: <u><link=\"rulebook-first_strike\">First Strike</link></u> (+2 Att), <u><link=\"rulebook-paired_weapons\"></link>Paired Weapons</u> and <u><link=\"rulebook-throwing_weapons\"></link>Throwing Weapons</u> (2+).\n • <u><link=\"vs-darkstone_rod\">Darkstone Rod</link></u>: +2 Str, <u><link=\"rulebook-lightning_attacks\"></link>Lightning Attacks</u> and <u><link=\"rulebook-multiple_wounds\">Multiple Wounds</link> (2)</u>\n • <u><link=\"vs-senators_toga\">Senator's Toga</link></u>: +2 Dis, <u><link=\"rulebook-commanding_presence\">Commanding Presence</link></u> (6\")."
+  },
+  {
+    "Id": "vs-skorchit_alchemist",
+    "Name": "Skorchit Alchemist",
+    "Type": "Rule",
+    "Description": "Shooting Attacks from the model with a Pistol gain <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>.\nIn addition, Height 1 Rank-and-File models in the bearer’s unit benefits from <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u> and <u><link=\"rulebook-zeal\">Zeal</link></u>)."
+  },
+  {
+    "Id": "vs-skorchit_ordnance",
+    "Name": "Skorchit Ordnance",
+    "Type": "Rule",
+    "Description": "Aim 5+, Range 48\", Shots 1, Str 4, AP 1, <u><link=\"rulebook-area_attack \">Area Attack (3×3)</link></u>, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>"
+  },
+  {
+    "Id": "vs-sling",
+    "Name": "Sling",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range X\", Shots 1, Str 4, AP 0, Attacks made at Long Range have their Str <b>set</b> to 3, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>"
+  },
+  {
+    "Id": "vs-storm_rocket",
+    "Name": "Storm Rocket",
+    "Type": "Rule",
+    "Description": "Aim 3+, Range 24\", Str 5, AP 2, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, <u><link=\"vs-maniacal_enthusiasm\">Maniacal Enthusiasm (To-hit roll)</link></u>.\n\nIf the weapon hits, it causes D6 hits instead of 1."
+  },
+  {
+    "Id": "vs-stygian_overseer",
+    "Name": "Stygian Overseer",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-ambush\">Ambush</link></u> (Terrain Feature with a friendly Tunnel Marker) and <u><link=\"vs-tunnel_digger\">Tunnel Digger</link></u>.\nIn addition, each <b>Stygian Overseer</b> on the Army List increases the duplication limit of Legionary Drill Teams by 1."
+  },
+  {
+    "Id": "vs-superior_darkstone_power",
+    "Name": "Superior Darkstone Power",
+    "Type": "Rule",
+    "Description": "Professor Mauss can choose not to move despite having <u><link=\"rulebook-random_movement\">Random Movement</link></u>.\nThe model cannot choose to <link=\"rulebook-pursue_moves\">Pursue</link></u>, unless it is its First Round of Combat and it is Charging.\nIn that case it <b>must</b> <link=\"rulebook-pursue_moves\">Pursue</link></u> (including Overrun)."
+  },
+  {
+    "Id": "vs-swarm_master",
+    "Name": "Swarm Master",
+    "Type": "Rule",
+    "Description": "While using this weapon, the wielder gains <u><link=\"rulebook-grind_attack\">Grind Attack</link></u> (X, Str 3, AP 1, <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>), where 'X' is the number of Proper Ranks in the wielder's unit, up to a maximum of 10."
+  },
+  {
+    "Id": "vs-tarinas_lyre",
+    "Name": "Tarina's Lyre",
+    "Type": "Rule",
+    "Description": "Any <u><link=\"rulebook-stomp_attack\">Stomp Attacks</link></u> made by enemy units within 8\" of the bearer suffer a -2 to-wound modifier."
+  },
+  {
+    "Id": "vs-tome_of_the_ratking",
+    "Name": "Tome of the Ratking",
+    "Type": "Rule",
+    "Description": "The bearer's unit gains <u><link=\"rulebook-unstable\">Unstable</link></u>."
+  },
+  {
+    "Id": "vs-tracking_telescope",
+    "Name": "Tracking Telescope",
+    "Type": "Rule",
+    "Description": "The model gains +1 to hit towards targets with <u><link=\"rulebook-hard_target\">Hard Target</link></u> that are at Long Range."
+  },
+  {
+    "Id": "vs-tunnel_digger",
+    "Name": "Tunnel Digger",
+    "Type": "Rule",
+    "Description": "Each Vermin Swarm army gains one Tunnel Marker, and an additional Tunnel Marker for each unit on the Army List with <u>Tunnel Digger</u>.\nDuring Pre-game Selections, for each of your army's Tunnel Markers, mark a <u><link=\"rulebook-terrain_features\">Terrain Feature</link></u> with a Tunnel Marker.\nOnly Terrain Features that are not in contact with the opponent's Deployment Zone can be marked. Note: <u><link=\"rulebook-impassable_terrain\">Impassable Terrain</link></u> can be chosen."
+  },
+  {
+    "Id": "vs-underworld_beast",
+    "Name": "Underworld Beast",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-random_movement\">Random Movement (3D6\")</link></u>.\nIt loses the ‘Pitmaster’ model part, and its base size is changed to 60×100mm.\nThe 'Arena Beast' model part's Attack Value is <b>set</b> to 4D3."
+  },
+  {
+    "Id": "vs-unit_of_artillery",
+    "Name": "Unit of Artillery",
+    "Type": "Rule",
+    "Description": "If one model in this unit is affected by an <u><link=\"rulebook-engineer\">Engineer</link></u>, all Rank-and-File models in this unit are affected by the <u><link=\"rulebook-engineer\">Engineer</link></u>."
+  },
+  {
+    "Id": "vs-unstable_engines",
+    "Name": "Unstable Engines",
+    "Type": "Rule",
+    "Description": "Immediately before the model is removed as a casualty, it inflicts D6 hits with Str 4, AP 0, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u> and <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u> on all units, other than its own, within 6\" of the model's unit."
+  },
+  {
+    "Id": "vs-vox_populi",
+    "Name": "Vox Populi",
+    "Type": "Rule",
+    "Description": "The model gains Commanding Presence(6\")."
+  },
+  {
+    "Id": "vs-whispering_bell",
+    "Name": "Whispering Bell",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-exclusive\">Exclusive</link></u> (Blackfur Veterans, Bloodfur Praetorians, Vermin Legionaries), <u><link=\"rulebook-musician\">Musician</link></u>, and the Chassis Model part gains <u><link=\"rulebook-impact_hits\">Impact Hits (D3+1)</link></u>.\nIncrease the ignored Health Points due to <u><link=\"vs-life_is_cheap\">Life is Cheap</link></u> by two in Combats where at least one friendly Unit, with <u><link=\"vs-life_is_cheap\">Life is Cheap</link></u> is within 12\" of the <u>Whispering Bell</u>.\nRemember that Unit Boundaries are frozen until after taking Break Tests."
+  }
+]

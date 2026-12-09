@@ -1,0 +1,332 @@
+[
+  {
+    "Id": "ud-aspis_arrows",
+    "Name": "Aspis Arrows",
+    "Type": "Rule",
+    "Description": "The model's Shooting Weapon <b>always</b> hits on a roll equal to or greater than its Aim."
+  },
+  {
+    "Id": "ud-assailed_sanity",
+    "Name": "Assailed Sanity",
+    "Type": "Rule",
+    "Description": "Ashotet is a Wizard that knows all 6 Spells from Evocation, cannot Hereditary Swap, and has <u><link=\"rulebook-channel\">Channel (3)</link></u>.\n\n• <u><link=\"rulebook-whispers_of_the_veil\">Whispers of the Veil</link></u> (Evocation)\n• <u><link=\"rulebook-danse_macabre\">Danse Macabre</link></u> (Evocation)\n• <u><link=\"rulebook-chorus_of_the_damned\">Chorus of the Damned</link></u> (Evocation)\n• <u><link=\"rulebook-touch_of_the_reaper\">Touch of the Reaper</link></u> (Evocation)\n• <u><link=\"rulebook-spectral_blades\">Spectral Blades</link></u> (Evocation)\n• <u><link=\"rulebook-soul_blight\">Soul Blight</link></u> (Evocation)\n\nOnce per turn, if she fails a Casting Roll for a Learned Spell while using three or more Magic Dice, she can reroll the dice. If this reroll contains a double, she suffers a Miscast (equal to the Casting Roll as normal).\nNote that this applies even if the spell fails or is Dispelled, and that she only suffers a single Miscast per casting."
+  },
+  {
+    "Id": "ud-autonomous",
+    "Name": "Autonomous",
+    "Type": "Rule",
+    "Description": "Units entirely with <u>Autonomous</u> <b>may</b> perform March Moves as normal despite being <u><link=\"rulebook-undead\">Undead</link></u>, even when outside the range of the <u><link=\"rulebook-commanding_presence\">Commanding Presence</link></u> of any friendly models."
+  },
+  {
+    "Id": "ud-banner_of_the_entombed",
+    "Name": "Banner of the Entombed",
+    "Type": "Rule",
+    "Description": "If taken by a Character, the bearer gains <u><link=\"rulebook-ambush\">Ambush (Open Terrain)</link></u>.\nIf taken by a Rank-and-File model, the bearer’s unit gains <u><link=\"rulebook-ambush\">Ambush (Open Terrain)</link></u>, and additional models cannot be added to the unit during Army List creation."
+  },
+  {
+    "Id": "ud-barrow_legion",
+    "Name": "Barrow Legion",
+    "Type": "Rule",
+    "Description": "Unless the model has Height 5, or only has model parts with Beast and/or Statue, it gains +1 Arm, Metal Armour, and loses Light Armour (if it has it).\nA model with Mount cannot benefit from this +1 Arm more than once.\nIf an army includes any model with <u><link=\"ud-barrow_legion\">Barrow Legion</link></u>, then all models in the Army List must have <u><link=\"ud-barrow_legion\">Barrow Legion</link></u>"
+  },
+  {
+    "Id": "ud-blessed_wrappings",
+    "Name": "Blessed Wrappings",
+    "Type": "Rule",
+    "Description": "The bearer gains +1 HP and loses one instance of <u><link=\"rulebook-weakness\">Weakness</link></u> (<u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>)."
+  },
+  {
+    "Id": "ud-book_of_the_dead",
+    "Name": "Book of the Dead",
+    "Type": "Rule",
+    "Description": "The bearer can cast a unique Bound Spell:\nUnfinished Duty: Casting Value (4+), Range 12\", Augment and Aura. Duration: Instant.\nChoose one of the following effects for each target:\n\n• The Rank-and-File part of the target Raises a number of HP equal to its Resurrected value.\n• One model in the target Recovers a number of HP equal to its Resurrected value."
+  },
+  {
+    "Id": "ud-bound_in_death",
+    "Name": "Bound in Death",
+    "Type": "Rule",
+    "Description": "Rank-and-File models in this unit must be fewer than 3 before hits can be distributed onto Characters with the same Type and Height as this unit."
+  },
+  {
+    "Id": "ud-chariot_of_nephet_ra",
+    "Name": "Chariot of Nephet-Râ",
+    "Type": "Rule",
+    "Description": "The model’s base size is changed to 100×100 mm, it gains two additional ‘Skeletal Horse’ model parts, <u><link=\"rulebook-fly\">Fly</link></u>, <u><link=\"rulebook-solitary\">Solitary</link></u> and loses <u><link=\"rulebook-exclusive\">Exclusive</link></u>."
+  },
+  {
+    "Id": "ud-charioteer_of_the_sun",
+    "Name": "Charioteer of the Sun",
+    "Type": "Rule",
+    "Description": "During ’Check Combat Formations’ (Round of Combat, 2.A), the Rehnepeh model part gains a bonus to its Att, Off, Str, AP, and Agi equal to half the number of Rank-and-File Skeleton Chariot models in his unit, rounding fractions up."
+  },
+  {
+    "Id": "ud-charnel_catapult",
+    "Name": "Charnel Catapult",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 48\", Shots 1, Str 7, AP 3, <u><link=\"rulebook-area_attack\">Area Attack (2×2)</link></u>, <u><link=\"rulebook-artillery\">Artillery</link></u>, <u><link=\"rulebook-Direct Hit\">Direct Hit</link></u> (<u><link=\"rulebook-Multiple Wounds (2)\">Multiple Wounds (2)</link></u>).\n\nIf this weapon causes any HP loss, the target must immediately take a <u><link=\"rulebook-panic_tests\">Panic Test</link></u>."
+  },
+  {
+    "Id": "ud-colossal_kopesh",
+    "Name": "Colossal Kopesh",
+    "Type": "Rule",
+    "Description": "Attacks made with this weapon gain +2 Strength, +2 Armour Penetration, and Multiple Wounds(D3, against )."
+  },
+  {
+    "Id": "ud-commander_of_the_terracotta_army",
+    "Name": "Commander of the Terracotta Army",
+    "Type": "Rule",
+    "Description": "The model gains <u>Terracotta Army</u>, and a Pharaoh <b>must</b> be the <u><link=\"rulebook-general\">General</link></u>.\nOther units in the Army List must be upgraded with <u>Terracotta Army</u>."
+  },
+  {
+    "Id": "ud-crown_of_the_pharaohs",
+    "Name": "Crown of the Pharaohs",
+    "Type": "Rule",
+    "Description": "At the start of every friendly Player Turn, the wearer may lose <u><link=\"ud-undying_will\">Undying Will</link></u>.\nIf so, choose a friendly unit within 12\": this unit gains <u><link=\"ud-undying_will\">Undying Will</link></u>, with Duration: One Turn."
+  },
+  {
+    "Id": "ud-curse_of_phatep",
+    "Name": "Curse of Phatep",
+    "Type": "Rule",
+    "Description": "Spells cast by this model gain +12\" Range."
+  },
+  {
+    "Id": "ud-death_is_only_the_beginning",
+    "Name": "Death is Only the Beginning",
+    "Type": "Rule",
+    "Description": "Each time this model successfully casts a Learned Spell of Type Augment or Universal, choose one of the following effects, for a single targeted friendly unit:\n\n• The Rank-and-File part of the target <u><link=\"rulebook-raise\">Raises</link></u> a number of HP equal to its <u><link=\"rulebook-resurrect\">Resurrected</link></u> value.\n\n• A single model in the target <u><link=\"rulebook-recover\">Recovers</link></u> a number of HP equal to its <u><link=\"rulebook-resurrect\">Resurrected</link></u> value.\nThis effect cannot be applied more than twice on the same Health Pool in each Magic Phase."
+  },
+  {
+    "Id": "ud-death_mask_of_teput",
+    "Name": "Death Mask of Teput",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-aegis\">Aegis (5+)</link></u> and <u><link=\"rulebook-horror\">Horror</link></u>."
+  },
+  {
+    "Id": "ud-deathless_noble",
+    "Name": "Deathless Noble",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"ud-undying_will\">Undying Will</link></u> and <u><link=\"rulebook-disciplined\">Disciplined</link></u>."
+  },
+  {
+    "Id": "ud-divine_light",
+    "Name": "Divine Light",
+    "Type": "Rule",
+    "Description": "Enemy Casters  within 36\" of one or more Caskets of Phatep suffer a -1 modifier to their Casting Rolls."
+  },
+  {
+    "Id": "ud-dust_to_dust",
+    "Name": "Dust to Dust",
+    "Type": "Rule",
+    "Description": "At the end of each of your Player Turns, if there are no friendly models with <i>Hierophant</i> on the Battlefield, each unit containing <u>Dust to Dust</u> loses X HP, where 'X' is equal to half their <u><link=\"rulebook-resurrect\">Resurrected</link></u> value (rounding fractions up). These hits can only be allocated onto models with <u>Dust to Dust</u>."
+  },
+  {
+    "Id": "ud-duty_is_eternal",
+    "Name": "Duty is Eternal",
+    "Type": "Rule",
+    "Description": "The target gains +1 Res."
+  },
+  {
+    "Id": "ud-ensouled_statue",
+    "Name": "Ensouled Statue",
+    "Type": "Rule",
+    "Description": "Units entirely with <u>Ensouled Statue</u> reduce by 1 the number of HP lost due to <u><link=\"ud-dust_to_dust\">Dust to Dust</link></u> and <u><link=\"rulebook-unstable\">Unstable</link></u>."
+  },
+  {
+    "Id": "ud-envoys_banner",
+    "Name": "Envoy’s Banner",
+    "Type": "Rule",
+    "Description": "All models in the bearer's unit gain <u><link=\"ud-autonomous\">Autonomous</link></u>.\n\nIn addition: One use only. Duration: One Turn.\nDuring a friendly Movement Phase, the bearer’s unit’s Mob is <b>set</b> to 8."
+  },
+  {
+    "Id": "ud-eternal_guardian",
+    "Name": "Eternal Guardian",
+    "Type": "Rule",
+    "Description": "Attacks with <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (X)</link></u> against the model halve the number of wounds they inflict (rounding fractions up)."
+  },
+  {
+    "Id": "ud-ghastly_swarm",
+    "Name": "Ghastly Swarm",
+    "Type": "Rule",
+    "Description": "The model’s <u><link=\"rulebook-resurrect\">Resurrected</link></u> value is <b>set</b> to 1, and it gains <u><link=\"rulebook-aegis\">Aegis</link></u> (3+ against non-<u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>), <u><link=\"rulebook-aegis\">Aegis (5+)</link></u>, <u><link=\"rulebook-ghost_step\">Ghost Step</link></u>, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, <i>Spirit</i>, and loses <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u> and <u><link=\"rulebook-skirmisher\">Skirmisher</link></u>."
+  },
+  {
+    "Id": "ud-giant_aspis_bow",
+    "Name": "Giant Aspis Bow",
+    "Type": "Rule",
+    "Description": "Aim 4+, Range 48\", Shots 1, Str 3, AP 10, <u><link=\"rulebook-area_attack\">Area Attack (1×5)</link></u>, <u><link=\"rulebook-Direct Hit\">Direct Hit</link></u> (Str 6, <u><link=\"rulebook-Multiple Wounds (2)\">Multiple Wounds (D3)</link></u>), <u><link=\"ud-aspis_arrows\">Aspis Arrows</link></u>"
+  },
+  {
+    "Id": "ud-godslayer",
+    "Name": "Godslayer",
+    "Type": "Rule",
+    "Description": "+1 Att, <u><link=\"rulebook-divine_attacks\">Divine Attacks</link></u>, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds</link></u> (2, towards <u><link=\"rulebook-aegis\">Aegis</link></u> (X+)*).\n\n* Note that the latter also applies against models with <u><link=\"rulebook-aegis\">Aegis</link></u> Saves with Conditional Applications."
+  },
+  {
+    "Id": "ud-great_aspis_bow",
+    "Name": "Great Aspis Bow",
+    "Type": "Rule",
+    "Description": "Aim X+, Range 36\", Shots 1, Str 5, AP 2, <u><link=\"ud-great_aspis_bow\">Aspis Arrows</link></u>, <u><link=\"rulebook-shoot_in_extra_rank\">Shoot in Extra Rank</link></u>."
+  },
+  {
+    "Id": "ud-hierophant",
+    "Name": "Hierophant",
+    "Type": "Rule",
+    "Description": "An Undying Dynasties army <b>must</b> include at least one model with <i>Hierophant</i>."
+  },
+  {
+    "Id": "ud-in_your_name",
+    "Name": "In Your Name",
+    "Type": "Rule",
+    "Description": "The model benefits from <u><link=\"rulebook-fury\">Fury</link></u> while a Pharaoh or Nomarch is joined to its unit."
+  },
+  {
+    "Id": "ud-jackals_blessing",
+    "Name": "Jackal's Blessing",
+    "Type": "Rule",
+    "Description": "+2 HP and <u><link=\"rulebook-regeneration\">Regeneration</link></u>(5+)."
+  },
+  {
+    "Id": "ud-kherp_sceptre",
+    "Name": "Kherp Sceptre",
+    "Type": "Rule",
+    "Description": "The wielder gains <u><link=\"ud-hierophant\">Hierophant</link></u>.\nIn addition, the wielder can cast <u><link=\"rulebook-danse_macabre\">Danse Macabre</link></u> (Evocation) as a <u><link=\"rulebook-bound_spells\">Bound Spell (3+)</link></u>."
+  },
+  {
+    "Id": "ud-legion_charioteers",
+    "Name": "Legion Charioteers",
+    "Type": "Rule",
+    "Description": "The model loses <u><link=\"rulebook-light_troops\">Light Troops</link></u>."
+  },
+  {
+    "Id": "ud-lord_of_the_barrow_legion",
+    "Name": "Lord of the Barrow Legion",
+    "Type": "Rule",
+    "Description": "The model gains <u>Barrow Legion</u>, and a Pharaoh <b>must</b> be the <u><link=\"rulebook-general\">General</link></u>.\nOther units in the Army List must be upgraded with <u>Barrow Legion</u>."
+  },
+  {
+    "Id": "ud-petrifying_gaze",
+    "Name": "Petrifying Gaze",
+    "Type": "Rule",
+    "Description": "Aim Auto, Range 12\", Shots 2, Str *, AP 10, <u><link=\"rulebook-umodifiable\">Automatic Hits</link></u>, <u><link=\"rulebook-sand_and_shoot\">Stand and Shoot</link></u>, <u><link=\"rulebook-umodifiable\">Unmodifiable</link></u>,\n\n* To-wound rolls are <b>set</b> to 5+."
+  },
+  {
+    "Id": "ud-phateps_curse",
+    "Name": "Phatep's Curse",
+    "Type": "Rule",
+    "Description": "The model can cast Soul Blight (Evocation) as a Bound Spell(6+). The spell's Range is set to 48\"."
+  },
+  {
+    "Id": "ud-sacred_ark",
+    "Name": "Sacred Ark",
+    "Type": "Rule",
+    "Description": "Learned Spells cast by friendly Wizards within 12\" of one or more models with <u>Sacred Ark</u> gain +6\" Range (Aura spells gain +3\" Range instead)."
+  },
+  {
+    "Id": "ud-sacred_hourglass",
+    "Name": "Sacred Hourglass",
+    "Type": "Rule",
+    "Description": "The first time each Magic Phase that the bearer fails a Casting Roll for a Learned Spell that was targeting a friendly unit, the bearer may reroll all Magic Dice for this Casting Roll."
+  },
+  {
+    "Id": "ud-sandstorm_cloak",
+    "Name": "Sandstorm Cloak",
+    "Type": "Rule",
+    "Description": "The wearer’s Mobility is <b>set</b> to 8, and gains <u><link=\"ud-autonomous\">Autonomous</link></u>, <u><link=\"rulebook-fly\">Fly</link></u>, and <u><link=\"rulebook-sweeping_attack\">Sweeping Attack (2D6 hits, Str 2, AP 1)</link></u>."
+  },
+  {
+    "Id": "ud-scales_of_destiny",
+    "Name": "Scales of Destiny",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"ud-hierophant\">Hierophant</link></u> and <u><link=\"rulebook-wizard_apprentice\">Wizard Apprentice</link></u> with access to Cosmology, Divination, and Evocation."
+  },
+  {
+    "Id": "ud-scourge_of_kings",
+    "Name": "Scourge of Kings",
+    "Type": "Rule",
+    "Description": "Attack Value is <b>set</b> to 6, <u><link=\"rulebook-zeal\">Zeal (towards Characters)</link></u>."
+  },
+  {
+    "Id": "ud-scroll_of_desiccation",
+    "Name": "Scroll of Desiccation",
+    "Type": "Rule",
+    "Description": "One use only. Duration: Permanent.\nDuring Pre-game Selections, choose a <u><link=\"rulebook-fields\">Field</link></u>, <u><link=\"rulebook-forests\">Forest</link></u>, or <u><link=\"rulebook-water_terrain\">Water Terrain</link></u>, that has not been placed during Pregame selections: it ceases to be the Terrain Feature it used to be and loses its Terrain Rules. It becomes a Desert Terrain Feature with <u><link=\"rulebook-dangerous_terrain\">Dangerous Terrain (6+)</link></u> for all enemy units."
+  },
+  {
+    "Id": "ud-sigil_of_the_closed_gates",
+    "Name": "Sigil of the Closed Gates",
+    "Type": "Rule",
+    "Description": "The bearer’s unit gains +1 Mob and <u><link=\"rulebook-ghost_step\">Ghost Step</link></u>."
+  },
+  {
+    "Id": "ud-soul_conduit",
+    "Name": "Soul Conduit",
+    "Type": "Rule",
+    "Description": "If the Death Cult Hierarch’s chosen Path of Magic is:\n\n• Evocation: whenever the model casts a Spell of Type Augment or Universal on a friendly unit, you may activate <u><link=\"ud-death_is_only_the_beginning\">Death is Only the Beginning</link></u> on any friendly unit within 18\" of the model instead of one of the units the spell was cast on.\n\n• Any other Path of Magic: the model knows <u><link=\"rulebook-whispers_of_the_veil\">Whispers of the Veil</link></u> (Evocation) in addition to its other spells"
+  },
+  {
+    "Id": "ud-staff_of_pi_ankh_khahiroth",
+    "Name": "Staff of Pi-Ankh Khahiroth",
+    "Type": "Rule",
+    "Description": "A unit containing the <b>Staff of Pi-Ankh Khahiroth</b> benefits from <u><link=\"rulebook-ghost_step\">Ghost Step</link></u> and <u><link=\"rulebook-strider\">Strider</link></u>.\nIn addition, all attacks made by model parts with <i>Mount</i> benefit from <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u> and <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>."
+  },
+  {
+    "Id": "ud-suns_embrace",
+    "Name": "Sun's Embrace",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-distracting\">Distracting (1)</link></u>."
+  },
+  {
+    "Id": "ud-terracotta_army",
+    "Name": "Terracotta Army",
+    "Type": "Rule",
+    "Description": "Models without Statue have their <u><link=\"rulebook-resurrect\">Rsr</link></u> set to 1, gain +1 Res, Statue, Ensouled Statue, and lose <u><link=\"ud-dust_to_dust\">Dust to Dust</link></u>.\nIf an army includes any model with <u><link=\"ud-terracotta_army\">Terracotta Army</link></u>, then all models in the Army List must have <u><link=\"ud-terracotta_army\">Terracotta Army</link></u>."
+  },
+  {
+    "Id": "ud-the_golden_chariot",
+    "Name": "The Golden Chariot",
+    "Type": "Rule",
+    "Description": "Rehnepeh gains <u><link=\"rulebook-beacon_of_courage\">Beacon of Courage (12\")</link></u> and <u><link=\"rulebook-distracting\">Distracting</link></u>.\nIn addition, a unit containing <u>The Golden Chariot</u> can never benefit from Cover."
+  },
+  {
+    "Id": "ud-the_lost_and_damned",
+    "Name": "The Lost and Damned",
+    "Type": "Rule",
+    "Description": "In an Army List containing Ashotet, Skeleton Warriors and Skeleton Cavalry gain <u><link=\"ud-tormented_souls\">Tormented Souls</link></u>.\nIn addition, neither of the following unit entries may be included: Death Cult Hierarch, Casket of Phatep, Rehnepeh the Undying Sun, nor any model with <u><link=\"ud-undying_will\">Undying Will</link></u>."
+  },
+  {
+    "Id": "ud-the_pyramidion",
+    "Name": "The Pyramidion",
+    "Type": "Rule",
+    "Description": "Spells cast by Ashotet gain +6\" Range.\nIn addition, Ashotet can cast a unique <u><link=\"rulebook-bound_spell\">Bound Spell (6+)</link></u>:\n<u>Surge of Mad Spirits</u>: Range: 24\"; Type: Hex, Damage; Duration: Instant.\nThe target must take a <u><link=\"rulebook-courage_test\">Courage Test</link></u> rolling an additional D6. If failed, it suffers a number of hits equal to the amount by which the test was failed. Those hits wound automatically and have Armour Penetration 10."
+  },
+  {
+    "Id": "ud-tomb_architect",
+    "Name": "Tomb Architect",
+    "Type": "Rule",
+    "Description": "At the beginning of 'Vanguard Units' (Battle Setup, step 3.F), and at the start of each friendly Player Turn, choose a friendly unit containing <i>Statue</i> within 18″: all models with <i>Statue</i> gain <u><link=\"rulebook-regeneration\">Regeneration (5+)</link></u>, with Duration: One Turn."
+  },
+  {
+    "Id": "ud-tomb_harbinger",
+    "Name": "Tomb Harbinger",
+    "Type": "Rule",
+    "Description": "The model part gains <u><link=\"rulebook-fury\">Fury</link></u> and <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>.\nIn addition, it counts as a Rank-and-File model for the purposes of <u><link=\"ud-undying_will\">Undying Will</link></u>."
+  },
+  {
+    "Id": "ud-tormented_souls",
+    "Name": "Tormented Souls",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-aegis\">Aegis</link></u> (5+, against non-<u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>), <u><link=\"rulebook-exclusive\">Exclusive (Tormented Souls)</link></u>, <u><link=\"rulebook-ghost_step\">Ghost Step</link></u>, <u><link=\"rulebook-horror\">Horror</link></u>, <u><link=\"rulebook-unruly\">Unruly</link></u> and <i>Spirit</i>.\nThe model’s Armour is <b>set</b> to 0, it loses <u><link=\"rulebook-shield\">Shield</link></u>, and <i>Skeleton</i> and its <u><link=\"rulebook-resurrect\">Resurrected</link></u> value is halved.\nAll model parts gain +1 AP, <u><link=\"rulebook-hatred\">Hatred</link></u> and <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, lose all their Weapons, and gain <u><link=\"rulebook-innate_weapons\">Innate Weapons</link></u>."
+  },
+  {
+    "Id": "ud-undying_will",
+    "Name": "Undying Will",
+    "Type": "Rule",
+    "Description": "Rank-and-File model parts with <i>Skeleton</i> in units containing <u>Undying Will</u> gain +2 Def, +2 Off, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>, and replace their Shooting Weapons' Aim with (4+).\nModel parts with <i>Mount</i> are not affected by <u>Undying Will</u>."
+  },
+  {
+    "Id": "ud-well_of_souls",
+    "Name": "Well of Souls",
+    "Type": "Rule",
+    "Description": "One use only. May be activated at the start of any of your Magic Phases. Until the start of your next Player Turn, whenever either player would draw a Flux Card, they draw the Well of Souls Flux Card instead (if either player does not draw a Flux Card, that player ignores this effect).\t\tWell of SoulsFlux Card\t\t\t5 Magic Diceboth players5 Veil TokensActive Player\t\t\tWhen making a casting roll with 3 or more Magic Dice, all doubles count as triples. Note that a Caster can suffer multiple Miscast effects from a single casting roll. However, no Miscast effect can be applied more than once."
+  }
+]

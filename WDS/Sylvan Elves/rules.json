@@ -1,0 +1,338 @@
+[
+  {
+    "Id": "se-attack_bonus_1",
+    "Name": "+1 Attack",
+    "Type": "Rule",
+    "Description": "+1A"
+  },
+  {
+    "Id": "se-banner_of_deception",
+    "Name": "Banner of Deception",
+    "Type": "Rule",
+    "Description": "At the beginning of ‘Vanguard Units’ (Battle Setup, step 3.F), the owner may remove the bearer’s unit from the Battlefield and redeploy it in a new formation following the usual restrictions.\n<u><link=\"rulebook-attached\">Attached</link></u> models remain Attached."
+  },
+  {
+    "Id": "se-banner_of_silent_mist",
+    "Name": "Banner of Silent Mist",
+    "Type": "Rule",
+    "Description": "The bearer's unit gains <u><link=\"rulebook-magic_resistance\">Magic Resistance(1)</link></u> and is always considered to be in Soft Cover."
+  },
+  {
+    "Id": "se-big_game_hunters",
+    "Name": "Big Game Hunters",
+    "Type": "Rule",
+    "Description": "Attack Attribute - Shooting.\nThe attack gains +1 to hit and <b>always</b> wounds on at least 4+ when allocated towards a Health Pool with Height 4-5."
+  },
+  {
+    "Id": "se-blade_dancer",
+    "Name": "Blade Dancer",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-aegis\">Aegis (6+)</link></u>, <u><link=\"se-dances_of_cenyrn\">Dances of Cenyrn</link></u> (see Blade Dancer unit), <u><link=\"rulebook-exclusive\">Exclusive (Blade Dancer Kindred, Blade Dancers)</link></u>, <u><link=\"rulebook-fearless\">Fearless</link></u>, and <u><link=\"rulebook-magic_resistance\">Magic Resistance (1)</link></u>.\nIn addition, the model's unit gains <u><link=\"rulebook-devastating_charge\">Devastating Charge</link></u> (<u><link=\"rulebook-fly\"></link>Fly</u>) and <u><link=\"rulebook-swiftstride\">Swiftstride</link></u>."
+  },
+  {
+    "Id": "se-bough_of_wyscan",
+    "Name": "Bough Of Wyscan",
+    "Type": "Rule",
+    "Description": "Number of Shots is always 1, Str 3, AP 2, <u><link=\"rulebook-area_attack\">Area Attack (1×5)</link></u> and <u><link=\"rulebook-direct_hit\">Direct Hit</link></u> (Str 6, AP 4, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2)</link></u>)."
+  },
+  {
+    "Id": "se-clearing_spirits",
+    "Name": "Clearing Spirits",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-hard_target\">Hard Target(1)</link></u>, <u><link=\"rulebook-light_troops\">Light Troops</link></u>, and <u><link=\"rulebook-skirmisher\">Skirmisher</link></u>."
+  },
+  {
+    "Id": "se-colony_of_frogs",
+    "Name": "Colony of Frogs",
+    "Type": "Rule",
+    "Description": "Add the following Offensive Model Part to Ancient Dawael:\n\nFrog (6): Att 1, Off 2, Str 2, AP 0, Agi 4, <u><link=\"rulebook-toxic_attacks\">Toxic Attacks</link></u>\n\nAncient Dawael gains <u><link=\"rulebook-strider\">Strider</link></u> (<u><link=\"rulebook-water_terrain\">Water Terrain</link></u>).\n\nOne use only. Duration: One Turn. May be activated at the start of any Player Turn.\nFriendly units entirely with Sylvan Spirit within 12\" of Ancient Dawael gain <u><link=\"rulebook-immune\">Immune</link></u> (<u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>)."
+  },
+  {
+    "Id": "se-dance_of_bedevilments",
+    "Name": "Dance of Bedevilments",
+    "Type": "Rule",
+    "Description": "Fear, and enemy units in base contact with the model do not receive any Rank Bonus to their Combat Score"
+  },
+  {
+    "Id": "se-dance_of_biting_wind",
+    "Name": "Dance of Biting Wind",
+    "Type": "Rule",
+    "Description": "+1 Armour Penetration and Lethal Strike."
+  },
+  {
+    "Id": "se-dance_of_the_parting_mists",
+    "Name": "Dance of the Parting Mists",
+    "Type": "Rule",
+    "Description": "Aegis (3+), −1 Strength, and −1 Armour Penetration."
+  },
+  {
+    "Id": "se-dance_of_whirling_blades",
+    "Name": "Dance of Whirling Blades",
+    "Type": "Rule",
+    "Description": "+1 Attack Value."
+  },
+  {
+    "Id": "se-dances_of_cenyrn",
+    "Name": "Dances of Cenyrn",
+    "Type": "Rule",
+    "Description": "During Combat Choices, a unit entirely with Dances of Cenyrn must choose one of the following Dances, model parts with <i>Elf</i> gain its effects, with Duration: Round of Combat.\n\n• Dance of Bedevilments: <u><link=\"rulebook-afflict\">Afflict (−1 Dis)</link></u>, and enemy units in contact cannot claim Combat Score bonus from their Proper Ranks.\n• Dance of Biting Wind: +1 AP and <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>\n• Dance of the Parting Mists: -1 Str, -1 AP, and <u><link=\"rulebook-aegis\">Aegis (3+)</link></u>\n• Dance of Whirling Blades: +1 Att\n\nThe unit cannot choose a specific Dance again until after one or both of the following has happened:\n\n• The unit is not Engaged in Combat.\n• The unit has chosen a different Dance."
+  },
+  {
+    "Id": "se-elven_cloak",
+    "Name": "Elven Cloak",
+    "Type": "Rule",
+    "Description": "For <u><link=\"rulebook-shooring_attacks\">Shooting Attacks</link></u> allocated against a Health Pool with Elven Cloak, a to-hit rolls of '1', '2', or '3' is <b>always</b> considered as a miss, instead of the usual '1'."
+  },
+  {
+    "Id": "se-entangling_vines",
+    "Name": "Entangling Vines",
+    "Type": "Rule",
+    "Description": "The model part gains <u><link=\"se-impaling_roots\">Impaling Roots</link></u> (if it did not already have it).\nIn addition, the model gains the following model rule, with Duration: Round of Combat.\nDuring Combat Choices, select a single enemy Character model in contact with the wielder:\n<u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u> from the selected model must reroll successful to-hit rolls against the wielder."
+  },
+  {
+    "Id": "se-forest_dweller",
+    "Name": "Forest Dweller",
+    "Type": "Rule",
+    "Description": "While the model's unit is within 3\" of a Forest, the model gains <u><link=\"rulebook-stubborn\">Stubborn</link></u>. If the model's unit already contains <u><link=\"rulebook-stubborn\">Stubborn</link></u>, the unit is considered Steady when rolling Break Tests."
+  },
+  {
+    "Id": "se-forest_guardian",
+    "Name": "Forest Guardian",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-vanguard\">Vanguard</link></u>. Moreover, the model, as well as any <i>Elf</i> Rank-and-File model part in its unit, benefits from <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u>)."
+  },
+  {
+    "Id": "se-forests_thorns",
+    "Name": "Forest's Thorns",
+    "Type": "Rule",
+    "Description": "The Attack's AP is <b>set</b> to at least 3. This can <b>only</b> be used with a <u><link=\"se-sylvan_bow\">Sylvan Bow</link></u>."
+  },
+  {
+    "Id": "se-glyph_of_amryl",
+    "Name": "Glyph of Amryl",
+    "Type": "Rule",
+    "Description": "The bearer gains +3 Def."
+  },
+  {
+    "Id": "se-gnarled_and_knotted",
+    "Name": "Gnarled and Knotted",
+    "Type": "Rule",
+    "Description": "If the target is within 3\" of a Forest, use the Strength and Armour Penetration values in brackets."
+  },
+  {
+    "Id": "se-hail_shot",
+    "Name": "Hail Shot",
+    "Type": "Rule",
+    "Description": "One use only. Duration: One Phase.\n<b>Can</b> be activated during the Charge Phase or during the Shooting Phase.\nThis is a Shooting Weapon with the following profile:\n\nAim 2+, Range 30\", Shots 3D6, Str 4, AP 1, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u> and <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>.\n\nHail Shot <b>cannot</b> benefit from <u><link=\"se-forests_thorns\">Forest's Thorns</link></u>."
+  },
+  {
+    "Id": "se-heath_hunters",
+    "Name": "Heath Hunters",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-feigned_flight\">Feigned Flight</link></u>, <u><link=\"rulebook-hit_ and_run\">Hit and Run</link></u>, <u><link=\"rulebook-light_troops\">Light Troops</link></u>, <u><link=\"rulebook-vanguard\">Vanguard</link></u>, and the 'Heath Rider' model part gains a <u><link=\"rulebook-light_lance\">Light Lance</link></u> and <u><link=\"se-sylvan_bow\">Sylvan Bow (3+)</link></u>."
+  },
+  {
+    "Id": "se-heath_lancers",
+    "Name": "Heath Lancers",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-shield\">Shield</link></u> and the 'Heath Rider' model part gains a <u><link=\"lance\">Lance</link></u>."
+  },
+  {
+    "Id": "se-herald_of_sura",
+    "Name": "Herald of Sura",
+    "Type": "Rule",
+    "Description": "The model's unit gains <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u> and <u><link=\"rulebook-strider\">Strider</link></u>."
+  },
+  {
+    "Id": "se-horn_of_the_wild_hunt",
+    "Name": "Horn of the Wild Hunt",
+    "Type": "Rule",
+    "Description": "One use only. May be activated when a friendly unit within 8\" fails a Charge Range roll. The Charge Range roll is rerolled."
+  },
+  {
+    "Id": "se-hunters_honour",
+    "Name": "Hunter's Honour",
+    "Type": "Rule",
+    "Description": "+1 Str and +1 AP.\nIf the wielder causes any HP loss with this weapon, the wielder and all Rank-and-File models in its unit gain <u><link=\"rulebook-distracting\">Distracting (1)</link></u>, with Duration: Round of Combat."
+  },
+  {
+    "Id": "se-impaling_roots",
+    "Name": "Impaling Roots",
+    "Type": "Rule",
+    "Description": "Aim 3+, Range 12\", Shots D6+1, Str 4[5], AP 1[2], <u><link=\"se-gnarled_and_knotted\">Gnarled and Knotted</link></u>, ignores to-hit modifiers from Cover, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>\n\nGnarled and Knotted: If the target is within 3\" of a Forest, use the Str and AP values in brackets."
+  },
+  {
+    "Id": "se-inside_forest_aura",
+    "Name": "Inside a Forest",
+    "Type": "Rule",
+    "Description": "Half of the unit's models have the centre of their bases inside a Forest"
+  },
+  {
+    "Id": "se-meeting_of_minds",
+    "Name": "Meeting of Minds (SE)",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"se-tree_singing\">Tree Singing</link></u>, and <u><link=\"se-elven_cloak\">Elven Cloak</link></u>."
+  },
+  {
+    "Id": "se-mist_walkers_mirror",
+    "Name": "Mist Walker's Mirror",
+    "Type": "Rule",
+    "Description": "One use only. May be activated at the end of any friendly Movement Phase if the bearer’s unit is Unengaged, consists entirely of Height 1 models, and is fully inside a Forest that is not in contact with enemy models. Apply the following rules:\n\n1. Remove the bearer's unit from the Battlefield.\n\n2. Immediately place it back using <u><link=\"rulebook-ambush\">Ambush (centre of Forest)</link></u>.\n\nIf the unit cannot be placed, it is removed as a casualty where it was removed."
+  },
+  {
+    "Id": "se-murder_of_crows",
+    "Name": "Murder of Crows",
+    "Type": "Rule",
+    "Description": "Add the following Offensive Model Part to Ancient Dawael:\n\nCrow (6): Att 1, Off 2, Str 2, AP 0, Agi 4, <u><link=\"rulebook-afflict\">Afflict</link></u> (−1 Combat Resolution).\n\nAncient Dawael gains <u><link=\"rulebook-hatred\">Hatred</link></u> (against <u><link=\"rulebook-fly\">Flying</link></u>) and <u><link=\"rulebook-afflict\">Afflict (-1 Def)</link></u>.\n\nOne use only. Duration: One Turn. May be activated at the start of any Player Turn.\nChoose an enemy unit within 24\" of Ancient Dawael. All models with <u><link=\"rulebook-fly\">Fly</link></u> in the chosen unit halve their Charge Range and Mobility, rounding fractions up."
+  },
+  {
+    "Id": "se-nest_of_vipers",
+    "Name": "Nest of Vipers",
+    "Type": "Rule",
+    "Description": "Add the following Offensive Model Part to Ancient Dawael:\n\nViper (6): Att 1, Off 2, Str 2, AP 0, Agi 4, <u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>.\n\nAncient Dawael gains <u><link=\"rulebook-immune\">Immune</link></u> (<u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>).\n\nOne use only. Duration: One Turn. May be activated at the start of any Player Turn.\nFriendly units entirely with <i>Sylvan Spirit</i> within 12\" of Ancient Dawael gain: ‘Enemy units in contact with this unit lose <u><link=\"rulebook-devastating_charge\">Devastating Charge</link></u>."
+  },
+  {
+    "Id": "se-oaken_crown",
+    "Name": "Oaken Crown",
+    "Type": "Rule",
+    "Description": "The wearer gains <u><link=\"rulebook-disciplined\">Disciplined</link></u> and <u><link=\"rulebook-magic_resistance\">Magic Resistance (2)</link></u>."
+  },
+  {
+    "Id": "se-oaken_might",
+    "Name": "Oaken Might",
+    "Type": "Rule",
+    "Description": "+3 Str."
+  },
+  {
+    "Id": "se-pathfinder",
+    "Name": "Pathfinder",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"se-forests_thorns\">Forest’s Thorns</link></u>, <u><link=\"rulebook-scout\">Scout</link></u>, <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>, and <u><link=\"rulebook-vanguard\">Vanguard</link></u>.\nA <u><link=\"se-sylvan_bow\">Sylvan Bow</link></u> wielded by the model has its number of Shots <b>set</b> to 3 if the wielder is a Chieftain with Captain, to 5 otherwise."
+  },
+  {
+    "Id": "se-poisoned_thorn",
+    "Name": "Poisoned Thorn",
+    "Type": "Rule",
+    "Description": "Aim 3+, Range 12\", Shots 1, Str 3, AP 1, <u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>, <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>"
+  },
+  {
+    "Id": "se-predator_pennant",
+    "Name": "Predator Pennant",
+    "Type": "Rule",
+    "Description": "The bearer's unit gains <u><link=\"rulebook-devastating_charge\">Devastating Charge</link></u> (<u><link=\"rulebook-distracting\">Distracting (1)</link></u>)."
+  },
+  {
+    "Id": "se-sacred_seeds",
+    "Name": "Sacred Seeds",
+    "Type": "Rule",
+    "Description": "One use only. Duration: Permanent.\nMay be activated at the end of any friendly Movement Phase, if the bearer is Unengaged.\nPlace a Forest, in contact with the bearer and at least 1\" away from enemy units and other <u><link=\"rulebook-terrain_features\">Terrain Features</link></u>. This <u><link=\"rulebook-forests\">Forest</link></u> has the dimensions of a 10\"×6\" rectangle. It follows the normal Forest rules, except it is <u><link=\"dangerous_terrain\">Dangerous Terrain (6+)</link></u> instead of any other instance of Dangerous Terrain."
+  },
+  {
+    "Id": "se-scarred_bark",
+    "Name": "Scarred Bark",
+    "Type": "Rule",
+    "Description": "Every model part with <i>Sylvan Spirit</i> in the model’s unit benefits from <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u>)."
+  },
+  {
+    "Id": "se-shapeshifter",
+    "Name": "Shapeshifter",
+    "Type": "Rule",
+    "Description": "The model gains +2″ Cha and +2″ Mob, as well as <u><link=\"rulebook-devastating_charge\">Devastating Charge (Height is set to 3)</link></u>, <u><link=\"rulebook-solitary\">Solitary</link></u>, and <u><link=\"rulebook-vanguard\">Vanguard</link></u>.\nThe model part gains <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2, towards Height 4-5)</link></u>."
+  },
+  {
+    "Id": "se-shielding_bark",
+    "Name": "Shielding Bark",
+    "Type": "Rule",
+    "Description": "+1 HP, <u><link=\"rulebook-aegis\">Aegis (5+)</link></u>, <u><link=\"rulebook-fearless\">Fearless</link></u>, <u><link=\"se-tree_singing\">Tree Singing</link></u>, and <u><link=\"rulebook-weakness\">Weakness (Flaming Attacks)</link></u>.\nThe Armour value is <b>set</b> to 4 and can <b>never</b> be improved beyond this."
+  },
+  {
+    "Id": "se-song_of_cenyrn",
+    "Name": "Song of Cenyrn",
+    "Type": "Rule",
+    "Description": "One use only. Duration: One Phase.\nMay be activated when the bearer’s unit Declares a Charge.\nThe target of the Charge can only declare <u><link=\"rulebook-hold\">Hold!</link></u> as its Charge Reaction, unless it is <u><link=\"rulebook-shaken\">Shaken</link></u>.\nThe enemy unit may still declare Charge Reactions as normal if charged by other units."
+  },
+  {
+    "Id": "se-spirit_arrows",
+    "Name": "Spirit Arrows",
+    "Type": "Rule",
+    "Description": "When attacking with this weapon, before rolling to hit, choose one model with <u><link=\"rulebook-channel\">Channel</link></u> in the target unit.\nThe chosen model replaces its rule <u><link=\"rulebook-channel\">Channel (X)</link></u> with <u><link=\"rulebook-channel\">Channel (X-1)</link></u>, with Duration: One Turn."
+  },
+  {
+    "Id": "se-spirit_of_the_whirlwind",
+    "Name": "Spirit of the Whirlwind",
+    "Type": "Rule",
+    "Description": "+1 Att, +1 Str, and +1  AP."
+  },
+  {
+    "Id": "se-sylvan_beasts",
+    "Name": "Sylvan Beasts",
+    "Type": "Rule",
+    "Description": "The sum of the <u><link=\"se-sylvan_beasts\">Sylvan Beasts</link></u> values stated in brackets of all models in the army is restricted to 1 per 1500 Army Points, rounding fractions up."
+  },
+  {
+    "Id": "se-sylvan_blades",
+    "Name": "Sylvan Blades",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-paired_weapons\">Paired Weapons</link></u>, +1 AP."
+  },
+  {
+    "Id": "se-sylvan_bow",
+    "Name": "Sylvan Bow",
+    "Type": "Rule",
+    "Description": "Aim X+, Range 30\", Shots 1, Str 4, AP 1, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>"
+  },
+  {
+    "Id": "se-the_forest_follows",
+    "Name": "The Forest Follows",
+    "Type": "Rule",
+    "Description": "During Pre-game Selections, you may place a single Forest on the Battlefield, so that it is not inside either Deployment Zone and not in contact with any other Terrain Feature.\nThis Forest has the dimensions of a 10\"×6\" rectangle.\nIn addition to the normal <u><link=\"rulebook-forests\">Forest</link></u> rules, it is <u><link=\"rulebook-dangerous_terrain\">Dangerous Terrain (6+)</link></u>, and can never be chosen for <u><link=\"season-primary_objectives\"></link>Primary</u> or <u><link=\"season-secondary_objectives\"></link>Secondary Objectives</u>."
+  },
+  {
+    "Id": "se-the_unicornpath",
+    "Name": "The Unicorn’s Path",
+    "Type": "Rule",
+    "Description": "One use only. When initiating or ending a Move Manoeuvre in a friendly Movement Phase, Domethil can change a <u><link=\"rulebook-fields\">Fields</link></u>, <u><link=\"rulebook-ruins\">Ruins</link></u>, or <u><link=\"rulebook-water_terrain\">Water Terrain</link></u> Feature he is in contact with to a Forest of the same size."
+  },
+  {
+    "Id": "se-the_unicorns_fury",
+    "Name": "The Unicorn’s Fury",
+    "Type": "Rule",
+    "Description": "Melee Weapon. Hand Weapon.\n<u><link=\"rulebook-devastating_charge\">Devastating Charge</link></u> (+1 Str, +1 AP, and+ X Att, where “X” is equal to the number of Ranks in a single enemy unit in contact, up to a maximum of 4) and <u><link=\"rulebook-divine_attacks\">Divine Attacks</link></u>."
+  },
+  {
+    "Id": "se-the_unicorns_horn",
+    "Name": "The Unicorn’s Horn",
+    "Type": "Rule",
+    "Description": "Melee Weapon. Spear. +1 Str, +1 AP."
+  },
+  {
+    "Id": "se-the_world_tree",
+    "Name": "The World Tree",
+    "Type": "Rule",
+    "Description": "Ancient Dawael does not select his spells during list building. Instead, during <u><link=\"rulebook-pregame_selections\">Pre-game Selections</link></u>, he must select one of the following model rules with duration: Permanent.\nHe also knows a forth spell, associated to the corresponding selected model rule:\n\n• <u><link=\"se-colony_of_frogs\">Colony of Frogs</link></u> and <u><link=\"rulebook-corruption_of_tin\">Corruption of Tin</link></u>\n• <u><link=\"se-murder_of_crows\">Murder of Crows</link></u> and <u><link=\"rulebook-illusory_paths\">Illusory Paths</link></u>\n• <u><link=\"se-nest_of_vipers\">Nest of Vipers</link></u> and <u><link=\"rulebook-chorus_of_the_damned\">Chorus of the Damned</link></u>."
+  },
+  {
+    "Id": "se-toxic_spores",
+    "Name": "Toxic Spores",
+    "Type": "Rule",
+    "Description": "Every <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attacks</link></u> performed by a model’s part with <i>Sylvan Spirit</i>, in a unit containing Toxic Spores benefits from <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>."
+  },
+  {
+    "Id": "se-tree_singing",
+    "Name": "Tree Singing",
+    "Type": "Rule",
+    "Description": "Once in your Magic Phase, immediately after Excess Magic, a single model with Tree Singing <b>can</b> move a <u><link=\"rulebook-forests\">Forest</link></u> following the steps below. The owner <b>may</b> discard a Magic Dice to increase the range to the distances written in square brackets [X\"].\n\n1. Choose a <u><link=\"rulebook-forests\">Forest</link></u> not in contact with any unit and within 8\" [24\"] of a friendly model with Tree Singing.\n\n2. Move this <u><link=\"rulebook-forests\">Forest</link></u> in a straight line up to 4\" [12\"], or until just before moving into contact with any unit or <u><link=\"rulebook-terrain_features\">Terrain Feature</link></u>."
+  },
+  {
+    "Id": "se-verdant_rebirth",
+    "Name": "Verdant Rebirth",
+    "Type": "Rule",
+    "Description": "This model Recovers 1 HP the first time each Magic Phase that it successfully casts a Learned Spell that targets a friendly unit.\nIt cannot Recover more than 1 HP in total per Magic Phase from this spell or Fountain of Youth (Druidism)."
+  },
+  {
+    "Id": "se-wild_hunter",
+    "Name": "Wild Hunter",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-fearless\">Fearless</link></u>, <u><link=\"rulebook-frenzy\">Frenzy</link></u>, <u><link=\"rulebook-light_troops\">Light Troops</link></u>, <u><link=\"rulebook-unruly\">Unruly</link></u>.\nIn addition, the model part gains <u><link=\"rulebook-devastating_charge\">Devastating Charge(+1 Att)</link></u>, <u><link=\"rulebook-fury\">Fury</link></u>, and <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>."
+  }
+]
