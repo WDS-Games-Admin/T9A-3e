@@ -484,6 +484,207 @@
            ]
   },
   {
+    "Id": "StatlineGlobalSeShapeshifter",
+    "Name": "",
+    "Type": "Statline",
+    "Attributes": {
+      "Cha": "8",
+      "Mob": "8",
+      "Dis": "9",
+      "Hgt": "3",
+      "Rsr": "-"
+    },
+    "Children": [
+      {
+        "Id": "rulebook-fearless"
+      },
+      {
+        "Id": "rulebook-light_troops"
+      },
+      {
+        "Id": "se-shapeshifting"
+      },
+      {
+        "Id": "rulebook-solitary"
+      },
+      {
+        "Id": "rulebook-strider",
+        "Info": "(Forest)"
+      },
+      {
+        "Id": "rulebook-swiftstride"
+      },
+      {
+        "Id": "rulebook-vanguard"
+      }
+    ]
+  },
+  {
+    "Id": "StatlineDefensiveSeShapeshifter",
+    "Name": "",
+    "Type": "Statline",
+    "Attributes": {
+      "HP": "4",
+      "Def": "6",
+      "Res": "4",
+      "Arm": "3",
+      "Aeg": "5"
+    },
+    "Children": [
+      {
+        "Id": "rulebook-aegis",
+        "Info": "(5+)"
+      }
+    ]
+  },
+  {
+    "Id": "StatlineOffensiveSeShapeshifter",
+    "Name": "Shapeshifter",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": "4",
+      "Off": "6",
+      "Str": "5",
+      "AP": "2",
+      "Agi": "6"
+    },
+    "Children": [
+      {
+        "Id": "rule_tag_beast"
+      },
+      {
+        "Id": "rule_tag_elf"
+      },
+      {
+        "Id": "rule_tag_sylvan_spirit"
+      }
+    ]
+  },
+  {
+    "Id": "StatlineDefensiveSeShapeshifterElk",
+    "Name": "",
+    "Type": "Statline",
+    "Attributes": {
+      "HP": "4",
+      "Def": "6",
+      "Res": "4",
+      "Arm": "3",
+      "Aeg": "5"
+    },
+    "Children": [
+      {
+        "Id": "rulebook-aegis",
+        "Info": "(5+)"
+      },
+      {
+        "Id": "rulebook-resistance",
+        "Info": "(against Ranged Attacks)"
+      }
+    ]
+  },
+  {
+    "Id": "StatlineOffensiveSeShapeshifterElk",
+    "Name": "Shapeshifter (Elk)",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": "4",
+      "Off": "6",
+      "Str": "5",
+      "AP": "2",
+      "Agi": "6"
+    },
+    "Children": [
+      {
+        "Id": "rulebook-impact_hits",
+        "Info": "(D3+3)"
+      },
+      {
+        "Id": "rule_tag_beast"
+      },
+      {
+        "Id": "rule_tag_elf"
+      },
+      {
+        "Id": "rule_tag_sylvan_spirit"
+      }
+    ]
+  },
+  {
+    "Id": "StatlineDefensiveSeShapeshifterBear",
+    "Name": "",
+    "Type": "Statline",
+    "Attributes": {
+      "HP": "4",
+      "Def": "6",
+      "Res": "4",
+      "Arm": "3",
+      "Aeg": "5"
+    },
+    "Children": [
+      {
+        "Id": "rulebook-aegis",
+        "Info": "(5+)"
+      },
+      {
+        "Id": "rulebook-resistance",
+        "Info": "(against Melee Attacks)"
+      }
+    ]
+  },
+  {
+    "Id": "StatlineOffensiveSeShapeshifterBear",
+    "Name": "Shapeshifter (Bear)",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": "4",
+      "Off": "6",
+      "Str": "5",
+      "AP": "2",
+      "Agi": "6"
+    },
+    "Children": [
+      {
+        "Id": "rule_tag_beast"
+      },
+      {
+        "Id": "rule_tag_elf"
+      },
+      {
+        "Id": "rule_tag_sylvan_spirit"
+      }
+    ]
+  },
+  {
+    "Id": "StatlineOffensiveSeShapeshifterWolf",
+    "Name": "Shapeshifter (Wolf)",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": "4",
+      "Off": "6",
+      "Str": "5",
+      "AP": "2",
+      "Agi": "6"
+    },
+    "Children": [
+      {
+        "Id": "rulebook-multiple_wounds",
+        "Info": "(2, towards Height 3-5)"
+      },
+      {
+        "Id": "rulebook-zeal"
+      },
+      {
+        "Id": "rule_tag_beast"
+      },
+      {
+        "Id": "rule_tag_elf"
+      },
+      {
+        "Id": "rule_tag_sylvan_spirit"
+      }
+    ]
+  },
+  {
     "Id":  "statline_1217",
     "Name":  "",
     "Type":  "Statline",

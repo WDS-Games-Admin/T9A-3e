@@ -18,6 +18,12 @@
     "Description": "The bearer's unit gains <u><link=\"rulebook-magic_resistance\">Magic Resistance(1)</link></u> and is always considered to be in Soft Cover."
   },
   {
+    "Id": "se-bear",
+    "Name": "Bear",
+    "Type": "Rule",
+    "Description": "The bearer gains +1 Att for each enemy model in contact with it, and <u><link=\"rulebook-resistance\">Resistance</link></u> (<u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u>)."
+  },
+  {
     "Id": "se-big_game_hunters",
     "Name": "Big Game Hunters",
     "Type": "Rule",
@@ -76,6 +82,12 @@
     "Name": "Dances of Cenyrn",
     "Type": "Rule",
     "Description": "During Combat Choices, a unit entirely with Dances of Cenyrn must choose one of the following Dances, model parts with <i>Elf</i> gain its effects, with Duration: Round of Combat.\n\n• Dance of Bedevilments: <u><link=\"rulebook-afflict\">Afflict (−1 Dis)</link></u>, and enemy units in contact cannot claim Combat Score bonus from their Proper Ranks.\n• Dance of Biting Wind: +1 AP and <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>\n• Dance of the Parting Mists: -1 Str, -1 AP, and <u><link=\"rulebook-aegis\">Aegis (3+)</link></u>\n• Dance of Whirling Blades: +1 Att\n\nThe unit cannot choose a specific Dance again until after one or both of the following has happened:\n\n• The unit is not Engaged in Combat.\n• The unit has chosen a different Dance."
+  },
+  {
+    "Id": "se-elk",
+    "Name": "Elk",
+    "Type": "Rule",
+    "Description": "The bearer gains <u><link=\"rulebook-impact_hits\">Impact Hits (D3+3)</link></u> and <u><link=\"rulebook-resistance\">Resistance</link></u> (Ranged Attacks)."
   },
   {
     "Id": "se-elven_cloak",
@@ -240,6 +252,12 @@
     "Description": "The model gains +2″ Cha and +2″ Mob, as well as <u><link=\"rulebook-devastating_charge\">Devastating Charge (Height is set to 3)</link></u>, <u><link=\"rulebook-solitary\">Solitary</link></u>, and <u><link=\"rulebook-vanguard\">Vanguard</link></u>.\nThe model part gains <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2, towards Height 4-5)</link></u>."
   },
   {
+    "Id": "se-shapeshifting",
+    "Name": "Shapeshifting",
+    "Type": "Rule",
+    "Description": "During Pre-game Selections, each Shapeshifter must select one of the following forms, with Duration: Permanent.\n\n<b>Elk:</b> The bearer gains <u><link=\"rulebook-impact_hits\">Impact Hits (D3+3)</link></u> and <u><link=\"rulebook-resistance\">Resistance</link></u> (Ranged Attacks).\n\n<b>Bear:</b> The bearer gains +1 Att for each enemy model in contact with it, and <u><link=\"rulebook-resistance\">Resistance</link></u> (<u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u>).\n\n<b>Wolf:</b> The bearer gains <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2, towards Height 3-5)</link></u> and <u><link=\"rulebook-zeal\">Zeal</link></u>.\n\nOne use only. At the beginning of your <u><link=\"rulebook-magic_phase\">Magic Phase</link></u>, if the Shapeshifter is not Engaged in Combat, it <b>may</b> lose its current form and immediately select another form, with Duration: Permanent."
+  },
+  {
     "Id": "se-shielding_bark",
     "Name": "Shielding Bark",
     "Type": "Rule",
@@ -334,5 +352,11 @@
     "Name": "Wild Hunter",
     "Type": "Rule",
     "Description": "The model gains <u><link=\"rulebook-fearless\">Fearless</link></u>, <u><link=\"rulebook-frenzy\">Frenzy</link></u>, <u><link=\"rulebook-light_troops\">Light Troops</link></u>, <u><link=\"rulebook-unruly\">Unruly</link></u>.\nIn addition, the model part gains <u><link=\"rulebook-devastating_charge\">Devastating Charge(+1 Att)</link></u>, <u><link=\"rulebook-fury\">Fury</link></u>, and <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>."
+  },
+  {
+    "Id": "se-wolf",
+    "Name": "Wolf",
+    "Type": "Rule",
+    "Description": "The bearer gains <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2, towards Height 3-5)</link></u> and <u><link=\"rulebook-zeal\">Zeal</link></u>."
   }
 ]
