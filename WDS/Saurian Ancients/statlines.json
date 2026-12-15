@@ -1,6 +1,6 @@
 [
   {
-    "Id":  "statline_1096",
+    "Id":  "StatlineGlobalSaAnurarchArchmage",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -23,7 +23,7 @@
            ]
   },
   {
-    "Id":  "statline_1097",
+    "Id":  "StatlineDefensiveSaAnurarchArchmage",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -41,7 +41,7 @@
            ]
   },
   {
-    "Id":  "statline_1098",
+    "Id":  "StatlineOffensiveSaAnurarchArchmage",
     "Name":  "Anurarch",
     "Type":  "Statline",
     "Attributes":  {
@@ -58,7 +58,7 @@
            ]
   },
   {
-    "Id":  "statline_1099",
+    "Id":  "StatlineGlobalSaAnurarchArchmageAnurarchWardens",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -81,7 +81,7 @@
            ]
   },
   {
-    "Id":  "statline_1100",
+    "Id":  "StatlineDefensiveSaAnurarchArchmageAnurarchWardens",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -106,7 +106,7 @@
            ]
   },
   {
-    "Id":  "statline_1101",
+    "Id":  "StatlineMountSaAnurarchArchmageAnurarchWardens",
     "Name":  "Warden (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -132,7 +132,7 @@
            ]
   },
   {
-    "Id":  "statline_1102",
+    "Id":  "StatlineGlobalSaCaimanMentor",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -165,7 +165,7 @@
            ]
   },
   {
-    "Id":  "statline_1103",
+    "Id":  "StatlineDefensiveSaCaimanMentor",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -177,7 +177,7 @@
              }
   },
   {
-    "Id":  "statline_1104",
+    "Id":  "StatlineOffensiveSaCaimanMentor",
     "Name":  "Caiman Mentor",
     "Type":  "Statline",
     "Attributes":  {
@@ -200,7 +200,7 @@
            ]
   },
   {
-    "Id":  "statline_4102",
+    "Id":  "StatlineGlobalSaCaimanMentorCombatArtist",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -240,7 +240,7 @@
            ]
   },
   {
-    "Id":  "statline_5102",
+    "Id":  "StatlineGlobalSaCaimanMentorCombatMaster",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -277,7 +277,7 @@
            ]
   },
   {
-    "Id":  "statline_6102",
+    "Id":  "StatlineGlobalSaCaimanMentorCombatLegend",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -317,7 +317,7 @@
            ]
   },
   {
-    "Id":  "statline_4104",
+    "Id":  "StatlineOffensiveSaCaimanMentorCombatArtist",
     "Name":  "Caiman Mentor",
     "Type":  "Statline",
     "Attributes":  {
@@ -343,42 +343,7 @@
            ]
   },
   {
-    "Id":  "statline_5104",
-    "Name":  "Caiman Mentor",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Att":  "3",
-               "Off":  "5",
-               "Str":  "5",
-               "AP":  "2",
-               "Agi":  "2"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-fight_in_extra_rank"
-             },
-             {
-               "Id":  "rulebook-weapon_master"
-             },
-             {
-               "Id":  "rulebook-great_weapon"
-             },
-             {
-               "Id":  "rulebook-halberd"
-             },
-             {
-               "Id":  "sa-tooth_and_claw"
-             },
-             {
-               "Id":  "rule_tag_caiman"
-             },
-             {
-               "Id":  "rule_tag_light_armour"
-             }
-           ]
-  },
-  {
-    "Id":  "statline_6104",
+    "Id":  "StatlineOffensiveSaCaimanMentorCombatMaster",
     "Name":  "Caiman Mentor",
     "Type":  "Statline",
     "Attributes":  {
@@ -413,7 +378,42 @@
            ]
   },
   {
-    "Id":  "statline_1105",
+    "Id":  "StatlineOffensiveSaCaimanMentorCombatLegend",
+    "Name":  "Caiman Mentor",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Att":  "3",
+               "Off":  "5",
+               "Str":  "5",
+               "AP":  "2",
+               "Agi":  "2"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-fight_in_extra_rank"
+             },
+             {
+               "Id":  "rulebook-weapon_master"
+             },
+             {
+               "Id":  "rulebook-great_weapon"
+             },
+             {
+               "Id":  "rulebook-halberd"
+             },
+             {
+               "Id":  "sa-tooth_and_claw"
+             },
+             {
+               "Id":  "rule_tag_caiman"
+             },
+             {
+               "Id":  "rule_tag_light_armour"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineGlobalSaTeguVeteran",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -437,7 +437,7 @@
            ]
   },
   {
-    "Id":  "statline_1106",
+    "Id":  "StatlineDefensiveSaTeguVeteran",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -449,7 +449,7 @@
              }
   },
   {
-    "Id":  "statline_1107",
+    "Id":  "StatlineOffensiveSaTeguVeteran",
     "Name":  "Tegu Veteran",
     "Type":  "Statline",
     "Attributes":  {
@@ -469,7 +469,7 @@
            ]
   },
   {
-    "Id":  "statline_1108",
+    "Id":  "StatlineGlobalSaTeguVeteranSaurianRaptor",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -496,7 +496,7 @@
            ]
   },
   {
-    "Id":  "statline_1109",
+    "Id":  "StatlineDefensiveSaTeguVeteranSaurianRaptor",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -508,7 +508,7 @@
              }
   },
   {
-    "Id":  "statline_1110",
+    "Id":  "StatlineMountSaTeguVeteranSaurianRaptor",
     "Name":  "Saurian Raptor",
     "Type":  "Statline",
     "Attributes":  {
@@ -528,7 +528,7 @@
            ]
   },
   {
-    "Id":  "statline_1111",
+    "Id":  "StatlineGlobalSaTeguVeteranAlphaCarnosaur",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -563,7 +563,7 @@
            ]
   },
   {
-    "Id":  "statline_1112",
+    "Id":  "StatlineDefensiveSaTeguVeteranAlphaCarnosaur",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -575,7 +575,7 @@
              }
   },
   {
-    "Id":  "statline_3112",
+    "Id":  "StatlineDefensiveSaTeguVeteranRex",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -587,7 +587,7 @@
              }
   },
   {
-    "Id":  "statline_1113",
+    "Id":  "StatlineMountSaTeguVeteranAlphaCarnosaur",
     "Name":  "Alpha Carnosaur",
     "Type":  "Statline",
     "Attributes":  {
@@ -622,7 +622,7 @@
            ]
   },
   {
-    "Id":  "statline_1114",
+    "Id":  "StatlineGlobalSaSkinkVeteran",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -649,7 +649,7 @@
            ]
   },
   {
-    "Id":  "statline_1115",
+    "Id":  "StatlineDefensiveSaSkinkVeteran",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -667,7 +667,7 @@
            ]
   },
   {
-    "Id":  "statline_1116",
+    "Id":  "StatlineOffensiveSaSkinkVeteran",
     "Name":  "Skink Veteran",
     "Type":  "Statline",
     "Attributes":  {
@@ -687,7 +687,7 @@
            ]
   },
   {
-    "Id":  "statline_1117",
+    "Id":  "StatlineGlobalSaSkinkVeteranMountainPteradon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -719,7 +719,7 @@
            ]
   },
   {
-    "Id":  "statline_1118",
+    "Id":  "StatlineDefensiveSaSkinkVeteranMountainPteradon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -741,7 +741,7 @@
            ]
   },
   {
-    "Id":  "statline_1119",
+    "Id":  "StatlineMountSaSkinkVeteranMountainPteradon",
     "Name":  "Mountain Pteradon",
     "Type":  "Statline",
     "Attributes":  {
@@ -765,7 +765,7 @@
            ]
   },
   {
-    "Id":  "statline_1120",
+    "Id":  "StatlineGlobalSaSkinkVeteranPouakaiSkyTyrant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -804,7 +804,7 @@
            ]
   },
   {
-    "Id":  "statline_1121",
+    "Id":  "StatlineDefensiveSaSkinkVeteranPouakaiSkyTyrant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -822,7 +822,7 @@
            ]
   },
   {
-    "Id":  "statline_1122",
+    "Id":  "StatlineMountSaSkinkVeteranPouakaiSkyTyrant",
     "Name":  "Pouakai Sky Tyrant",
     "Type":  "Statline",
     "Attributes":  {
@@ -850,7 +850,7 @@
            ]
   },
   {
-    "Id":  "statline_1123",
+    "Id":  "StatlineGlobalSaSkinkVeteranTaurosaur",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -876,7 +876,7 @@
            ]
   },
   {
-    "Id":  "statline_1124",
+    "Id":  "StatlineDefensiveSaSkinkVeteranTaurosaur",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -888,7 +888,7 @@
              }
   },
   {
-    "Id":  "statline_1125",
+    "Id":  "StatlineOffensiveSaThyroscutusHerd",
     "Name":  "Skink Rider (4)",
     "Type":  "Statline",
     "Attributes":  {
@@ -909,7 +909,7 @@
            ]
   },
   {
-    "Id":  "statline_1126",
+    "Id":  "StatlineMountSaTaurosaur",
     "Name":  "Taurosaur",
     "Type":  "Statline",
     "Attributes":  {
@@ -937,7 +937,7 @@
            ]
   },
   {
-    "Id":  "statline_1127",
+    "Id":  "StatlineGlobalSaAnurarchDestined",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -985,7 +985,7 @@
            ]
   },
   {
-    "Id":  "statline_1128",
+    "Id":  "StatlineDefensiveSaAnurarchDestined",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1003,7 +1003,7 @@
            ]
   },
   {
-    "Id":  "statline_1129",
+    "Id":  "StatlineOffensiveSaAnurarchDestined",
     "Name":  "Anurarch Destined",
     "Type":  "Statline",
     "Attributes":  {
@@ -1027,7 +1027,7 @@
            ]
   },
   {
-    "Id":  "statline_1130",
+    "Id":  "StatlineGlobalSaShadeAndStone",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1063,7 +1063,7 @@
            ]
   },
   {
-    "Id":  "statline_1131",
+    "Id":  "StatlineDefensiveSaShadeAndStone",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1081,7 +1081,7 @@
            ]
   },
   {
-    "Id":  "statline_1132",
+    "Id":  "StatlineOffensiveSaShadeAndStone",
     "Name":  "Shade",
     "Type":  "Statline",
     "Attributes":  {
@@ -1107,7 +1107,7 @@
            ]
   },
   {
-    "Id":  "statline_1133",
+    "Id":  "StatlineMountSaShadeAndStone",
     "Name":  "Stone",
     "Type":  "Statline",
     "Attributes":  {
@@ -1130,7 +1130,7 @@
            ]
   },
   {
-    "Id":  "statline_1134",
+    "Id":  "StatlineGlobalSaTeguWarriors",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1151,7 +1151,7 @@
            ]
   },
   {
-    "Id":  "statline_1135",
+    "Id":  "StatlineDefensiveSaTeguWarriors",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1168,7 +1168,7 @@
            ]
   },
   {
-    "Id":  "statline_1136",
+    "Id":  "StatlineOffensiveSaTeguWarriors",
     "Name":  "Tegu Warrior",
     "Type":  "Statline",
     "Attributes":  {
@@ -1185,7 +1185,7 @@
            ]
   },
   {
-    "Id":  "statline_1137",
+    "Id":  "StatlineGlobalSaSkinkWarriors",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1206,7 +1206,7 @@
            ]
   },
   {
-    "Id":  "statline_1138",
+    "Id":  "StatlineDefensiveSaSkinkWarriors",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1224,7 +1224,7 @@
            ]
   },
   {
-    "Id":  "statline_1139",
+    "Id":  "StatlineOffensiveSaSkinkWarriors",
     "Name":  "Skink Warrior",
     "Type":  "Statline",
     "Attributes":  {
@@ -1241,7 +1241,7 @@
            ]
   },
   {
-    "Id":  "statline_1140",
+    "Id":  "StatlineGlobalSaSkinkHunters",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1265,7 +1265,7 @@
            ]
   },
   {
-    "Id":  "statline_1141",
+    "Id":  "StatlineDefensiveSaSkinkHunters",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1283,7 +1283,7 @@
            ]
   },
   {
-    "Id":  "statline_1142",
+    "Id":  "StatlineOffensiveSaSkinkHunters",
     "Name":  "Skink Hunter",
     "Type":  "Statline",
     "Attributes":  {
@@ -1304,7 +1304,7 @@
            ]
   },
   {
-    "Id":  "statline_1143",
+    "Id":  "StatlineGlobalSaCaimanWarriors",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1325,7 +1325,7 @@
            ]
   },
   {
-    "Id":  "statline_1144",
+    "Id":  "StatlineDefensiveSaCaimanWarriors",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1337,7 +1337,7 @@
              }
   },
   {
-    "Id":  "statline_1145",
+    "Id":  "StatlineOffensiveSaCaimanWarriors",
     "Name":  "Caiman Warrior",
     "Type":  "Statline",
     "Attributes":  {
@@ -1354,7 +1354,7 @@
            ]
   },
   {
-    "Id":  "statline_1146",
+    "Id":  "StatlineGlobalSaTeguGuards",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1382,7 +1382,7 @@
            ]
   },
   {
-    "Id":  "statline_1147",
+    "Id":  "StatlineDefensiveSaTeguGuards",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1403,7 +1403,7 @@
            ]
   },
   {
-    "Id":  "statline_1148",
+    "Id":  "StatlineOffensiveSaTeguGuards",
     "Name":  "Tegu Guard",
     "Type":  "Statline",
     "Attributes":  {
@@ -1426,7 +1426,7 @@
            ]
   },
   {
-    "Id":  "statline_1149",
+    "Id":  "StatlineGlobalSaTeguMystics",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1450,7 +1450,7 @@
            ]
   },
   {
-    "Id":  "statline_1150",
+    "Id":  "StatlineDefensiveSaTeguMystics",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1472,7 +1472,7 @@
            ]
   },
   {
-    "Id":  "statline_1151",
+    "Id":  "StatlineOffensiveSaTeguMystics",
     "Name":  "Tegu Mystic",
     "Type":  "Statline",
     "Attributes":  {
@@ -1495,7 +1495,7 @@
            ]
   },
   {
-    "Id":  "statline_1152",
+    "Id":  "StatlineGlobalSaRaptorPack",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1525,7 +1525,7 @@
            ]
   },
   {
-    "Id":  "statline_1153",
+    "Id":  "StatlineDefensiveSaRaptorPack",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1537,7 +1537,7 @@
              }
   },
   {
-    "Id":  "statline_1154",
+    "Id":  "StatlineGlobalSaRaptorRiders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1564,7 +1564,7 @@
            ]
   },
   {
-    "Id":  "statline_1155",
+    "Id":  "StatlineDefensiveSaRaptorRiders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1576,7 +1576,7 @@
              }
   },
   {
-    "Id":  "statline_1156",
+    "Id":  "StatlineOffensiveSaRaptorRiders",
     "Name":  "Tegu Rider",
     "Type":  "Statline",
     "Attributes":  {
@@ -1599,7 +1599,7 @@
            ]
   },
   {
-    "Id":  "statline_3154",
+    "Id":  "StatlineMountSaRaptorRiders",
     "Name":  "Raptor",
     "Type":  "Statline",
     "Attributes":  {
@@ -1619,7 +1619,7 @@
            ]
   },
   {
-    "Id":  "statline_1157",
+    "Id":  "StatlineGlobalSaCaimanElders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1643,7 +1643,7 @@
            ]
   },
   {
-    "Id":  "statline_1158",
+    "Id":  "StatlineDefensiveSaCaimanElders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1655,7 +1655,7 @@
              }
   },
   {
-    "Id":  "statline_1159",
+    "Id":  "StatlineOffensiveSaCaimanElders",
     "Name":  "Caiman Elder",
     "Type":  "Statline",
     "Attributes":  {
@@ -1681,7 +1681,7 @@
            ]
   },
   {
-    "Id":  "statline_1160",
+    "Id":  "StatlineGlobalSaThyroscutusHerd",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1707,7 +1707,7 @@
            ]
   },
   {
-    "Id":  "statline_1161",
+    "Id":  "StatlineDefensiveSaThyroscutusHerd",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1719,7 +1719,7 @@
              }
   },
   {
-    "Id":  "statline_1162",
+    "Id":  "StatlineMountSaThyroscutusHerd",
     "Name":  "Thyroscutus",
     "Type":  "Statline",
     "Attributes":  {
@@ -1746,7 +1746,7 @@
            ]
   },
   {
-    "Id":  "statline_3160",
+    "Id":  "StatlineGlobalSaThyroscutusHerdGreatProtector",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1776,7 +1776,7 @@
            ]
   },
   {
-    "Id":  "statline_4160",
+    "Id":  "StatlineGlobalSaThyroscutusHerdVenomousFortress",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1806,7 +1806,7 @@
            ]
   },
   {
-    "Id":  "statline_4125",
+    "Id":  "StatlineOffensiveSaThyroscutusHerdVenomousFortress",
     "Name":  "Skink Rider (10)",
     "Type":  "Statline",
     "Attributes":  {
@@ -1827,7 +1827,7 @@
            ]
   },
   {
-    "Id":  "statline_1163",
+    "Id":  "StatlineGlobalSaRhamphodonRiders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1862,7 +1862,7 @@
            ]
   },
   {
-    "Id":  "statline_1164",
+    "Id":  "StatlineDefensiveSaRhamphodonRiders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1887,7 +1887,7 @@
            ]
   },
   {
-    "Id":  "statline_1165",
+    "Id":  "StatlineOffensiveSaSkinkRider",
     "Name":  "Skink Rider",
     "Type":  "Statline",
     "Attributes":  {
@@ -1907,7 +1907,7 @@
            ]
   },
   {
-    "Id":  "statline_1166",
+    "Id":  "StatlineMountSaRhamphodonRiders",
     "Name":  "Rhamphodon",
     "Type":  "Statline",
     "Attributes":  {
@@ -1936,7 +1936,7 @@
            ]
   },
   {
-    "Id":  "statline_1167",
+    "Id":  "StatlineGlobalSaSaurianSwarms",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1979,7 +1979,7 @@
            ]
   },
   {
-    "Id":  "statline_1168",
+    "Id":  "StatlineDefensiveSaSaurianSwarms",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2005,7 +2005,7 @@
            ]
   },
   {
-    "Id":  "statline_1169",
+    "Id":  "StatlineOffensiveSaSaurianSwarms",
     "Name":  "Saurian Swarm",
     "Type":  "Statline",
     "Attributes":  {
@@ -2029,7 +2029,7 @@
            ]
   },
   {
-    "Id":  "statline_1170",
+    "Id":  "StatlineGlobalSaSkinkGuerrillas",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2056,7 +2056,7 @@
            ]
   },
   {
-    "Id":  "statline_1171",
+    "Id":  "StatlineDefensiveSaSkinkGuerrillas",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2078,7 +2078,7 @@
            ]
   },
   {
-    "Id":  "statline_1172",
+    "Id":  "StatlineOffensiveSaSkinkGuerrillas",
     "Name":  "Skink Guerrilla",
     "Type":  "Statline",
     "Attributes":  {
@@ -2099,7 +2099,7 @@
            ]
   },
   {
-    "Id":  "statline_1173",
+    "Id":  "StatlineGlobalSaWeaponBeasts",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2125,7 +2125,7 @@
            ]
   },
   {
-    "Id":  "statline_1174",
+    "Id":  "StatlineDefensiveSaWeaponBeasts",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2137,7 +2137,7 @@
              }
   },
   {
-    "Id":  "statline_1175",
+    "Id":  "StatlineOffensiveSaWeaponBeasts",
     "Name":  "Weapon Beast",
     "Type":  "Statline",
     "Attributes":  {
@@ -2157,7 +2157,7 @@
            ]
   },
   {
-    "Id":  "statline_1176",
+    "Id":  "StatlineGlobalSaPteradonRiders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2195,7 +2195,7 @@
            ]
   },
   {
-    "Id":  "statline_1177",
+    "Id":  "StatlineDefensiveSaPteradonRiders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2220,7 +2220,7 @@
            ]
   },
   {
-    "Id":  "statline_1178",
+    "Id":  "StatlineOffensiveSaPteradonRiders",
     "Name":  "Skink Rider",
     "Type":  "Statline",
     "Attributes":  {
@@ -2240,7 +2240,7 @@
            ]
   },
   {
-    "Id":  "statline_1179",
+    "Id":  "StatlineMountSaPteradonRiders",
     "Name":  "Pteradon",
     "Type":  "Statline",
     "Attributes":  {
@@ -2264,7 +2264,7 @@
            ]
   },
   {
-    "Id":  "statline_1180",
+    "Id":  "StatlineGlobalSaStygiosaurPack",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2290,7 +2290,7 @@
            ]
   },
   {
-    "Id":  "statline_1181",
+    "Id":  "StatlineDefensiveSaStygiosaurPack",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2307,7 +2307,7 @@
            ]
   },
   {
-    "Id":  "statline_1182",
+    "Id":  "StatlineMountSaStygiosaurPack",
     "Name":  "Stygiosaur",
     "Type":  "Statline",
     "Attributes":  {
@@ -2338,7 +2338,7 @@
            ]
   },
   {
-    "Id":  "statline_1183",
+    "Id":  "StatlineGlobalSaCarnosaur",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2376,7 +2376,7 @@
            ]
   },
   {
-    "Id":  "statline_1184",
+    "Id":  "StatlineDefensiveSaCarnosaur",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2388,7 +2388,7 @@
              }
   },
   {
-    "Id":  "statline_1185",
+    "Id":  "StatlineOffensiveSaCarnosaur",
     "Name":  "Tegu Rider",
     "Type":  "Statline",
     "Attributes":  {
@@ -2405,7 +2405,7 @@
            ]
   },
   {
-    "Id":  "statline_1186",
+    "Id":  "StatlineMountSaCarnosaur",
     "Name":  "Carnosaur",
     "Type":  "Statline",
     "Attributes":  {
@@ -2440,7 +2440,7 @@
            ]
   },
   {
-    "Id":  "statline_1187",
+    "Id":  "StatlineGlobalSaTaurosaur",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2466,7 +2466,7 @@
            ]
   },
   {
-    "Id":  "statline_1188",
+    "Id":  "StatlineDefensiveSaTaurosaur",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2478,7 +2478,7 @@
              }
   },
   {
-    "Id":  "statline_1189",
+    "Id":  "StatlineOffensiveSaTaurosaur",
     "Name":  "Skink Rider (5)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2499,7 +2499,7 @@
            ]
   },
   {
-    "Id":  "statline_1190",
+    "Id":  "StatlineGlobalSaTitanopod",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2531,7 +2531,7 @@
            ]
   },
   {
-    "Id":  "statline_1191",
+    "Id":  "StatlineDefensiveSaTitanopod",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2543,7 +2543,7 @@
              }
   },
   {
-    "Id":  "statline_1192",
+    "Id":  "StatlineOffensiveSaTitanopod",
     "Name":  "Rock Releaser (6)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2564,7 +2564,7 @@
            ]
   },
   {
-    "Id":  "statline_1193",
+    "Id":  "StatlineMountSaTitanopod",
     "Name":  "Titanopod",
     "Type":  "Statline",
     "Attributes":  {
@@ -2592,5 +2592,22 @@
                "Id":  "rule_tag_titanopod"
              }
            ]
+  },
+  {
+    "Id": "StatlineOffensiveSaRaptorPack",
+    "Name": "Raptor",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": "2",
+      "Off": "3",
+      "Str": "4",
+      "AP": "2",
+      "Agi": "4"
+    },
+    "Children": [
+      {
+        "Id": "rule_tag_mount"
+      }
+    ]
   }
 ]
