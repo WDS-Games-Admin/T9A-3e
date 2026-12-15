@@ -2781,5 +2781,22 @@
                "Id":  "rule_tag_elf"
              }
            ]
+  },
+  {
+    "Id": "StatlineMountSeElvenHorse",
+    "Name": "Elven Horse",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": "1",
+      "Off": "3",
+      "Str": "3",
+      "AP": "0",
+      "Agi": "4"
+    },
+    "Children": [
+      {
+        "Id": "rule_tag_mount"
+      }
+    ]
   }
 ]
