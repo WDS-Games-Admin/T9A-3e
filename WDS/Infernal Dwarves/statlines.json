@@ -1,6 +1,6 @@
 [
   {
-    "Id":  "statline_615",
+    "Id":  "StatlineGlobalIdOverlord",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -19,22 +19,19 @@
                "Id":  "rulebook-disciplined"
              },
              {
-               "Id":  "id-keys_to_the_citadel"
-             },
-             {
                "Id":  "rulebook-light_troops"
              }
            ]
   },
   {
-    "Id":  "statline_616",
+    "Id":  "StatlineDefensiveIdOverlord",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -44,7 +41,7 @@
            ]
   },
   {
-    "Id":  "statline_617",
+    "Id":  "StatlineOffensiveIdOverlord",
     "Name":  "Overlord",
     "Type":  "Statline",
     "Attributes":  {
@@ -87,7 +84,7 @@
            ]
   },
   {
-    "Id":  "statline_618",
+    "Id":  "StatlineGlobalIdOverlordTaurukhRitual",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -104,21 +101,18 @@
              {
                "Id":  "rulebook-commanding_presence",
                "Info":  "(6\", Insignificant)"
-             },
-             {
-               "Id":  "id-keys_to_the_citadel"
              }
            ]
   },
   {
-    "Id":  "statline_619",
+    "Id":  "StatlineDefensiveIdOverlordTaurukhRitual",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -128,7 +122,7 @@
            ]
   },
   {
-    "Id":  "statline_620",
+    "Id":  "StatlineGlobalIdOverlordBullOfShamut",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -153,9 +147,6 @@
                "Id":  "rulebook-fly"
              },
              {
-               "Id":  "id-keys_to_the_citadel"
-             },
-             {
                "Id":  "rulebook-light_troops"
              },
              {
@@ -170,14 +161,14 @@
            ]
   },
   {
-    "Id":  "statline_621",
+    "Id":  "StatlineDefensiveIdOverlordBullOfShamut",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -191,7 +182,7 @@
            ]
   },
   {
-    "Id":  "statline_622",
+    "Id":  "StatlineMountIdBullOfShamut",
     "Name":  "Bull of Shamut",
     "Type":  "Statline",
     "Attributes":  {
@@ -228,7 +219,7 @@
            ]
   },
   {
-    "Id":  "statline_623",
+    "Id":  "StatlineGlobalIdOverlordGreatBullOfShamut",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -253,9 +244,6 @@
                "Id":  "rulebook-fly"
              },
              {
-               "Id":  "id-keys_to_the_citadel"
-             },
-             {
                "Id":  "rulebook-solitary"
              },
              {
@@ -270,14 +258,14 @@
            ]
   },
   {
-    "Id":  "statline_624",
+    "Id":  "StatlineDefensiveIdGreatBullOfShamut",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "5",
                "Res":  "6",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -291,7 +279,7 @@
            ]
   },
   {
-    "Id":  "statline_625",
+    "Id":  "StatlineMountIdGreatBullOfShamut",
     "Name":  "Great Bull of Shamut",
     "Type":  "Statline",
     "Attributes":  {
@@ -331,7 +319,7 @@
            ]
   },
   {
-    "Id":  "statline_626",
+    "Id":  "StatlineGlobalIdProphet",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -352,14 +340,14 @@
            ]
   },  
   {
-    "Id":  "statline_627",
+    "Id":  "StatlineDefensiveIdProphet",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -369,7 +357,7 @@
            ]
   },
   {
-    "Id":  "statline_628",
+    "Id":  "StatlineOffensiveIdProphet",
     "Name":  "Prophet",
     "Type":  "Statline",
     "Attributes":  {
@@ -389,7 +377,7 @@
            ]
   },
   {
-    "Id":  "statline_2761",
+    "Id":  "StatlineGlobalIdProphetTaurukhRitual",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -410,7 +398,7 @@
            ]
   },
   {
-    "Id":  "statline_2763",
+    "Id":  "StatlineOffensiveIdProphetTaurukhRitual",
     "Name":  "Prophet",
     "Type":  "Statline",
     "Attributes":  {
@@ -437,7 +425,7 @@
            ]
   },
   {
-    "Id":  "statline_629",
+    "Id":  "StatlineGlobalIdProphetSeatOfAuthority",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -461,14 +449,14 @@
            ]
   },
   {
-    "Id":  "statline_630",
+    "Id":  "StatlineDefensiveIdProphetSeatOfAuthority",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -478,7 +466,7 @@
            ]
   },
   {
-    "Id":  "statline_631",
+    "Id":  "StatlineMountIdSeatOfAuthority",
     "Name":  "Vassal (4)",
     "Type":  "Statline",
     "Attributes":  {
@@ -498,7 +486,7 @@
            ]
   },
   {
-    "Id":  "statline_632",
+    "Id":  "StatlineGlobalIdProphetKadimChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -525,14 +513,14 @@
            ]
   },
   {
-    "Id":  "statline_633",
+    "Id":  "StatlineDefensiveIdProphetKadimChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -546,7 +534,7 @@
            ]
   },
   {
-    "Id":  "statline_634",
+    "Id":  "StatlineMountIdKadimBeast",
     "Name":  "Kadim Beast",
     "Type":  "Statline",
     "Attributes":  {
@@ -579,7 +567,7 @@
            ]
   },
   {
-    "Id":  "statline_635",
+    "Id":  "StatlineChassisIdKadimChariotMount",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -606,7 +594,7 @@
            ]
   },
   {
-    "Id":  "statline_636",
+    "Id":  "StatlineGlobalIdProphetBullOfShamut",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -642,14 +630,14 @@
            ]
   },
   {
-    "Id":  "statline_637",
+    "Id":  "StatlineDefensiveIdProphetBullOfShamut",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -663,7 +651,7 @@
            ]
   },
   {
-    "Id":  "statline_638",
+    "Id":  "StatlineGlobalIdProphetInfernalBastion",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -675,7 +663,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-commanding_presence",
@@ -697,14 +685,14 @@
            ]
   },
   {
-    "Id":  "statline_639",
+    "Id":  "StatlineDefensiveIdInfernalBastionMount",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "8",
                "Def":  "1",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -714,7 +702,7 @@
            ]
   },
   {
-    "Id":  "statline_640",
+    "Id":  "StatlineCrewIdInfernalBastionMount",
     "Name":  "Crew (6)",
     "Type":  "Statline",
     "Attributes":  {
@@ -734,7 +722,7 @@
            ]
   },
   {
-    "Id":  "statline_641",
+    "Id":  "StatlineMountIdBatteringRam",
     "Name":  "Battering Ram",
     "Type":  "Statline",
     "Attributes":  {
@@ -761,7 +749,7 @@
            ]
   },
   {
-    "Id":  "statline_642",
+    "Id":  "StatlineGlobalIdProphetGreatBullOfShamut",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -797,7 +785,7 @@
            ]
   },
   {
-    "Id":  "statline_643",
+    "Id":  "StatlineGlobalIdVizier",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -818,14 +806,14 @@
            ]
   },
   {
-    "Id":  "statline_644",
+    "Id":  "StatlineDefensiveIdVizier",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -835,7 +823,7 @@
            ]
   },
   {
-    "Id":  "statline_645",
+    "Id":  "StatlineOffensiveIdVizier",
     "Name":  "Vizier",
     "Type":  "Statline",
     "Attributes":  {
@@ -855,7 +843,7 @@
            ]
   },
     {
-    "Id":  "statline_2643",
+    "Id":  "StatlineGlobalIdVizierTaurukhRitual",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -872,11 +860,14 @@
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-light_troops"
              }
            ]
   },
   {
-    "Id":  "statline_2645",
+    "Id":  "StatlineOffensiveIdVizierTaurukhRitual",
     "Name":  "Vizier",
     "Type":  "Statline",
     "Attributes":  {
@@ -903,7 +894,7 @@
            ]
   },
   {
-    "Id":  "statline_646",
+    "Id":  "StatlineGlobalIdVizierSeatOfAuthority",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -923,18 +914,21 @@
              },
              {
                "Id":  "id-vassal_governor"
+             },
+             {
+               "Id":  "rulebook-light_troops"
              }
            ]
   },
   {
-    "Id":  "statline_647",
+    "Id":  "StatlineDefensiveIdVizierSeatOfAuthority",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -944,7 +938,7 @@
            ]
   },
   {
-    "Id":  "statline_648",
+    "Id":  "StatlineGlobalIdVizierBullOfShamut",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -980,14 +974,14 @@
            ]
   },
   {
-    "Id":  "statline_649",
+    "Id":  "StatlineDefensiveIdVizierBullOfShamut",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1001,7 +995,7 @@
            ]
   },
   {
-    "Id":  "statline_650",
+    "Id":  "StatlineGlobalIdVizierInfernalBastion",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1013,7 +1007,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-commanding_presence",
@@ -1035,7 +1029,7 @@
            ]
   },
   {
-    "Id":  "statline_651",
+    "Id":  "StatlineMountIdVizierInfernalBastion",
     "Name":  "Battering Ram",
     "Type":  "Statline",
     "Attributes":  {
@@ -1062,7 +1056,7 @@
            ]
   },
   {
-    "Id":  "statline_652",
+    "Id":  "StatlineGlobalIdTaurukhCommissioner",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1079,18 +1073,21 @@
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "id-lord_of_bulls"
              }
            ]
   },
   {
-    "Id":  "statline_653",
+    "Id":  "StatlineDefensiveIdTaurukhCommissioner",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1100,7 +1097,7 @@
            ]
   },
   {
-    "Id":  "statline_654",
+    "Id":  "StatlineOffensiveIdTaurukhCommissioner",
     "Name":  "Taurukh Commissioner",
     "Type":  "Statline",
     "Attributes":  {
@@ -1131,7 +1128,7 @@
            ]
   },
   {
-    "Id":  "statline_655",
+    "Id":  "StatlineGlobalIdVassalConjurer",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1161,19 +1158,19 @@
            ]
   },
   {
-    "Id":  "statline_656",
+    "Id":  "StatlineDefensiveIdVassalConjurer",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_657",
+    "Id":  "StatlineOffensiveIdVassalConjurer",
     "Name":  "Vassal Conjurer",
     "Type":  "Statline",
     "Attributes":  {
@@ -1190,7 +1187,7 @@
            ]
   },
   {
-    "Id":  "statline_658",
+    "Id":  "StatlineGlobalIdVassalConjurerSteppeSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1225,23 +1222,26 @@
              },
              {
                "Id":  "rulebook-wizard_adept"
+             },
+             {
+               "Id":  "rulebook-hit_and_run"
              }
            ]
   },
   {
-    "Id":  "statline_659",
+    "Id":  "StatlineDefensiveIdVassalConjurerSteppeSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_660",
+    "Id":  "StatlineMountIdSteppeSteed",
     "Name":  "Steppe Steed",
     "Type":  "Statline",
     "Attributes":  {
@@ -1254,11 +1254,14 @@
     "Children":  [
              {
                "Id":  "rule_tag_mount"
+             },
+             {
+               "Id":  "rule_tag_beast"
              }
            ]
   },
   {
-    "Id":  "statline_661",
+    "Id":  "StatlineGlobalIdLamassuScholar",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1295,14 +1298,14 @@
            ]
   },
   {
-    "Id":  "statline_662",
+    "Id":  "StatlineDefensiveIdLamassuScholar",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1316,7 +1319,7 @@
            ]
   },
   {
-    "Id":  "statline_663",
+    "Id":  "StatlineOffensiveIdLamassuScholar",
     "Name":  "Student",
     "Type":  "Statline",
     "Attributes":  {
@@ -1339,7 +1342,7 @@
            ]
   },
   {
-    "Id":  "statline_664",
+    "Id":  "StatlineMountIdLamassuScholar",
     "Name":  "Lamassu",
     "Type":  "Statline",
     "Attributes":  {
@@ -1363,7 +1366,7 @@
            ]
   },
   {
-    "Id":  "statline_665",
+    "Id":  "StatlineGlobalIdAbazzalemTheMechanicalLamassu",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1375,10 +1378,13 @@
              },
     "Children":  [
              {
+               "Id":  "rulebook-courageous"
+             },
+             {
                "Id":  "rulebook-fearless"
              },
              {
-               "Id":  "id-full_steam_ahead"
+               "Id":  "rulebook-full_steam_ahead"
              },
              {
                "Id":  "rulebook-solitary"
@@ -1401,19 +1407,22 @@
            ]
   },
   {
-    "Id":  "statline_666",
+    "Id":  "StatlineDefensiveIdAbazzalemTheMechanicalLamassu",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "6",
                "Def":  "1",
-               "Res":  "8",
-               "Arm":  "4",
+               "Res":  "6",
+               "Arm":  "1+",
                "Aeg":  "-"
-             }
+             },
+    "Children":  [
+
+           ]
   },
   {
-    "Id":  "statline_667",
+    "Id":  "StatlineOffensiveIdAbazzalemTheMechanicalLamassu",
     "Name":  "Abazzalem",
     "Type":  "Statline",
     "Attributes":  {
@@ -1430,7 +1439,7 @@
            ]
   },
   {
-    "Id":  "statline_668",
+    "Id":  "StatlineChassisIdAbazzalemTheMechanicalLamassu",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -1443,11 +1452,18 @@
     "Children":  [
              {
                "Id":  "rulebook-devastating_charge",
-               "Info":  "(+1 Str, +1 AP, +10 Agi)"
+               "Info":  "(+1 Str, +1 AP)"
              },
              {
                "Id":  "rulebook-grind_attack",
                "Info":  "(3D3 hits)"
+             },
+             {
+               "Id":  "rulebook-impact_hits",
+               "Info":  "(3D3 hits)"
+             },
+             {
+               "Id":  "rulebook-quick_to_fire"
              },
              {
                "Id":  "rule_tag_construct"
@@ -1458,7 +1474,7 @@
            ]
   },
   {
-    "Id":  "statline_669",
+    "Id":  "StatlineGlobalIdIbatSokavumTheFlyingCharioteer",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1490,14 +1506,14 @@
            ]
   },
   {
-    "Id":  "statline_670",
+    "Id":  "StatlineDefensiveIdIbatSokavumTheFlyingCharioteer",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -1518,7 +1534,7 @@
            ]
   },
   {
-    "Id":  "statline_671",
+    "Id":  "StatlineOffensiveIdIbatSokavumTheFlyingCharioteer",
     "Name":  "Ibat-Sokavum",
     "Type":  "Statline",
     "Attributes":  {
@@ -1551,7 +1567,7 @@
            ]
   },
   {
-    "Id":  "statline_672",
+    "Id":  "StatlineMountIdIbatSokavumTheFlyingCharioteer",
     "Name":  "Winged Kadim (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -1584,7 +1600,7 @@
            ]
   },
   {
-    "Id":  "statline_673",
+    "Id":  "StatlineMountIdIbatSokavumTheFlyingCharioteerNezibrutash",
     "Name":  "Nezibrutash",
     "Type":  "Statline",
     "Attributes":  {
@@ -1601,11 +1617,14 @@
              {
                "Id":  "rulebook-impact_hits",
                "Info":  "(D6+2 hits)"
+             },
+             {
+               "Id":  "rule_tag_construct"
              }
            ]
   },
   {
-    "Id":  "statline_674",
+    "Id":  "StatlineGlobalIdInfernalWarriors",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1627,14 +1646,14 @@
            ]
   },
   {
-    "Id":  "statline_675",
+    "Id":  "StatlineDefensiveIdInfernalWarriors",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1644,7 +1663,7 @@
            ]
   },
   {
-    "Id":  "statline_676",
+    "Id":  "StatlineOffensiveIdInfernalWarriors",
     "Name":  "Infernal Warrior",
     "Type":  "Statline",
     "Attributes":  {
@@ -1664,7 +1683,7 @@
            ]
   },
   {
-    "Id":  "statline_677",
+    "Id":  "StatlineGlobalIdCitadelGuard",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1686,14 +1705,14 @@
            ]
   },
   {
-    "Id":  "statline_678",
+    "Id":  "StatlineDefensiveIdCitadelGuard",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1706,7 +1725,7 @@
            ]
   },
   {
-    "Id":  "statline_679",
+    "Id":  "StatlineOffensiveIdCitadelGuard",
     "Name":  "Citadel Guard",
     "Type":  "Statline",
     "Attributes":  {
@@ -1726,7 +1745,7 @@
            ]
   },
   {
-    "Id":  "statline_680",
+    "Id":  "StatlineGlobalIdVassalLevies",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1747,14 +1766,14 @@
            ]
   },
   {
-    "Id":  "statline_681",
+    "Id":  "StatlineDefensiveIdVassalLevies",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1765,7 +1784,7 @@
            ]
   },
   {
-    "Id":  "statline_682",
+    "Id":  "StatlineOffensiveIdVassalLevies",
     "Name":  "Vassal Levy",
     "Type":  "Statline",
     "Attributes":  {
@@ -1788,20 +1807,17 @@
            ]
   },
   {
-    "Id":  "statline_683",
+    "Id":  "StatlineGlobalIdShackledSlaves",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "4",
-               "Mob":  "6",
+               "Mob":  "4",
                "Dis":  "4",
                "Hgt":  "1",
                "Rsr":  "-"
              },
     "Children":  [
-             {
-               "Id":  "id-chained_together"
-             },
              {
                "Id":  "rulebook-insignificant"
              },
@@ -1813,23 +1829,26 @@
              },
              {
                "Id":  "rulebook-unstable"
+             },
+             {
+               "Id":  "id-powder_haulers"
              }
            ]
   },
   {
-    "Id":  "statline_684",
+    "Id":  "StatlineDefensiveIdShackledSlaves",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_685",
+    "Id":  "StatlineOffensiveIdShackledSlaves",
     "Name":  "Shackled Slave",
     "Type":  "Statline",
     "Attributes":  {
@@ -1846,7 +1865,7 @@
            ]
   },
   {
-    "Id":  "statline_686",
+    "Id":  "StatlineGlobalIdKadimIncarnates",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1879,14 +1898,14 @@
            ]
   },
   {
-    "Id":  "statline_687",
+    "Id":  "StatlineDefensiveIdKadimIncarnates",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1901,7 +1920,7 @@
            ]
   },
   {
-    "Id":  "statline_688",
+    "Id":  "StatlineOffensiveIdKadimIncarnates",
     "Name":  "Kadim Incarnate",
     "Type":  "Statline",
     "Attributes":  {
@@ -1931,7 +1950,7 @@
            ]
   },
   {
-    "Id":  "statline_689",
+    "Id":  "StatlineGlobalIdKadimChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1958,14 +1977,14 @@
            ]
   },
   {
-    "Id":  "statline_690",
+    "Id":  "StatlineDefensiveIdKadimChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1980,7 +1999,7 @@
            ]
   },
   {
-    "Id":  "statline_691",
+    "Id":  "StatlineOffensiveIdKadimChariot",
     "Name":  "Champion of Lugar (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2003,7 +2022,7 @@
            ]
   },
   {
-    "Id":  "statline_692",
+    "Id":  "StatlineGlobalIdImmortals",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2028,18 +2047,21 @@
              {
                "Id":  "rulebook-first_strike",
                "Info":  "(Stubborn)"
+             },
+             {
+               "Id":  "rulebook-dying_blow"
              }
            ]
   },
   {
-    "Id":  "statline_693",
+    "Id":  "StatlineDefensiveIdImmortals",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2055,7 +2077,7 @@
            ]
   },
   {
-    "Id":  "statline_694",
+    "Id":  "StatlineOffensiveIdImmortals",
     "Name":  "Immortal",
     "Type":  "Statline",
     "Attributes":  {
@@ -2075,7 +2097,7 @@
            ]
   },
   {
-    "Id":  "statline_695",
+    "Id":  "StatlineGlobalIdDisciplesOfLugar",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2103,14 +2125,14 @@
            ]
   },
   {
-    "Id":  "statline_696",
+    "Id":  "StatlineDefensiveIdDisciplesOfLugar",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2125,7 +2147,7 @@
            ]
   },
   {
-    "Id":  "statline_697",
+    "Id":  "StatlineOffensiveIdDisciplesOfLugar",
     "Name":  "Disciple of Lugar",
     "Type":  "Statline",
     "Attributes":  {
@@ -2148,7 +2170,7 @@
            ]
   },
   {
-    "Id":  "statline_698",
+    "Id":  "StatlineGlobalIdTaurukhEnforcers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2176,14 +2198,14 @@
            ]
   },
   {
-    "Id":  "statline_699",
+    "Id":  "StatlineDefensiveIdTaurukhEnforcers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "1",
+               "HP":  "2",
                "Def":  "4",
-               "Res":  "5",
-               "Arm":  "3",
+               "Res":  "4",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2193,7 +2215,7 @@
            ]
   },
   {
-    "Id":  "statline_700",
+    "Id":  "StatlineOffensiveIdTaurukhEnforcers",
     "Name":  "Taurukh Enforcer",
     "Type":  "Statline",
     "Attributes":  {
@@ -2220,7 +2242,7 @@
            ]
   },
   {
-    "Id":  "statline_701",
+    "Id":  "StatlineGlobalIdTaurukhAnointed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2249,14 +2271,14 @@
            ]
   },
   {
-    "Id":  "statline_702",
+    "Id":  "StatlineDefensiveIdTaurukhAnointed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2266,7 +2288,7 @@
            ]
   },
   {
-    "Id":  "statline_703",
+    "Id":  "StatlineOffensiveIdTaurukhAnointed",
     "Name":  "Taurukh Anointed",
     "Type":  "Statline",
     "Attributes":  {
@@ -2297,7 +2319,7 @@
            ]
   },
   {
-    "Id":  "statline_704",
+    "Id":  "StatlineGlobalIdVassalCavalry",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2325,18 +2347,21 @@
              },
              {
                "Id":  "rulebook-vanguard"
+             },
+             {
+               "Id":  "rulebook-rally_and_shoot"
              }
            ]
   },
   {
-    "Id":  "statline_705",
+    "Id":  "StatlineDefensiveIdVassalCavalry",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2350,7 +2375,7 @@
            ]
   },
   {
-    "Id":  "statline_706",
+    "Id":  "StatlineOffensiveIdVassalCavalry",
     "Name":  "Vassal Rider",
     "Type":  "Statline",
     "Attributes":  {
@@ -2365,10 +2390,6 @@
                "Id":  "id-oil_flasks"
              },
              {
-               "Id":  "rulebook-bow",
-               "Info":  "(4+)"
-             },
-             {
                "Id":  "rulebook-light_lance"
              },
              {
@@ -2380,7 +2401,7 @@
            ]
   },
   {
-    "Id":  "statline_707",
+    "Id":  "StatlineGlobalIdVassalSlingshot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2403,14 +2424,14 @@
            ]
   },
   {
-    "Id":  "statline_708",
+    "Id":  "StatlineDefensiveIdVassalSlingshot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2421,7 +2442,7 @@
            ]
   },
   {
-    "Id":  "statline_709",
+    "Id":  "StatlineCrewIdVassalSlingshot",
     "Name":  "Crew",
     "Type":  "Statline",
     "Attributes":  {
@@ -2445,7 +2466,7 @@
            ]
   },
   {
-    "Id":  "statline_710",
+    "Id":  "StatlineGlobalIdGunneryTeam",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2457,7 +2478,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-commanding_presence",
@@ -2473,14 +2494,14 @@
            ]
   },
   {
-    "Id":  "statline_711",
+    "Id":  "StatlineDefensiveIdGunneryTeam",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2490,7 +2511,7 @@
            ]
   },
   {
-    "Id":  "statline_712",
+    "Id":  "StatlineOffensiveIdGunneryTeam",
     "Name":  "Gunnery Team",
     "Type":  "Statline",
     "Attributes":  {
@@ -2520,7 +2541,7 @@
            ]
   },
   {
-    "Id":  "statline_713",
+    "Id":  "StatlineGlobalIdInfernalArtillery",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2544,14 +2565,14 @@
            ]
   },
   {
-    "Id":  "statline_714",
+    "Id":  "StatlineDefensiveIdInfernalArtillery",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2561,7 +2582,7 @@
            ]
   },
   {
-    "Id":  "statline_715",
+    "Id":  "StatlineCrewIdInfernalArtillery",
     "Name":  "Crew",
     "Type":  "Statline",
     "Attributes":  {
@@ -2587,7 +2608,7 @@
            ]
   },
   {
-    "Id":  "statline_716",
+    "Id":  "StatlineGlobalIdInfernalBastion",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2599,7 +2620,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-commanding_presence",
@@ -2621,14 +2642,14 @@
            ]
   },
   {
-    "Id":  "statline_717",
+    "Id":  "StatlineDefensiveIdInfernalBastion",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "8",
                "Def":  "1",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2638,7 +2659,7 @@
            ]
   },
   {
-    "Id":  "statline_718",
+    "Id":  "StatlineGlobalIdInfernalEngine",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2670,23 +2691,26 @@
              },
              {
                "Id":  "rulebook-unstable"
+             },
+             {
+               "Id":  "rulebook-courageous"
              }
            ]
   },
   {
-    "Id":  "statline_719",
+    "Id":  "StatlineDefensiveIdInfernalEngine",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "6",
                "Def":  "1",
-               "Res":  "8",
-               "Arm":  "4",
+               "Res":  "6",
+               "Arm":  "1+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_720",
+    "Id":  "StatlineChassisIdInfernalEngine",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -2706,6 +2730,13 @@
                "Info":  "(3D3)"
              },
              {
+               "Id":  "rulebook-impact_hits",
+               "Info":  "(3D3)"
+             },
+             {
+               "Id":  "rulebook-quick_to_fire"
+             },
+             {
                "Id":  "rule_tag_construct"
              },
              {
@@ -2714,7 +2745,7 @@
            ]
   },  
   {
-    "Id":  "statline_721",
+    "Id":  "StatlineGlobalIdKadimTitan",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2743,7 +2774,7 @@
            ]
   },
   {
-    "Id":  "statline_2721",
+    "Id":  "StatlineGlobalIdKadimTitanWalkingEarthquake",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2775,14 +2806,14 @@
            ]
   },
   {
-    "Id":  "statline_722",
+    "Id":  "StatlineDefensiveIdKadimTitan",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "7",
                "Def":  "4",
                "Res":  "6",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2797,7 +2828,7 @@
            ]
   },
   {
-    "Id":  "statline_723",
+    "Id":  "StatlineOffensiveIdKadimTitan",
     "Name":  "Kadim Titan",
     "Type":  "Statline",
     "Attributes":  {
@@ -2821,6 +2852,9 @@
                "Info":  "(D6)"
              },
              {
+               "Id":  "rulebook-quick_to_fire"
+             },
+             {
                "Id":  "rule_tag_kadim"
              },
              {
@@ -2829,7 +2863,7 @@
            ]
   },
   {
-    "Id":  "statline_2723",
+    "Id":  "StatlineOffensiveIdKadimTitanWalkingEarthquake",
     "Name":  "Kadim Titan",
     "Type":  "Statline",
     "Attributes":  {
@@ -2865,7 +2899,7 @@
            ]
   },
   {
-    "Id":  "statline_3723",
+    "Id":  "StatlineOffensiveIdKadimTitanWalkingVolcano",
     "Name":  "Kadim Titan",
     "Type":  "Statline",
     "Attributes":  {
@@ -2901,7 +2935,7 @@
            ]
   },
   {
-    "Id":  "statline_724",
+    "Id":  "StatlineGlobalIdCitizenGiant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2934,14 +2968,14 @@
            ]
   },
   {
-    "Id":  "statline_725",
+    "Id":  "StatlineDefensiveIdCitizenGiant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "7",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2951,7 +2985,7 @@
            ]
   },
   {
-    "Id":  "statline_726",
+    "Id":  "StatlineOffensiveIdCitizenGiant",
     "Name":  "Citizen Giant",
     "Type":  "Statline",
     "Attributes":  {
@@ -2981,14 +3015,14 @@
            ]
   },
   {
-    "Id":  "statline_2725",
+    "Id":  "StatlineDefensiveIdCitizenGiantBigBrother",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "9",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2998,7 +3032,7 @@
            ]
   },
   {
-    "Id":  "statline_2726",
+    "Id":  "StatlineOffensiveIdCitizenGiantBigBrother",
     "Name":  "Citizen Giant",
     "Type":  "Statline",
     "Attributes":  {
@@ -3026,5 +3060,33 @@
                "Id":  "rule_tag_metal_armour"
              }
            ]
+  },
+  {
+    "Id": "StatlineChassisIdInfernalEngineRockCrusher",
+    "Name": "Chassis",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": null,
+      "Off": null,
+      "Str": "6",
+      "AP": "3",
+      "Agi": "2"
+    },
+    "Children": [
+      {
+        "Id": "rulebook-devastating_charge",
+        "Info": "(+1 Str, +1 AP, +10 Agi)"
+      },
+      {
+        "Id": "rulebook-grind_attack",
+        "Info": "(3D3)"
+      },
+      {
+        "Id": "rule_tag_construct"
+      },
+      {
+        "Id": "rule_tag_metal_armour"
+      }
+    ]
   }
 ]

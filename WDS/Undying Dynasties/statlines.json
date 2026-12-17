@@ -1,6 +1,6 @@
 [
   {
-    "Id":  "statline_1289",
+    "Id":  "StatlineGlobalUdPharaoh",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -32,14 +32,14 @@
            ]
   },
   {
-    "Id":  "statline_1290",
+    "Id":  "StatlineDefensiveUdPharaoh",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -50,7 +50,7 @@
            ]
   },
   {
-    "Id":  "statline_1291",
+    "Id":  "StatlineOffensiveUdPharaoh",
     "Name":  "Pharaoh",
     "Type":  "Statline",
     "Attributes":  {
@@ -70,7 +70,7 @@
            ]
   },
   {
-    "Id":  "statline_1292",
+    "Id":  "StatlineGlobalUdPharaohSkeletalHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -99,14 +99,14 @@
            ]
   },
   {
-    "Id":  "statline_1293",
+    "Id":  "StatlineDefensiveUdPharaohSkeletalHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -117,7 +117,7 @@
            ]
   },
   {
-    "Id":  "statline_1294",
+    "Id":  "StatlineMountUdPharaohSkeletalHorse",
     "Name":  "Skeletal Horse",
     "Type":  "Statline",
     "Attributes":  {
@@ -137,7 +137,7 @@
            ]
   },
   {
-    "Id":  "statline_1295",
+    "Id":  "StatlineGlobalUdPharaohSkeletonChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -149,7 +149,7 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-disciplined"
@@ -179,14 +179,14 @@
            ]
   },
   {
-    "Id":  "statline_1296",
+    "Id":  "StatlineDefensiveUdPharaohSkeletonChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -197,7 +197,7 @@
            ]
   },
   {
-    "Id":  "statline_1297",
+    "Id":  "StatlineMountUdPharaohSkeletonChariot",
     "Name":  "Skeletal Horse (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -217,7 +217,7 @@
            ]
   },  
   {
-    "Id":  "statline_1298",
+    "Id":  "StatlineChassisUdPharaohSkeletonChariot",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -238,7 +238,7 @@
            ]
   },
   {
-    "Id":  "statline_3295",
+    "Id":  "StatlineGlobalUdPharaohChariotOfNephetRa",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -250,7 +250,7 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-disciplined"
@@ -282,7 +282,7 @@
            ]
   },
   {
-    "Id":  "statline_3297",
+    "Id":  "StatlineMountUdPharaohChariotOfNephetRa",
     "Name":  "Skeletal Horse (4)",
     "Type":  "Statline",
     "Attributes":  {
@@ -302,7 +302,7 @@
            ]
   },
   {
-    "Id":  "statline_1299",
+    "Id":  "StatlineGlobalUdPharaohShaGuardian",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -326,9 +326,6 @@
                "Id":  "rulebook-solitary"
              },
              {
-               "Id":  "rulebook-stubborn"
-             },
-             {
                "Id":  "rulebook-swiftstride"
              },
              {
@@ -346,14 +343,14 @@
            ]
   },
   {
-    "Id":  "statline_1300",
+    "Id":  "StatlineDefensiveUdShaGuardian",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "6",
-               "Def":  "4",
-               "Res":  "8",
-               "Arm":  "4",
+               "HP":  "7",
+               "Def":  "5",
+               "Res":  "6",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -367,11 +364,11 @@
            ]
   },
   {
-    "Id":  "statline_1301",
+    "Id":  "StatlineMountUdShaGuardian",
     "Name":  "Sha Guardian",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "5",
+               "Att":  "4",
                "Off":  "4",
                "Str":  "5",
                "AP":  "2",
@@ -386,6 +383,9 @@
                "Info":  "(D6)"
              },
              {
+               "Id":  "rulebook-lethal_strike"
+             },
+             {
                "Id":  "rule_tag_mount"
              },
              {
@@ -394,7 +394,7 @@
            ]
   },
   {
-    "Id":  "statline_1302",
+    "Id":  "StatlineGlobalUdNomarch",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -420,14 +420,14 @@
            ]
   },
   {
-    "Id":  "statline_1303",
+    "Id":  "StatlineDefensiveUdNomarch",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -438,7 +438,7 @@
            ]
   },
   {
-    "Id":  "statline_1304",
+    "Id":  "StatlineOffensiveUdNomarch",
     "Name":  "Nomarch",
     "Type":  "Statline",
     "Attributes":  {
@@ -461,7 +461,7 @@
            ]
   },
   {
-    "Id":  "statline_1305",
+    "Id":  "StatlineGlobalUdNomarchSkeletalHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -484,14 +484,14 @@
            ]
   },
   {
-    "Id":  "statline_1306",
+    "Id":  "StatlineDefensiveUdNomarchSkeletalHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -502,7 +502,7 @@
            ]
   },
   {
-    "Id":  "statline_1307",
+    "Id":  "StatlineMountUdNomarchSkeletalHorse",
     "Name":  "Skeletal Horse",
     "Type":  "Statline",
     "Attributes":  {
@@ -522,7 +522,7 @@
            ]
   },
   {
-    "Id":  "statline_1308",
+    "Id":  "StatlineGlobalUdNomarchSkeletonChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -534,7 +534,7 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-exclusive",
@@ -558,14 +558,14 @@
            ]
   },
   {
-    "Id":  "statline_1309",
+    "Id":  "StatlineDefensiveUdNomarchSkeletonChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -576,7 +576,7 @@
            ]
   },
   {
-    "Id":  "statline_1310",
+    "Id":  "StatlineMountUdSkeletonChariots",
     "Name":  "Skeletal Horse (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -596,7 +596,7 @@
            ]
   },
   {
-    "Id":  "statline_1311",
+    "Id":  "StatlineChassisUdNomarchSkeletonChariot",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -617,7 +617,7 @@
            ]
   },
   {
-    "Id":  "statline_3308",
+    "Id":  "StatlineGlobalUdNomarchChariotOfNephetRa",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -629,7 +629,7 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fly"
@@ -658,7 +658,7 @@
            ]
   },
   {
-    "Id":  "statline_3310",
+    "Id":  "StatlineMountUdNomarchChariotOfNephetRa",
     "Name":  "Skeletal Horse (4)",
     "Type":  "Statline",
     "Attributes":  {
@@ -678,7 +678,7 @@
            ]
   },
   {
-    "Id":  "statline_1312",
+    "Id":  "StatlineGlobalUdNomarchAmuut",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -707,14 +707,14 @@
            ]
   },
   {
-    "Id":  "statline_1313",
+    "Id":  "StatlineDefensiveUdNomarchAmuut",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -725,7 +725,7 @@
            ]
   },
   {
-    "Id":  "statline_1314",
+    "Id":  "StatlineMountUdNomarchAmuut",
     "Name":  "Amuut",
     "Type":  "Statline",
     "Attributes":  {
@@ -752,7 +752,7 @@
            ]
   },
   {
-    "Id":  "statline_1315",
+    "Id":  "StatlineGlobalUdNomarchShaGuardian",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -773,11 +773,8 @@
                "Id":  "rulebook-solitary"
              },
              {
-               "Id":  "rulebook-stubborn"
-             },
-             {
                "Id":  "rulebook-terror"
-             },             
+             },
              {
                "Id":  "rulebook-swiftstride"
              },
@@ -790,7 +787,7 @@
            ]
   },
   {
-    "Id":  "statline_1316",
+    "Id":  "StatlineGlobalUdDeathCultHierarch",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -819,19 +816,19 @@
            ]
   },
   {
-    "Id":  "statline_1317",
+    "Id":  "StatlineDefensiveUdDeathCultHierarch",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1318",
+    "Id":  "StatlineOffensiveUdDeathCultHierarch",
     "Name":  "Death Cult Hierarch",
     "Type":  "Statline",
     "Attributes":  {
@@ -848,7 +845,7 @@
            ]
   },
   {
-    "Id":  "statline_1319",
+    "Id":  "StatlineGlobalUdDeathCultHierarchSkeletalHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -877,19 +874,19 @@
            ]
   },
   {
-    "Id":  "statline_1320",
+    "Id":  "StatlineDefensiveUdDeathCultHierarchSkeletalHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1321",
+    "Id":  "StatlineMountUdSkeletalHorse",
     "Name":  "Skeletal Horse",
     "Type":  "Statline",
     "Attributes":  {
@@ -909,7 +906,7 @@
            ]
   },
   {
-    "Id":  "statline_1322",
+    "Id":  "StatlineGlobalUdDeathCultHierarchArkOfAges",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -945,14 +942,14 @@
            ]
   },
   {
-    "Id":  "statline_1323",
+    "Id":  "StatlineDefensiveUdDeathCultHierarchArkOfAges",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -963,7 +960,7 @@
            ]
   },
   {
-    "Id":  "statline_1324",
+    "Id":  "StatlineMountUdDeathCultHierarchArkOfAges",
     "Name":  "Necropolis Guard (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -975,14 +972,10 @@
              },
     "Children":  [
              {
-               "Id":  "ud-aspis_arrows"
-             },
-             {
                "Id":  "rulebook-lethal_strike"
              },
              {
-               "Id":  "rulebook-bow",
-               "Info":  "(4+)"
+               "Id":  "rulebook-halberd"
              },
              {
                "Id":  "rule_tag_mount"
@@ -996,11 +989,11 @@
            ]
   },
   {
-    "Id":  "statline_1325",
+    "Id":  "StatlineMountUdDeathCultHierarchArkOfAgesBoundSpirits",
     "Name":  "Bound Spirits",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "2",
+               "Att":  "12",
                "Off":  "2",
                "Str":  "2",
                "AP":  "0",
@@ -1013,23 +1006,19 @@
            ]
   },
   {
-    "Id":  "statline_1326",
+    "Id":  "StatlineGlobalUdAshotetCustodianOfSouls",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "4",
-               "Mob":  "7",
-               "Dis":  "1",
+               "Mob":  "4",
+               "Dis":  "7",
                "Hgt":  "3",
                "Rsr":  "1"
              },
     "Children":  [
              {
                "Id":  "ud-assailed_sanity"
-             },
-             {
-               "Id":  "rulebook-channel",
-               "Info":  "(3)"
              },
              {
                "Id":  "ud-death_is_only_the_beginning"
@@ -1048,9 +1037,6 @@
                "Id":  "rulebook-ghost_step"
              },
              {
-               "Id":  "rulebook-horror"
-             },
-             {
                "Id":  "rulebook-light_troops"
              },
              {
@@ -1063,9 +1049,6 @@
                "Id":  "ud-the_pyramidion"
              },
              {
-               "Id":  "ud-tormented_souls"
-             },
-             {
                "Id":  "rulebook-undead"
              },
              {
@@ -1073,18 +1056,21 @@
              },
              {
                "Id":  "rulebook-war_platform"
+             },
+             {
+               "Id":  "rulebook-wizard_master"
              }
            ]
   },
   {
-    "Id":  "statline_1327",
+    "Id":  "StatlineDefensiveUdAshotetCustodianOfSouls",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1095,7 +1081,7 @@
            ]
   },
   {
-    "Id":  "statline_1328",
+    "Id":  "StatlineOffensiveUdAshotetCustodianOfSouls",
     "Name":  "Ashotet",
     "Type":  "Statline",
     "Attributes":  {
@@ -1121,7 +1107,7 @@
            ]
   },
   {
-    "Id":  "statline_1329",
+    "Id":  "StatlineMountUdAshotetCustodianOfSouls",
     "Name":  "Spectral Guard (6)",
     "Type":  "Statline",
     "Attributes":  {
@@ -1144,7 +1130,7 @@
            ]
   },
   {
-    "Id":  "statline_1330",
+    "Id":  "StatlineGlobalUdRehnepehTheUndyingSun",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1155,6 +1141,9 @@
                "Rsr":  "1"
              },
     "Children":  [
+             {
+               "Id":  "ud-curse_of_the_pharaoh"
+             },
              {
                "Id":  "rulebook-disciplined"
              },
@@ -1182,14 +1171,14 @@
            ]
   },
   {
-    "Id":  "statline_1331",
+    "Id":  "StatlineDefensiveUdRehnepehTheUndyingSun",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "6",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1207,7 +1196,7 @@
            ]
   },
   {
-    "Id":  "statline_1332",
+    "Id":  "StatlineOffensiveUdRehnepehTheUndyingSun",
     "Name":  "Rehnepeh",
     "Type":  "Statline",
     "Attributes":  {
@@ -1230,7 +1219,7 @@
            ]
   },
   {
-    "Id":  "statline_1333",
+    "Id":  "StatlineMountUdRehnepehTheUndyingSun",
     "Name":  "Skeletal Horse (4)",
     "Type":  "Statline",
     "Attributes":  {
@@ -1251,7 +1240,7 @@
            ]
   },
   {
-    "Id":  "statline_1334",
+    "Id":  "StatlineChassisUdRehnepehTheUndyingSun",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -1272,7 +1261,7 @@
            ]
   },
   {
-    "Id":  "statline_1335",
+    "Id":  "StatlineGlobalUdSkeletonWarriors",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1298,19 +1287,19 @@
            ]
   },
   {
-    "Id":  "statline_1336",
+    "Id":  "StatlineDefensiveUdSkeletonWarriors",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1337",
+    "Id":  "StatlineOffensiveUdSkeletonWarriors",
     "Name":  "Skeleton Warrior",
     "Type":  "Statline",
     "Attributes":  {
@@ -1330,7 +1319,7 @@
            ]
   },
   {
-    "Id":  "statline_1338",
+    "Id":  "StatlineGlobalUdSkeletonArchers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1356,19 +1345,19 @@
            ]
   },
   {
-    "Id":  "statline_1339",
+    "Id":  "StatlineDefensiveUdSkeletonArchers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1340",
+    "Id":  "StatlineOffensiveUdSkeletonArchers",
     "Name":  "Skeleton Archer",
     "Type":  "Statline",
     "Attributes":  {
@@ -1391,7 +1380,7 @@
            ]
   },
   {
-    "Id":  "statline_1341",
+    "Id":  "StatlineGlobalUdSkeletonCavalry",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1423,14 +1412,14 @@
            ]
   },
   {
-    "Id":  "statline_1342",
+    "Id":  "StatlineDefensiveUdSkeletonCavalry",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1440,7 +1429,7 @@
            ]
   },
   {
-    "Id":  "statline_1343",
+    "Id":  "StatlineOffensiveUdSkeletonCavalry",
     "Name":  "Rider",
     "Type":  "Statline",
     "Attributes":  {
@@ -1457,7 +1446,7 @@
            ]
   },
   {
-    "Id":  "statline_1344",
+    "Id":  "StatlineGlobalUdSkeletonScouts",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1495,19 +1484,19 @@
            ]
   },
   {
-    "Id":  "statline_1345",
+    "Id":  "StatlineDefensiveUdSkeletonScouts",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1346",
+    "Id":  "StatlineOffensiveUdSkeletonScouts",
     "Name":  "Rider",
     "Type":  "Statline",
     "Attributes":  {
@@ -1522,16 +1511,12 @@
                "Id":  "ud-aspis_arrows"
              },
              {
-               "Id":  "rulebook-bow",
-               "Info":  "(4+)"
-             },
-             {
                "Id":  "rule_tag_skeleton"
              }
            ]
   },
   {
-    "Id":  "statline_1347",
+    "Id":  "StatlineGlobalUdSkeletonChariots",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1543,16 +1528,13 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "ud-dust_to_dust"
              },
              {
                "Id":  "rulebook-fearless"
-             },
-             {
-               "Id":  "rulebook-light_troops"
              },
              {
                "Id":  "rulebook-swiftstride"
@@ -1566,19 +1548,19 @@
            ]
   },
   {
-    "Id":  "statline_1348",
+    "Id":  "StatlineDefensiveUdSkeletonChariots",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1349",
+    "Id":  "StatlineOffensiveUdSkeletonChariots",
     "Name":  "Charioteer (3)",
     "Type":  "Statline",
     "Attributes":  {
@@ -1598,7 +1580,7 @@
            ]
   },
   {
-    "Id":  "statline_3311",
+    "Id":  "StatlineChassisUdSkeletonChariots",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -1619,7 +1601,7 @@
            ]
   },
   {
-    "Id":  "statline_1350",
+    "Id":  "StatlineGlobalUdNecropolisGuard",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1652,19 +1634,19 @@
            ]
   },
   {
-    "Id":  "statline_1351",
+    "Id":  "StatlineDefensiveUdNecropolisGuard",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1352",
+    "Id":  "StatlineOffensiveUdNecropolisGuard",
     "Name":  "Necropolis Guard",
     "Type":  "Statline",
     "Attributes":  {
@@ -1690,7 +1672,7 @@
            ]
   },
   {
-    "Id":  "statline_1353",
+    "Id":  "StatlineGlobalUdTombCataphracts",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1719,19 +1701,19 @@
            ]
   },
   {
-    "Id":  "statline_1354",
+    "Id":  "StatlineDefensiveUdTombCataphracts",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1355",
+    "Id":  "StatlineOffensiveUdTombCataphracts",
     "Name":  "Rider",
     "Type":  "Statline",
     "Attributes":  {
@@ -1757,7 +1739,7 @@
            ]
   },
   {
-    "Id":  "statline_1356",
+    "Id":  "StatlineMountUdTombCataphracts",
     "Name":  "Amuut",
     "Type":  "Statline",
     "Attributes":  {
@@ -1784,7 +1766,7 @@
            ]
   },
   {
-    "Id":  "statline_1357",
+    "Id":  "StatlineGlobalUdShabtis",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1810,19 +1792,19 @@
            ]
   },
   {
-    "Id":  "statline_1358",
+    "Id":  "StatlineDefensiveUdShabtis",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1359",
+    "Id":  "StatlineOffensiveUdShabtis",
     "Name":  "Shabti",
     "Type":  "Statline",
     "Attributes":  {
@@ -1839,7 +1821,7 @@
            ]
   },
   {
-    "Id":  "statline_1360",
+    "Id":  "StatlineGlobalUdShabtiArchers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1865,19 +1847,19 @@
            ]
   },
   {
-    "Id":  "statline_1361",
+    "Id":  "StatlineDefensiveUdShabtiArchers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1362",
+    "Id":  "StatlineOffensiveUdShabtiArchers",
     "Name":  "Shabti Archer",
     "Type":  "Statline",
     "Attributes":  {
@@ -1898,14 +1880,14 @@
            ]
   },
   {
-    "Id":  "statline_1363",
+    "Id":  "StatlineGlobalUdGreatVultures",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "9",
                "Mob":  "9",
                "Dis":  "4",
-               "Hgt":  "1",
+               "Hgt":  "2",
                "Rsr":  "3"
              },
     "Children":  [
@@ -1938,18 +1920,21 @@
              },
              {
                "Id":  "rulebook-unstable"
+             },
+             {
+               "Id":  "rulebook-autonomous"
              }
            ]
   },
   {
-    "Id":  "statline_1364",
+    "Id":  "StatlineDefensiveUdGreatVultures",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "2",
+               "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1960,7 +1945,7 @@
            ]
   },
   {
-    "Id":  "statline_1365",
+    "Id":  "StatlineOffensiveUdGreatVultures",
     "Name":  "Great Vulture",
     "Type":  "Statline",
     "Attributes":  {
@@ -1972,12 +1957,16 @@
              },
     "Children":  [
              {
+               "Id":  "rulebook-sweeping_attack",
+               "Info":  "(1)"
+             },
+             {
                "Id":  "rule_tag_beast"
              }
            ]
   },
   {
-    "Id":  "statline_1366",
+    "Id":  "StatlineGlobalUdScarabSwarms",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2022,14 +2011,14 @@
            ]
   },
   {
-    "Id":  "statline_1367",
+    "Id":  "StatlineDefensiveUdScarabSwarms",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "2",
                "Res":  "2",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2044,7 +2033,7 @@
            ]
   },
   {
-    "Id":  "statline_1368",
+    "Id":  "StatlineOffensiveUdScarabSwarms",
     "Name":  "Scarab Swarm",
     "Type":  "Statline",
     "Attributes":  {
@@ -2068,7 +2057,7 @@
            ]
   },
   {
-    "Id":  "statline_1369",
+    "Id":  "StatlineGlobalUdSandStalkers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2080,7 +2069,7 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "ud-ensouled_statue"
@@ -2100,19 +2089,19 @@
            ]
   },
   {
-    "Id":  "statline_1370",
+    "Id":  "StatlineDefensiveUdSandStalkers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1371",
+    "Id":  "StatlineOffensiveUdSandStalkers",
     "Name":  "Sand Stalker",
     "Type":  "Statline",
     "Attributes":  {
@@ -2135,12 +2124,12 @@
            ]
   },
   {
-    "Id":  "statline_1372",
+    "Id":  "StatlineGlobalUdCasketOfPhatep",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "0",
-               "Mob":  "0",
+               "Mob":  "4",
                "Dis":  "7",
                "Hgt":  "2",
                "Rsr":  "1"
@@ -2170,18 +2159,21 @@
              {
                "Id":  "rulebook-wizard_conclave",
                "Info":  "(2)"
+             },
+             {
+               "Id":  "rulebook-stubborn"
              }
            ]
   },
   {
-    "Id":  "statline_1373",
+    "Id":  "StatlineDefensiveUdCasketOfPhatep",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2192,7 +2184,7 @@
            ]
   },
   {
-    "Id":  "statline_1374",
+    "Id":  "StatlineOffensiveUdCasketOfPhatep",
     "Name":  "Necropolis Guards (3)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2218,7 +2210,7 @@
            ]
   },
   {
-    "Id":  "statline_1375",
+    "Id":  "StatlineGlobalUdCharnelCatapult",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2250,19 +2242,19 @@
            ]
   },
   {
-    "Id":  "statline_1376",
+    "Id":  "StatlineDefensiveUdCharnelCatapult",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1377",
+    "Id":  "StatlineCrewUdCharnelCatapult",
     "Name":  "Crew",
     "Type":  "Statline",
     "Attributes":  {
@@ -2286,7 +2278,7 @@
            ]
   },
   {
-    "Id":  "statline_1378",
+    "Id":  "StatlineGlobalUdBattleSphinx",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2321,19 +2313,19 @@
            ]
   },
   {
-    "Id":  "statline_1379",
+    "Id":  "StatlineDefensiveUdBattleSphinx",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "6",
+               "HP":  "5",
                "Def":  "4",
                "Res":  "8",
-               "Arm":  "4",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1380",
+    "Id":  "StatlineOffensiveUdBattleSphinx",
     "Name":  "Rider (5)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2356,7 +2348,7 @@
            ]
   },
   {
-    "Id":  "statline_1381",
+    "Id":  "StatlineMountUdBattleSphinx",
     "Name":  "Battle Sphinx",
     "Type":  "Statline",
     "Attributes":  {
@@ -2372,7 +2364,11 @@
              },
              {
                "Id":  "rulebook-stomp_attack",
-               "Info":  "(D6, Maximised)"
+               "Info":  "(D6)"
+             },
+             {
+               "Id":  "rulebook-breath_attack",
+               "Info":  "(Str 4, AP 1, Flaming Attacks)"
              },
              {
                "Id":  "rule_tag_beast"
@@ -2386,7 +2382,7 @@
            ]
   },
   {
-    "Id":  "statline_1382",
+    "Id":  "StatlineGlobalUdDreadSphinx",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2398,7 +2394,7 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "ud-ensouled_statue"
@@ -2427,19 +2423,19 @@
            ]
   },
   {
-    "Id":  "statline_1383",
+    "Id":  "StatlineDefensiveUdDreadSphinx",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "6",
+               "HP":  "5",
                "Def":  "4",
                "Res":  "8",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1384",
+    "Id":  "StatlineOffensiveUdDreadSphinx",
     "Name":  "Dread Sphinx",
     "Type":  "Statline",
     "Attributes":  {
@@ -2452,7 +2448,7 @@
     "Children":  [
              {
                "Id":  "rulebook-multiple_wounds",
-               "Info":  "(D3, towards Height 4-5 or towards Characters)"
+               "Info":  "(D3, towards Height 4-5)"
              },
              {
                "Id":  "rulebook-poison_attacks"
@@ -2473,7 +2469,7 @@
            ]
   },
   {
-    "Id":  "statline_1385",
+    "Id":  "StatlineGlobalUdTombReapers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2485,7 +2481,7 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "ud-ensouled_statue"
@@ -2512,19 +2508,19 @@
            ]
   },
   {
-    "Id":  "statline_1386",
+    "Id":  "StatlineDefensiveUdTombReapers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1387",
+    "Id":  "StatlineOffensiveUdTombReapers",
     "Name":  "Tomb Reaper",
     "Type":  "Statline",
     "Attributes":  {
@@ -2548,7 +2544,7 @@
            ]
   },
   {
-    "Id":  "statline_1388",
+    "Id":  "StatlineGlobalUdColossus",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2566,9 +2562,6 @@
                "Id":  "rulebook-fearless"
              },
              {
-               "Id":  "rulebook-light_troops"
-             },
-             {
                "Id":  "rulebook-solitary"
              },
              {
@@ -2579,23 +2572,26 @@
              },
              {
                "Id":  "rulebook-unstable"
+             },
+             {
+               "Id":  "ud-beacon_of_eternity"
              }
            ]
   },
   {
-    "Id":  "statline_1389",
+    "Id":  "StatlineDefensiveUdColossus",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "4",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1390",
+    "Id":  "StatlineOffensiveUdColossus",
     "Name":  "Colossus",
     "Type":  "Statline",
     "Attributes":  {
@@ -2620,7 +2616,7 @@
            ]
   },
   {
-    "Id":  "statline_1391",
+    "Id":  "StatlineGlobalUdSandScorpion",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2659,23 +2655,23 @@
            ]
   },
   {
-    "Id":  "statline_1392",
+    "Id":  "StatlineDefensiveUdSandScorpion",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1393",
+    "Id":  "StatlineOffensiveUdSandScorpion",
     "Name":  "Sand Scorpion",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "4",
+               "Att":  "5",
                "Off":  "4",
                "Str":  "5",
                "AP":  "2",
@@ -2689,14 +2685,111 @@
                "Id":  "rulebook-poison_attacks"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
-             },
-             {
                "Id":  "rule_tag_beast"
              },
              {
                "Id":  "rule_tag_statue"
+             }
+           ]
+  },
+  {
+    "Id": "StatlineChassisUdDeathCultHierarchArkOfAges",
+    "Name": "Chassis",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": null,
+      "Off": null,
+      "Str": "5",
+      "AP": "2",
+      "Agi": null
+    },
+    "Children": [
+      {
+        "Id": "rulebook-impact_hits",
+        "Info": "(D6)"
+      },
+      {
+        "Id": "rule_tag_construct"
+      }
+    ]
+  },
+  {
+    "Id":  "StatlineGlobalUdPharaohAmuut",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Cha":  "7",
+               "Mob":  "7",
+               "Dis":  "9",
+               "Hgt":  "4",
+               "Rsr":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-undead"
+             },
+             {
+               "Id":  "rulebook-unstable"
+             },
+             {
+               "Id":  "ud-undying_will"
+             },
+             {
+               "Id":  "rulebook-fearless"
+             },
+             {
+               "Id":  "rulebook-disciplined"
+             },
+             {
+               "Id":  "ud-ensouled_statue"
+             },
+             {
+               "Id":  "rulebook-swiftstride"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineDefensiveUdPharaohAmuut",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "HP":  "4",
+               "Def":  "6",
+               "Res":  "5",
+               "Arm":  "4+",
+               "Aeg":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-weakness",
+               "Info":  "(Flaming Attacks)"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineMountUdPharaohAmuut",
+    "Name":  "Amuut",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Att":  "3",
+               "Off":  "3",
+               "Str":  "5",
+               "AP":  "2",
+               "Agi":  "3"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-poison_attacks"
+             },
+             {
+               "Id":  "rulebook-stomp_attack",
+               "Info":  "(1)"
+             },
+             {
+               "Id":  "rule_tag_statue"
+             },
+             {
+               "Id":  "rule_tag_mount"
              }
            ]
   }

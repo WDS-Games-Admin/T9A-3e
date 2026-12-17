@@ -1,6 +1,6 @@
 [
   {
-    "Id":  "statline_1394",
+    "Id":  "StatlineGlobalVcVampireCount",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -12,7 +12,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -33,19 +33,19 @@
            ]
   },
   {
-    "Id":  "statline_1395",
+    "Id":  "StatlineDefensiveVcVampireCount",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1396",
+    "Id":  "StatlineOffensiveVcVampireCount",
     "Name":  "Vampire Count",
     "Type":  "Statline",
     "Attributes":  {
@@ -69,7 +69,7 @@
            ]
   },
   {
-    "Id":  "statline_3394",
+    "Id":  "StatlineGlobalVcVampireCountBestialBulk",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -81,7 +81,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -102,19 +102,19 @@
            ]
   },
   {
-    "Id":  "statline_3395",
+    "Id":  "StatlineDefensiveVcVampireCountBestialBulk",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "7",
                "Res":  "6",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_3396",
+    "Id":  "StatlineOffensiveVcVampireCountBestialBulk",
     "Name":  "Vampire Count",
     "Type":  "Statline",
     "Attributes":  {
@@ -141,7 +141,7 @@
            ]
   },
   {
-    "Id":  "statline_1397",
+    "Id":  "StatlineGlobalVcVampireCountSkeletalSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -153,7 +153,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -177,19 +177,19 @@
            ]
   },
   {
-    "Id":  "statline_1398",
+    "Id":  "StatlineDefensiveVcVampireCountSkeletalSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1399",
+    "Id":  "StatlineMountVcSkeletalSteed",
     "Name":  "Skeletal Steed",
     "Type":  "Statline",
     "Attributes":  {
@@ -212,84 +212,7 @@
            ]
   },
   {
-    "Id":  "statline_1400",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Cha":  "8",
-               "Mob":  "8",
-               "Dis":  "9",
-               "Hgt":  "2",
-               "Rsr":  "1"
-             },
-    "Children":  [
-             {
-               "Id":  "vc-autonomous"
-             },
-             {
-               "Id":  "vc-awaken",
-               "Info":  "(Zombies)"
-             },
-             {
-               "Id":  "rulebook-fearless"
-             },
-             {
-               "Id":  "rulebook-fly"
-             },
-             {
-               "Id":  "rulebook-ghost_step"
-             },
-             {
-               "Id":  "rulebook-light_troops"
-             },
-             {
-               "Id":  "rulebook-swiftstride"
-             },
-             {
-               "Id":  "rulebook-undead"
-             },
-             {
-               "Id":  "rulebook-unstable"
-             }
-           ]
-  },
-  {
-    "Id":  "statline_1401",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "HP":  "3",
-               "Def":  "7",
-               "Res":  "5",
-               "Arm":  "3",
-               "Aeg":  "-"
-             }
-  },
-  {
-    "Id":  "statline_1402",
-    "Name":  "Spectral Steed",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Att":  "1",
-               "Off":  "2",
-               "Str":  "3",
-               "AP":  "0",
-               "Agi":  "2"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-magical_attacks"
-             },
-             {
-               "Id":  "rule_tag_mount"
-             },
-             {
-               "Id":  "rule_tag_spirit"
-             }
-           ]
-  },
-  {
-    "Id":  "statline_1403",
+    "Id":  "StatlineGlobalVcVampireCountMonstrousRevenant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -301,7 +224,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -331,19 +254,19 @@
            ]
   },
   {
-    "Id":  "statline_1404",
+    "Id":  "StatlineDefensiveVcVampireCountMonstrousRevenant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1405",
+    "Id":  "StatlineMountVcMonstrousRevenant",
     "Name":  "Monstrous Revenant",
     "Type":  "Statline",
     "Attributes":  {
@@ -376,7 +299,7 @@
            ]
   },
   {
-    "Id":  "statline_3405",
+    "Id":  "StatlineMountVcGreatMonstruousRevenant",
     "Name":  "Monstrous Revenant",
     "Type":  "Statline",
     "Attributes":  {
@@ -409,11 +332,11 @@
            ]
   },
   {
-    "Id":  "statline_1406",
+    "Id":  "StatlineGlobalVcVampireCountCourtOfTheDamned",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "Cha":  "4",
+               "Cha":  "0",
                "Mob":  "4",
                "Dis":  "9",
                "Hgt":  "4",
@@ -421,10 +344,10 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -439,9 +362,6 @@
              },
              {
                "Id":  "rulebook-ghost_step"
-             },
-             {
-               "Id":  "rulebook-horror"
              },
              {
                "Id":  "rulebook-light_troops"
@@ -461,14 +381,14 @@
            ]
   },
   {
-    "Id":  "statline_1407",
+    "Id":  "StatlineDefensiveVcCourtOfTheDamnedMount",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -479,7 +399,7 @@
            ]
   },
   {
-    "Id":  "statline_1408",
+    "Id":  "StatlineMountVcCourtOfTheDamnedMount",
     "Name":  "Paramour (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -500,7 +420,7 @@
            ]
   },
   {
-    "Id":  "statline_1409",
+    "Id":  "StatlineMountVcPhantomHost",
     "Name":  "Phantom Host",
     "Type":  "Statline",
     "Attributes":  {
@@ -523,7 +443,7 @@
            ]
   },
   {
-    "Id":  "statline_3409",
+    "Id":  "StatlineMountVcDarkCoachExtendedChassis",
     "Name":  "Phantom Host (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -546,7 +466,7 @@
            ]
   },
   {
-    "Id":  "statline_3410",
+    "Id":  "StatlineChassisVcDarkCoach",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -567,7 +487,7 @@
            ]
   },
   {
-    "Id":  "statline_1410",
+    "Id":  "StatlineGlobalVcVampireCountZombieDragon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -579,7 +499,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -612,25 +532,29 @@
            ]
   },
   {
-    "Id":  "statline_1411",
+    "Id":  "StatlineDefensiveVcZombieDragon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "4",
                "Res":  "6",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
              {
                "Id":  "rulebook-distracting",
                "Info":  "(1)"
+             },
+             {
+               "Id":  "rulebook-regeneration",
+               "Info":  "(6+)"
              }
            ]
   },
   {
-    "Id":  "statline_1412",
+    "Id":  "StatlineMountVcZombieDragon",
     "Name":  "Zombie Dragon",
     "Type":  "Statline",
     "Attributes":  {
@@ -667,7 +591,7 @@
            ]
   },
   {
-    "Id":  "statline_1413",
+    "Id":  "StatlineGlobalVcVampireCountShriekingHorror",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -679,7 +603,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -712,14 +636,14 @@
            ]
   },
   {
-    "Id":  "statline_1414",
+    "Id":  "StatlineDefensiveVcVampireCountShriekingHorror",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "4",
                "Res":  "6",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -730,7 +654,7 @@
            ]
   },
   {
-    "Id":  "statline_1415",
+    "Id":  "StatlineMountVcVampireCountShriekingHorror",
     "Name":  "Shrieking Horror",
     "Type":  "Statline",
     "Attributes":  {
@@ -764,104 +688,7 @@
            ]
   },
   {
-    "Id":  "statline_1416",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Cha":  "7",
-               "Mob":  "7",
-               "Dis":  "9",
-               "Hgt":  "5",
-               "Rsr":  "1"
-             },
-    "Children":  [
-             {
-               "Id":  "vc-autonomous"
-             },
-             {
-               "Id":  "vc-awaken",
-               "Info":  "(Zombies)"
-             },
-             {
-               "Id":  "rulebook-fearless"
-             },
-             {
-               "Id":  "rulebook-fly"
-             },
-             {
-               "Id":  "vc-meeting_of_minds"
-             },
-             {
-               "Id":  "rulebook-solitary"
-             },
-             {
-               "Id":  "rulebook-swiftstride"
-             },
-             {
-               "Id":  "rulebook-terror"
-             },
-             {
-               "Id":  "rulebook-undead"
-             },
-             {
-               "Id":  "rulebook-unstable"
-             }
-           ]
-  },
-  {
-    "Id":  "statline_1417",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "HP":  "8",
-               "Def":  "5",
-               "Res":  "6",
-               "Arm":  "3",
-               "Aeg":  "-"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-distracting",
-               "Info":  "(1)"
-             }
-           ]
-  },
-  {
-    "Id":  "statline_1418",
-    "Name":  "Colossal Zombie Dragon",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Att":  "6",
-               "Off":  "5",
-               "Str":  "7",
-               "AP":  "4",
-               "Agi":  "2"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-breath_attack",
-               "Info":  "(Str 3, AP 2)"
-             },
-             {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(D6)"
-             },
-             {
-               "Id":  "rule_tag_beast"
-             },
-             {
-               "Id":  "rule_tag_dragon"
-             },
-             {
-               "Id":  "rule_tag_mount"
-             },
-             {
-               "Id":  "rule_tag_zombie"
-             }
-           ]
-  },
-  {
-    "Id":  "statline_1419",
+    "Id":  "StatlineGlobalVcVampireCourtier",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -873,7 +700,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -894,19 +721,19 @@
            ]
   },
   {
-    "Id":  "statline_1420",
+    "Id":  "StatlineDefensiveVcVampireCourtier",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1421",
+    "Id":  "StatlineOffensiveVcVampireCourtier",
     "Name":  "Vampire Courtier",
     "Type":  "Statline",
     "Attributes":  {
@@ -930,7 +757,7 @@
            ]
   },
   {
-    "Id":  "statline_3419",
+    "Id":  "StatlineGlobalVcVampireCourtierBestialBulk",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -942,7 +769,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -963,19 +790,19 @@
            ]
   },
   {
-    "Id":  "statline_3420",
+    "Id":  "StatlineDefensiveVcVampireCourtierBestialBulk",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_3421",
+    "Id":  "StatlineOffensiveVcVampireCourtierBestialBulk",
     "Name":  "Vampire Courtier",
     "Type":  "Statline",
     "Attributes":  {
@@ -1002,7 +829,7 @@
            ]
   },
   {
-    "Id":  "statline_1422",
+    "Id":  "StatlineGlobalVcVampireCourtierSkeletalSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1018,7 +845,7 @@
                "Info":  "(Zombies)"
              },
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
@@ -1038,73 +865,19 @@
            ]
   },
   {
-    "Id":  "statline_1423",
+    "Id":  "StatlineDefensiveVcVampireCourtierSkeletalSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "4",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1424",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Cha":  "8",
-               "Mob":  "8",
-               "Dis":  "8",
-               "Hgt":  "2",
-               "Rsr":  "1"
-             },
-    "Children":  [
-             {
-               "Id":  "vc-awaken",
-               "Info":  "(Zombies)"
-             },
-             {
-               "Id":  "vc-autonomous"
-             },
-             {
-               "Id":  "rulebook-fearless"
-             },
-             {
-               "Id":  "rulebook-fly"
-             },
-             {
-               "Id":  "rulebook-ghost_step"
-             },
-             {
-               "Id":  "rulebook-light_troops"
-             },
-             {
-               "Id":  "rulebook-swiftstride"
-             },
-             {
-               "Id":  "rulebook-undead"
-             },
-             {
-               "Id":  "rulebook-unstable"
-             }
-           ]
-  },
-  {
-    "Id":  "statline_1425",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "HP":  "3",
-               "Def":  "6",
-               "Res":  "4",
-               "Arm":  "3",
-               "Aeg":  "-"
-             }
-  },
-  {
-    "Id":  "statline_1426",
+    "Id":  "StatlineGlobalVcVampireCourtierMonstrousRevenant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1116,7 +889,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -1146,23 +919,23 @@
            ]
   },
   {
-    "Id":  "statline_1427",
+    "Id":  "StatlineDefensiveVcVampireCourtierMonstrousRevenant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1428",
+    "Id":  "StatlineGlobalVcVampireCourtierCourtOfTheDamned",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "Cha":  "4",
+               "Cha":  "0",
                "Mob":  "4",
                "Dis":  "8",
                "Hgt":  "4",
@@ -1170,20 +943,17 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "vc-awaken",
                "Info":  "(Zombies)"
              },
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
-             },
-             {
-               "Id":  "rulebook-horror"
              },
              {
                "Id":  "rulebook-ghost_step"
@@ -1206,7 +976,7 @@
            ]
   },
   {
-    "Id":  "statline_1429",
+    "Id":  "StatlineGlobalVcNecromancer",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1239,19 +1009,19 @@
            ]
   },
   {
-    "Id":  "statline_1430",
+    "Id":  "StatlineDefensiveVcNecromancer",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1431",
+    "Id":  "StatlineOffensiveVcNecromancer",
     "Name":  "Necromancer",
     "Type":  "Statline",
     "Attributes":  {
@@ -1268,7 +1038,7 @@
            ]
   },
   {
-    "Id":  "statline_1432",
+    "Id":  "StatlineGlobalVcNecromancerSkeletalSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1304,19 +1074,19 @@
            ]
   },
   {
-    "Id":  "statline_1433",
+    "Id":  "StatlineDefensiveVcNecromancerSkeletalSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1434",
+    "Id":  "StatlineGlobalVcNecromancerMonstrousRevenant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1358,19 +1128,19 @@
            ]
   },
   {
-    "Id":  "statline_1435",
+    "Id":  "StatlineDefensiveVcNecromancerMonstrousRevenant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1436",
+    "Id":  "StatlineGlobalVcNecromancerCadaverWagon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1419,14 +1189,14 @@
            ]
   },
   {
-    "Id":  "statline_1437",
+    "Id":  "StatlineDefensiveVcNecromancerCadaverWagon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1437,7 +1207,7 @@
            ]
   },
   {
-    "Id":  "statline_1438",
+    "Id":  "StatlineMountVcCadaverWagon",
     "Name":  "Shambling Horde (8)",
     "Type":  "Statline",
     "Attributes":  {
@@ -1457,7 +1227,7 @@
            ]
   },
   {
-    "Id":  "statline_1439",
+    "Id":  "StatlineChassisVcCadaverWagonMount",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -1478,7 +1248,7 @@
            ]
   },
   {
-    "Id":  "statline_1440",
+    "Id":  "StatlineGlobalVcNecromancerZombieDragon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1523,7 +1293,7 @@
            ]
   },
   {
-    "Id":  "statline_1441",
+    "Id":  "StatlineGlobalVcBarrowKing",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1535,7 +1305,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-disciplined"
@@ -1558,14 +1328,14 @@
            ]
   },
   {
-    "Id":  "statline_1442",
+    "Id":  "StatlineDefensiveVcBarrowKing",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1575,7 +1345,7 @@
            ]
   },
   {
-    "Id":  "statline_1443",
+    "Id":  "StatlineOffensiveVcBarrowKing",
     "Name":  "Barrow King",
     "Type":  "Statline",
     "Attributes":  {
@@ -1605,7 +1375,7 @@
            ]
   },
   {
-    "Id":  "statline_1444",
+    "Id":  "StatlineGlobalVcBarrowKingSkeletalSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1617,7 +1387,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-disciplined"
@@ -1643,14 +1413,14 @@
            ]
   },
   {
-    "Id":  "statline_1445",
+    "Id":  "StatlineDefensiveVcBarrowKingSkeletalSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1660,7 +1430,7 @@
            ]
   },
   {
-    "Id":  "statline_1446",
+    "Id":  "StatlineGlobalVcBanshee",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1681,9 +1451,6 @@
                "Id":  "rulebook-ghost_step"
              },
              {
-               "Id":  "rulebook-horror"
-             },
-             {
                "Id":  "rulebook-light_troops"
              },
              {
@@ -1695,14 +1462,14 @@
            ]
   },
   {
-    "Id":  "statline_1447",
+    "Id":  "StatlineDefensiveVcBanshee",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1712,13 +1479,13 @@
            ]
   },
   {
-    "Id":  "statline_1448",
+    "Id":  "StatlineOffensiveVcBanshee",
     "Name":  "Banshee",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "1",
                "Off":  "3",
-               "Str":  "4",
+               "Str":  "3",
                "AP":  "4",
                "Agi":  "3"
              },
@@ -1736,7 +1503,7 @@
            ]
   },
   {
-    "Id":  "statline_1449",
+    "Id":  "StatlineGlobalVcLadyChryselie",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1748,22 +1515,13 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
              },
              {
-               "Id":  "vc-gates_of_the_netherworld"
-             },
-             {
-               "Id":  "rulebook-general"
-             },
-             {
                "Id":  "vc-sangreal"
-             },
-             {
-               "Id":  "vc-the_dead_arise"
              },
              {
                "Id":  "rulebook-undead"
@@ -1774,14 +1532,14 @@
            ]
   },
   {
-    "Id":  "statline_1450",
+    "Id":  "StatlineDefensiveVcLadyChryselie",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1792,7 +1550,7 @@
            ]
   },
   {
-    "Id":  "statline_1451",
+    "Id":  "StatlineOffensiveVcLadyChryselie",
     "Name":  "Lady Chrysélie",
     "Type":  "Statline",
     "Attributes":  {
@@ -1818,7 +1576,7 @@
            ]
   },
   {
-    "Id":  "statline_1452",
+    "Id":  "StatlineGlobalVcTheCollectiveOfVaryagTheSainted",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1830,14 +1588,11 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
                "Info":  "(Skeletons, Zombies)"
-             },
-             {
-               "Id":  "vc-coven_of_skulls"
              },
              {
                "Id":  "vc-ever_growing"
@@ -1849,7 +1604,7 @@
                "Id":  "vc-gates_of_the_netherworld"
              },
              {
-               "Id":  "rulebook-horror"
+               "Id":  "vc-lich"
              },
              {
                "Id":  "rulebook-solitary"
@@ -1869,14 +1624,14 @@
            ]
   },
   {
-    "Id":  "statline_1453",
+    "Id":  "StatlineDefensiveVcTheCollectiveOfVaryagTheSainted",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "7",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1887,15 +1642,15 @@
            ]
   },
   {
-    "Id":  "statline_1454",
+    "Id":  "StatlineOffensiveVcTheCollectiveOfVaryagTheSainted",
     "Name":  "The Collective of Varyag the Sainted",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "5",
-               "Off":  "4",
-               "Str":  "4",
-               "AP":  "1",
-               "Agi":  "4"
+               "Off":  "3",
+               "Str":  "5",
+               "AP":  "2",
+               "Agi":  "3"
              },
     "Children":  [
              {
@@ -1911,7 +1666,7 @@
            ]
   },
   {
-    "Id":  "statline_1455",
+    "Id":  "StatlineGlobalVcZombies",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1940,19 +1695,25 @@
            ]
   },
   {
-    "Id":  "statline_1456",
+    "Id":  "StatlineDefensiveVcZombies",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "1",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-regeneration",
+               "Info":  "(6+)"
              }
+           ]
   },
   {
-    "Id":  "statline_1457",
+    "Id":  "StatlineOffensiveVcZombies",
     "Name":  "Zombie",
     "Type":  "Statline",
     "Attributes":  {
@@ -1969,7 +1730,7 @@
            ]
   },
   {
-    "Id":  "statline_1458",
+    "Id":  "StatlineGlobalVcSkeletons",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1995,19 +1756,19 @@
            ]
   },
   {
-    "Id":  "statline_1459",
+    "Id":  "StatlineDefensiveVcSkeletons",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1460",
+    "Id":  "StatlineOffensiveVcSkeletons",
     "Name":  "Skeleton",
     "Type":  "Statline",
     "Attributes":  {
@@ -2027,7 +1788,7 @@
            ]
   },
   {
-    "Id":  "statline_1461",
+    "Id":  "StatlineGlobalVcGhouls",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2056,19 +1817,19 @@
            ]
   },
   {
-    "Id":  "statline_1462",
+    "Id":  "StatlineDefensiveVcGhouls",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1463",
+    "Id":  "StatlineOffensiveVcGhouls",
     "Name":  "Ghoul",
     "Type":  "Statline",
     "Attributes":  {
@@ -2095,7 +1856,7 @@
            ]
   },
   {
-    "Id":  "statline_1464",
+    "Id":  "StatlineGlobalVcBatSwarms",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2143,14 +1904,14 @@
            ]
   },
   {
-    "Id":  "statline_1465",
+    "Id":  "StatlineDefensiveVcBatSwarms",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "2",
                "Res":  "2",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2165,7 +1926,7 @@
            ]
   },
   {
-    "Id":  "statline_1466",
+    "Id":  "StatlineOffensiveVcBatSwarms",
     "Name":  "Bat Swarm",
     "Type":  "Statline",
     "Attributes":  {
@@ -2189,7 +1950,7 @@
            ]
   },
   {
-    "Id":  "statline_1467",
+    "Id":  "StatlineGlobalVcDireWolves",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2230,19 +1991,19 @@
            ]
   },
   {
-    "Id":  "statline_1468",
+    "Id":  "StatlineDefensiveVcDireWolves",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1469",
+    "Id":  "StatlineOffensiveVcDireWolves",
     "Name":  "Dire Wolf",
     "Type":  "Statline",
     "Attributes":  {
@@ -2270,14 +2031,14 @@
            ]
   },
   {
-    "Id":  "statline_1470",
+    "Id":  "StatlineGlobalVcGreatBats",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "9",
                "Mob":  "9",
                "Dis":  "5",
-               "Hgt":  "1",
+               "Hgt":  "2",
                "Rsr":  "D6+4"
              },
     "Children":  [
@@ -2317,14 +2078,14 @@
            ]
   },
   {
-    "Id":  "statline_1471",
+    "Id":  "StatlineDefensiveVcGreatBats",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "2",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2335,7 +2096,7 @@
            ]
   },
   {
-    "Id":  "statline_1472",
+    "Id":  "StatlineOffensiveVcGreatBats",
     "Name":  "Great Bat",
     "Type":  "Statline",
     "Attributes":  {
@@ -2355,7 +2116,7 @@
            ]
   },
   {
-    "Id":  "statline_1473",
+    "Id":  "StatlineGlobalVcGhasts",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2381,14 +2142,14 @@
            ]
   },
   {
-    "Id":  "statline_1474",
+    "Id":  "StatlineDefensiveVcGhasts",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2399,7 +2160,7 @@
            ]
   },
   {
-    "Id":  "statline_1475",
+    "Id":  "StatlineOffensiveVcGhasts",
     "Name":  "Ghast",
     "Type":  "Statline",
     "Attributes":  {
@@ -2422,7 +2183,7 @@
            ]
   },
   {
-    "Id":  "statline_1476",
+    "Id":  "StatlineGlobalVcBarrowGuard",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2455,19 +2216,19 @@
            ]
   },
   {
-    "Id":  "statline_1477",
+    "Id":  "StatlineDefensiveVcBarrowGuard",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1478",
+    "Id":  "StatlineOffensiveVcBarrowGuard",
     "Name":  "Barrow Guard",
     "Type":  "Statline",
     "Attributes":  {
@@ -2497,7 +2258,7 @@
            ]
   },
   {
-    "Id":  "statline_1479",
+    "Id":  "StatlineGlobalVcBarrowKnights",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2536,14 +2297,14 @@
            ]
   },
   {
-    "Id":  "statline_1480",
+    "Id":  "StatlineDefensiveVcBarrowKnights",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2553,7 +2314,7 @@
            ]
   },
   {
-    "Id":  "statline_1481",
+    "Id":  "StatlineOffensiveVcBarrowKnights",
     "Name":  "Barrow Knight",
     "Type":  "Statline",
     "Attributes":  {
@@ -2586,7 +2347,7 @@
            ]
   },
   {
-    "Id":  "statline_1482",
+    "Id":  "StatlineGlobalVcCadaverWagon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2594,7 +2355,7 @@
                "Mob":  "4",
                "Dis":  "7",
                "Hgt":  "4",
-               "Rsr":  "D3"
+               "Rsr":  "1"
              },
     "Children":  [
              {
@@ -2632,14 +2393,14 @@
            ]
   },
   {
-    "Id":  "statline_1483",
+    "Id":  "StatlineDefensiveVcCadaverWagon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2650,7 +2411,7 @@
            ]
   },
   {
-    "Id":  "statline_1484",
+    "Id":  "StatlineOffensiveVcCadaverWagon",
     "Name":  "Cadaver Master",
     "Type":  "Statline",
     "Attributes":  {
@@ -2667,28 +2428,25 @@
            ]
   },
   {
-    "Id":  "statline_1485",
+    "Id":  "StatlineGlobalVcDarkCoach",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "8",
                "Mob":  "4",
-               "Dis":  "7",
+               "Dis":  "8",
                "Hgt":  "4",
                "Rsr":  "1"
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
              },
              {
                "Id":  "rulebook-ghost_step"
-             },
-             {
-               "Id":  "rulebook-horror"
              },
              {
                "Id":  "rulebook-light_troops"
@@ -2707,18 +2465,21 @@
              },
              {
                "Id":  "rulebook-unstable"
+             },
+             {
+               "Id":  "rulebook-stubborn"
              }
            ]
   },
   {
-    "Id":  "statline_1486",
+    "Id":  "StatlineDefensiveVcDarkCoach",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -2729,7 +2490,7 @@
            ]
   },
   {
-    "Id":  "statline_1487",
+    "Id":  "StatlineOffensiveVcDarkCoach",
     "Name":  "Vampire Rider (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2753,22 +2514,22 @@
            ]
   },
   {
-    "Id":  "statline_1488",
+    "Id":  "StatlineGlobalVcCourtOfTheDamned",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "Cha":  "4",
+               "Cha":  "0",
                "Mob":  "4",
-               "Dis":  "7",
+               "Dis":  "8",
                "Hgt":  "4",
                "Rsr":  "1"
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-exclusive",
@@ -2779,9 +2540,6 @@
              },
              {
                "Id":  "rulebook-ghost_step"
-             },
-             {
-               "Id":  "rulebook-horror"
              },
              {
                "Id":  "rulebook-light_troops"
@@ -2801,14 +2559,14 @@
            ]
   },
   {
-    "Id":  "statline_1489",
+    "Id":  "StatlineDefensiveVcCourtOfTheDamned",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2819,7 +2577,7 @@
            ]
   },
   {
-    "Id":  "statline_1490",
+    "Id":  "StatlineMountVcCourtOfTheDamned",
     "Name":  "Paramour (3)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2840,7 +2598,7 @@
            ]
   },
   {
-    "Id":  "statline_1491",
+    "Id":  "StatlineGlobalVcAltarOfUndeath",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2855,16 +2613,13 @@
                "Id":  "vc-ashes_to_ashes"
              },
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
              },
              {
                "Id":  "rulebook-ghost_step"
-             },
-             {
-               "Id":  "rulebook-horror"
              },
              {
                "Id":  "rulebook-light_troops"
@@ -2887,14 +2642,14 @@
            ]
   },
   {
-    "Id":  "statline_1492",
+    "Id":  "StatlineDefensiveVcAltarOfUndeath",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2905,14 +2660,14 @@
            ]
   },
   {
-    "Id":  "statline_1493",
+    "Id":  "StatlineOffensiveVcAltarOfUndeath",
     "Name":  "Dark Conductor",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "2",
+               "Att":  "1",
                "Off":  "3",
-               "Str":  "4",
-               "AP":  "4",
+               "Str":  "3",
+               "AP":  "0",
                "Agi":  "2"
              },
     "Children":  [
@@ -2920,16 +2675,12 @@
                "Id":  "vc-aura_of_undeath"
              },
              {
-               "Id":  "rulebook-first_strike",
-               "Info":  "(+1 Str, +1 AP)"
-             },
-             {
-               "Id":  "rule_tag_spirit"
+               "Id":  "rule_tag_human"
              }
            ]
   },
   {
-    "Id":  "statline_1494",
+    "Id":  "StatlineMountVcAltarOfUndeath",
     "Name":  "Phantom Host",
     "Type":  "Statline",
     "Attributes":  {
@@ -2952,7 +2703,7 @@
            ]
   },
   {
-    "Id":  "statline_1495",
+    "Id":  "StatlineGlobalVcPhantomHosts",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2981,9 +2732,6 @@
                "Id":  "rulebook-ghost_step"
              },
              {
-               "Id":  "rulebook-horror"
-             },
-             {
                "Id":  "rulebook-light_troops"
              },
              {
@@ -2995,14 +2743,14 @@
            ]
   },
   {
-    "Id":  "statline_1496",
+    "Id":  "StatlineDefensiveVcPhantomHosts",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "2",
                "Res":  "2",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3016,7 +2764,7 @@
            ]
   },
   {
-    "Id":  "statline_3409",
+    "Id":  "StatlineOffensiveVcPhantomHosts",
     "Name":  "Phantom Host",
     "Type":  "Statline",
     "Attributes":  {
@@ -3040,7 +2788,7 @@
            ]
   },
   {
-    "Id":  "statline_1497",
+    "Id":  "StatlineGlobalVcWraiths",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3068,9 +2816,6 @@
                "Id":  "rulebook-ghost_step"
              },
              {
-               "Id":  "rulebook-horror"
-             },
-             {
                "Id":  "rulebook-light_troops"
              },
              {
@@ -3082,14 +2827,14 @@
            ]
   },
   {
-    "Id":  "statline_1498",
+    "Id":  "StatlineDefensiveVcWraiths",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3099,27 +2844,26 @@
            ]
   },
   {
-    "Id":  "statline_1499",
+    "Id":  "StatlineOffensiveVcWraiths",
     "Name":  "Wraith",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "2",
                "Off":  "3",
-               "Str":  "4",
+               "Str":  "3",
                "AP":  "4",
                "Agi":  "2"
              },
     "Children":  [
              {
-               "Id":  "rulebook-first_strike",
-               "Info":  "(+1 Str, +1 AP)"
-             },
-             {
                "Id":  "rulebook-magical_attacks"
              },
              {
                "Id":  "rulebook-sweeping_attack",
-               "Info":  "(1 hit)"
+               "Info":  "(1 hit, Str 5, AP 6)"
+             },
+             {
+               "Id":  "rulebook-great_weapon"
              },
              {
                "Id":  "rule_tag_spirit"
@@ -3127,7 +2871,7 @@
            ]
   },
   {
-    "Id":  "statline_1500",
+    "Id":  "StatlineGlobalVcSpectralHunters",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3152,9 +2896,6 @@
                "Id":  "rulebook-ghost_step"
              },
              {
-               "Id":  "rulebook-horror"
-             },
-             {
                "Id":  "rulebook-light_troops"
              },
              {
@@ -3169,14 +2910,14 @@
            ]
   },
   {
-    "Id":  "statline_1501",
+    "Id":  "StatlineDefensiveVcSpectralHunters",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3186,26 +2927,25 @@
            ]
   },
   {
-    "Id":  "statline_1502",
+    "Id":  "StatlineOffensiveVcSpectralHunters",
     "Name":  "Spectral Hunter",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "2",
                "Off":  "3",
-               "Str":  "4",
+               "Str":  "3",
                "AP":  "4",
                "Agi":  "2"
              },
     "Children":  [
              {
-               "Id":  "rulebook-first_strike",
-               "Info":  "(+1 Str, +1 AP)"
-             },
-             {
                "Id":  "rulebook-flaming_attacks"
              },
              {
                "Id":  "rulebook-magical_attacks"
+             },
+             {
+               "Id":  "rulebook-great_weapon"
              },
              {
                "Id":  "rule_tag_spirit"
@@ -3216,7 +2956,7 @@
            ]
   },
   {
-    "Id":  "statline_1503",
+    "Id":  "StatlineMountVcSpectralHunters",
     "Name":  "Ghost Steed",
     "Type":  "Statline",
     "Attributes":  {
@@ -3233,19 +2973,19 @@
            ]
   },
   {
-    "Id":  "statline_1504",
+    "Id":  "StatlineGlobalVcVampireKnights",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "8",
                "Mob":  "8",
-               "Dis":  "7",
+               "Dis":  "8",
                "Hgt":  "2",
                "Rsr":  "1"
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
@@ -3262,14 +3002,14 @@
            ]
   },
   {
-    "Id":  "statline_1505",
+    "Id":  "StatlineDefensiveVcVampireKnights",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "2",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3279,7 +3019,7 @@
            ]
   },
   {
-    "Id":  "statline_1506",
+    "Id":  "StatlineOffensiveVcVampireKnights",
     "Name":  "Knight",
     "Type":  "Statline",
     "Attributes":  {
@@ -3310,12 +3050,12 @@
            ]
   },
   {
-    "Id":  "statline_1507",
+    "Id":  "StatlineMountVcVampireKnights",
     "Name":  "Undead",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "1",
-               "Off":  "3",
+               "Off":  "2",
                "Str":  "3",
                "AP":  "0",
                "Agi":  "2"
@@ -3325,12 +3065,12 @@
                "Id":  "rule_tag_mount"
              },
              {
-               "Id":  "rule_tag_zombie"
+               "Id":  "rule_tag_skeleton"
              }
            ]
   },
   {
-    "Id":  "statline_1508",
+    "Id":  "StatlineGlobalVcVampireSpawn",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3338,11 +3078,11 @@
                "Mob":  "9",
                "Dis":  "8",
                "Hgt":  "3",
-               "Rsr":  "D3"
+               "Rsr":  "D3+1"
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
@@ -3371,19 +3111,19 @@
            ]
   },
   {
-    "Id":  "statline_1509",
+    "Id":  "StatlineDefensiveVcVampireSpawn",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1510",
+    "Id":  "StatlineOffensiveVcVampireSpawn",
     "Name":  "Vampire Spawn",
     "Type":  "Statline",
     "Attributes":  {
@@ -3407,19 +3147,19 @@
            ]
   },
   {
-    "Id":  "statline_1511",
+    "Id":  "StatlineGlobalVcVarkolak",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "8",
                "Mob":  "8",
-               "Dis":  "7",
+               "Dis":  "8",
                "Hgt":  "4",
                "Rsr":  "1"
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
@@ -3448,25 +3188,25 @@
            ]
   },
   {
-    "Id":  "statline_1512",
+    "Id":  "StatlineDefensiveVcVarkolak",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
              {
                "Id":  "rulebook-regeneration",
-               "Info":  "(4+)"
+               "Info":  "(5+)"
              }
            ]
   },
   {
-    "Id":  "statline_1513",
+    "Id":  "StatlineOffensiveVcVarkolak",
     "Name":  "Varkolak",
     "Type":  "Statline",
     "Attributes":  {
@@ -3487,7 +3227,7 @@
              },
              {
                "Id":  "vc-vampiric",
-               "Info":  "(3+)"
+               "Info":  "(Maximised)"
              },
              {
                "Id":  "rule_tag_beast"
@@ -3495,7 +3235,7 @@
            ]
   },
   {
-    "Id":  "statline_1514",
+    "Id":  "StatlineGlobalVcWingedReapers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3524,19 +3264,19 @@
            ]
   },
   {
-    "Id":  "statline_1515",
+    "Id":  "StatlineDefensiveVcWingedReapers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1516",
+    "Id":  "StatlineOffensiveVcWingedReapers",
     "Name":  "Winged Reaper",
     "Type":  "Statline",
     "Attributes":  {
@@ -3560,7 +3300,7 @@
            ]
   },
   {
-    "Id":  "statline_1517",
+    "Id":  "StatlineGlobalVcShriekingHorror",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3604,14 +3344,14 @@
            ]
   },
   {
-    "Id":  "statline_3414",
+    "Id":  "StatlineDefensiveVcShriekingHorror",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "4",
                "Res":  "6",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3622,7 +3362,7 @@
            ]
   },
   {
-    "Id":  "statline_3415",
+    "Id":  "StatlineOffensiveVcShriekingHorror",
     "Name":  "Shrieking Horror",
     "Type":  "Statline",
     "Attributes":  {
@@ -3650,5 +3390,26 @@
                "Id":  "rule_tag_zombie"
              }
            ]
+  },
+  {
+    "Id": "StatlineChassisVcChassis",
+    "Name": "Chassis",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": null,
+      "Off": null,
+      "Str": "5",
+      "AP": "2",
+      "Agi": null
+    },
+    "Children": [
+      {
+        "Id": "rulebook-impact_hits",
+        "Info": "(D6)"
+      },
+      {
+        "Id": "rule_tag_construct"
+      }
+    ]
   }
 ]

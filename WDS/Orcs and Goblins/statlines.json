@@ -1,6 +1,6 @@
 [
   {
-    "Id":  "statline_933",
+    "Id":  "StatlineGlobalOngOrcWarlord",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -27,19 +27,19 @@
            ]
   },
   {
-    "Id":  "statline_934",
+    "Id":  "StatlineDefensiveOngOrcWarlord",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_935",
+    "Id":  "StatlineOffensiveOngOrcWarlord",
     "Name":  "Orc Warlord",
     "Type":  "Statline",
     "Attributes":  {
@@ -65,7 +65,7 @@
            ]
   },
   {
-    "Id":  "statline_936",
+    "Id":  "StatlineGlobalOngOrcWarlordGrunter",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -92,19 +92,19 @@
            ]
   },
   {
-    "Id":  "statline_937",
+    "Id":  "StatlineDefensiveOngOrcWarlordGrunter",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_938",
+    "Id":  "StatlineMountOngGrunter",
     "Name":  "Grunter",
     "Type":  "Statline",
     "Attributes":  {
@@ -125,7 +125,7 @@
            ]
   },
   {
-    "Id":  "statline_939",
+    "Id":  "StatlineGlobalOngOrcWarlordGrunterChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -155,19 +155,19 @@
            ]
   },
   {
-    "Id":  "statline_940",
+    "Id":  "StatlineDefensiveOngGrunterChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_941",
+    "Id":  "StatlineGlobalOngOrcWarlordWyvern",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -202,19 +202,19 @@
            ]
   },
   {
-    "Id":  "statline_942",
+    "Id":  "StatlineDefensiveOngWyvern",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_943",
+    "Id":  "StatlineMountOngWyvern",
     "Name":  "Wyvern",
     "Type":  "Statline",
     "Attributes":  {
@@ -241,7 +241,7 @@
            ]
   },
   {
-    "Id":  "statline_944",
+    "Id":  "StatlineGlobalOngOrcWarlordBigWing",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -273,19 +273,19 @@
            ]
   },
   {
-    "Id":  "statline_945",
+    "Id":  "StatlineDefensiveOngBigWing",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_946",
+    "Id":  "StatlineMountOngWyvernBigWing",
     "Name":  "Wyvern (Big Wing)",
     "Type":  "Statline",
     "Attributes":  {
@@ -312,7 +312,7 @@
            ]
   },
   {
-    "Id":  "statline_947",
+    "Id":  "StatlineGlobalOngIronOrcLoner",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -334,18 +334,21 @@
              },
              {
                "Id":  "rulebook-unruly"
+             },
+             {
+               "Id":  "rulebook-courageous"
              }
            ]
   },
   {
-    "Id":  "statline_948",
+    "Id":  "StatlineDefensiveOngIronOrcLoner",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -355,7 +358,7 @@
            ]
   },
   {
-    "Id":  "statline_949",
+    "Id":  "StatlineOffensiveOngIronOrcLoner",
     "Name":  "Iron Orc Loner",
     "Type":  "Statline",
     "Attributes":  {
@@ -387,7 +390,7 @@
            ]
   },
   {
-    "Id":  "statline_950",
+    "Id":  "StatlineGlobalOngIronOrcLonerGrunter",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -412,18 +415,21 @@
              },
              {
                "Id":  "rulebook-unruly"
+             },
+             {
+               "Id":  "rulebook-courageous"
              }
            ]
   },
   {
-    "Id":  "statline_951",
+    "Id":  "StatlineDefensiveOngIronOrcLonerGrunter",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -433,7 +439,7 @@
            ]
   },
   {
-    "Id":  "statline_952",
+    "Id":  "StatlineGlobalOngIronOrcLonerGrunterChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -446,7 +452,7 @@
     "Children":  [
              {
                "Id":  "rulebook-exclusive",
-                 "Info": "(Orc, Grunter Chariot, Iron Orc Chariots)"
+               "Info":  "(Orc, Grunter Chariot, Iron Orc Chariots)"
              },
              {
                "Id":  "rulebook-fearless"
@@ -465,18 +471,21 @@
              },
              {
                "Id":  "rulebook-unruly"
+             },
+             {
+               "Id":  "rulebook-courageous"
              }
            ]
   },
   {
-    "Id":  "statline_953",
+    "Id":  "StatlineDefensiveOngIronOrcLonerGrunterChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -486,7 +495,62 @@
            ]
   },
   {
-    "Id":  "statline_954",
+    "Id":  "StatlineGlobalOngIronOrcLonerWyvern",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Cha":  "8",
+               "Mob":  "8",
+               "Dis":  "9",
+               "Hgt":  "4",
+               "Rsr":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-fearless"
+             },
+             {
+               "Id":  "rulebook-fly"
+             },
+             {
+               "Id":  "rulebook-light_troops"
+             },
+             {
+               "Id":  "rulebook-solitary"
+             },
+             {
+               "Id":  "rulebook-stubborn"
+             },
+             {
+               "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-unruly"
+             },
+             {
+               "Id":  "rulebook-courageous"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineDefensiveOngIronOrcLonerWyvern",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "HP":  "4",
+               "Def":  "6",
+               "Res":  "5",
+               "Arm":  "3+",
+               "Aeg":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-shield"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineGlobalOngIronOrcLonerBigWing",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -521,14 +585,14 @@
            ]
   },
   {
-    "Id":  "statline_955",
+    "Id":  "StatlineDefensiveOngIronOrcLonerBigWing",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -538,59 +602,7 @@
            ]
   },
   {
-    "Id":  "statline_956",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Cha":  "8",
-               "Mob":  "8",
-               "Dis":  "9",
-               "Hgt":  "4",
-               "Rsr":  "-"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-fearless"
-             },
-             {
-               "Id":  "rulebook-fly"
-             },
-             {
-               "Id":  "rulebook-light_troops"
-             },
-             {
-               "Id":  "rulebook-solitary"
-             },
-             {
-               "Id":  "rulebook-stubborn"
-             },
-             {
-               "Id":  "rulebook-swiftstride"
-             },
-             {
-               "Id":  "rulebook-unruly"
-             }
-           ]
-  },
-  {
-    "Id":  "statline_957",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "HP":  "5",
-               "Def":  "6",
-               "Res":  "5",
-               "Arm":  "4",
-               "Aeg":  "-"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-shield"
-             }
-           ]
-  },
-  {
-    "Id":  "statline_958",
+    "Id":  "StatlineGlobalOngBroodAlpha",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -614,19 +626,19 @@
            ]
   },
   {
-    "Id":  "statline_959",
+    "Id":  "StatlineDefensiveOngBroodAlpha",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_960",
+    "Id":  "StatlineOffensiveOngBroodAlpha",
     "Name":  "Brood Alpha",
     "Type":  "Statline",
     "Attributes":  {
@@ -652,7 +664,7 @@
            ]
   },
   {
-    "Id":  "statline_961",
+    "Id":  "StatlineGlobalOngBroodAlphaGrunter",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -676,19 +688,19 @@
            ]
   },
   {
-    "Id":  "statline_962",
+    "Id":  "StatlineDefensiveOngBroodAlphaGrunter",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_963",
+    "Id":  "StatlineGlobalOngBroodAlphaGrunterChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -715,19 +727,19 @@
            ]
   },
   {
-    "Id":  "statline_964",
+    "Id":  "StatlineDefensiveOngBroodAlphaGrunterChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_965",
+    "Id":  "StatlineMountOngBroodAlphaGrunterChariot",
     "Name":  "Grunter (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -754,7 +766,7 @@
            ]
   },
   {
-    "Id":  "statline_966",
+    "Id":  "StatlineGlobalOngOrcShaman",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -778,19 +790,19 @@
            ]
   },
   {
-    "Id":  "statline_967",
+    "Id":  "StatlineDefensiveOngOrcShaman",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_968",
+    "Id":  "StatlineOffensiveOngOrcShaman",
     "Name":  "Orc Shaman",
     "Type":  "Statline",
     "Attributes":  {
@@ -813,7 +825,7 @@
            ]
   },
   {
-    "Id":  "statline_969",
+    "Id":  "StatlineGlobalOngOrcShamanGrunter",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -837,19 +849,19 @@
            ]
   },
   {
-    "Id":  "statline_970",
+    "Id":  "StatlineDefensiveOngOrcShamanGrunter",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_971",
+    "Id":  "StatlineGlobalOngOrcShamanGrunterChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -876,7 +888,7 @@
            ]
   },
   {
-    "Id":  "statline_972",
+    "Id":  "StatlineMountOngOrcShamanGrunterChariot",
     "Name":  "Grunter (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -897,7 +909,7 @@
            ]
   },
   {
-    "Id":  "statline_973",
+    "Id":  "StatlineGlobalOngOrcShamanWyvern",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -926,7 +938,7 @@
            ]
   },
   {
-    "Id":  "statline_974",
+    "Id":  "StatlineMountOngOrcShamanWyvern",
     "Name":  "Wyvern",
     "Type":  "Statline",
     "Attributes":  {
@@ -953,7 +965,7 @@
            ]
   },
   {
-    "Id":  "statline_975",
+    "Id":  "StatlineGlobalOngOrcShamanBigWing",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -982,7 +994,7 @@
            ]
   },
   {
-    "Id":  "statline_976",
+    "Id":  "StatlineMountOngOrcShamanBigWing",
     "Name":  "Wyvern (Big Wing)",
     "Type":  "Statline",
     "Attributes":  {
@@ -1009,7 +1021,7 @@
            ]
   },
   {
-    "Id":  "statline_977",
+    "Id":  "StatlineGlobalOngGoblinDemagogue",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1021,7 +1033,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-captain"
@@ -1034,7 +1046,7 @@
              },
              {
                "Id":  "rulebook-exclusive",
-               "Info":  "(Goblin, Troll)"
+               "Info":  "(Goblin, Troll, Beast)"
              },
              {
                "Id":  "rulebook-feigned_flight"
@@ -1048,19 +1060,19 @@
            ]
   },
   {
-    "Id":  "statline_978",
+    "Id":  "StatlineDefensiveOngGoblinDemagogue",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_979",
+    "Id":  "StatlineOffensiveOngGoblinDemagogue",
     "Name":  "Goblin Demagogue",
     "Type":  "Statline",
     "Attributes":  {
@@ -1080,7 +1092,7 @@
            ]
   },
   {
-    "Id":  "statline_980",
+    "Id":  "StatlineGlobalOngGoblinDemagogueBeastie",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1092,7 +1104,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-captain"
@@ -1105,7 +1117,7 @@
              },
              {
                "Id":  "rulebook-exclusive",
-               "Info":  "(Goblin, Troll)"
+               "Info":  "(Goblin, Troll, Beast)"
              },
              {
                "Id":  "rulebook-feigned_flight"
@@ -1119,19 +1131,19 @@
            ]
   },
   {
-    "Id":  "statline_981",
+    "Id":  "StatlineDefensiveOngGoblinDemagogueBeastie",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_982",
+    "Id":  "StatlineMountOngBeastieGoblinDemagogue",
     "Name":  "Beastie",
     "Type":  "Statline",
     "Attributes":  {
@@ -1148,7 +1160,7 @@
            ]
   },
   {
-    "Id":  "statline_983",
+    "Id":  "StatlineGlobalOngGoblinDemagogueBeastieChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1160,7 +1172,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-captain"
@@ -1190,19 +1202,19 @@
            ]
   },
   {
-    "Id":  "statline_984",
+    "Id":  "StatlineDefensiveOngGoblinDemagogueBeastieChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_985",
+    "Id":  "StatlineMountOngGoblinChariots",
     "Name":  "Beastie (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -1219,7 +1231,7 @@
            ]
   },
   {
-    "Id":  "statline_986",
+    "Id":  "StatlineGlobalOngGoblinDemagoguePetMonster",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1231,7 +1243,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-captain"
@@ -1244,7 +1256,7 @@
              },
              {
                "Id":  "rulebook-exclusive",
-               "Info":  "(Goblin, Troll)"
+               "Info":  "(Goblin, Troll, Beast)"
              },
              {
                "Id":  "rulebook-feigned_flight"
@@ -1258,19 +1270,19 @@
            ]
   },
   {
-    "Id":  "statline_987",
+    "Id":  "StatlineDefensiveOngGoblinDemagoguePetMonster",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_988",
+    "Id":  "StatlineMountOngPetMonster",
     "Name":  "Pet Monster",
     "Type":  "Statline",
     "Attributes":  {
@@ -1290,7 +1302,7 @@
            ]
   },
   {
-    "Id":  "statline_2986",
+    "Id":  "StatlineGlobalOngGoblinDemagogueHuntsmanSpider",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1329,7 +1341,7 @@
            ]
   },
   {
-    "Id":  "statline_2988",
+    "Id":  "StatlineMountOngHuntsmanSpiderr",
     "Name":  "Huntsman Spiderr",
     "Type":  "Statline",
     "Attributes":  {
@@ -1352,7 +1364,7 @@
            ]
   },
   {
-    "Id":  "statline_989",
+    "Id":  "StatlineGlobalOngGoblinDemagogueGargantula",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1364,7 +1376,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-captain"
@@ -1377,7 +1389,7 @@
              },
              {
                "Id":  "rulebook-exclusive",
-               "Info":  "(Goblin, Troll)"
+               "Info":  "(Goblin, Troll, Beast)"
              },
              {
                "Id":  "rulebook-fearless"
@@ -1406,19 +1418,19 @@
            ]
   },
   {
-    "Id":  "statline_990",
+    "Id":  "StatlineDefensiveOngGargantula",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "7",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_991",
+    "Id":  "StatlineMountOngGargantulaRiders",
     "Name":  "Rider (8)",
     "Type":  "Statline",
     "Attributes":  {
@@ -1442,7 +1454,7 @@
            ]
   },
   {
-    "Id":  "statline_992",
+    "Id":  "StatlineMountOngGargantula",
     "Name":  "Gargantula",
     "Type":  "Statline",
     "Attributes":  {
@@ -1466,7 +1478,7 @@
            ]
   },
   {
-    "Id":  "statline_993",
+    "Id":  "StatlineGlobalOngGoblinWitch",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1479,7 +1491,7 @@
     "Children":  [
              {
                "Id":  "rulebook-exclusive",
-               "Info":  "(Goblin, Troll)"
+               "Info":  "(Goblin, Troll, Beast)"
              },
              {
                "Id":  "rulebook-feigned_flight"
@@ -1496,19 +1508,19 @@
            ]
   },
   {
-    "Id":  "statline_994",
+    "Id":  "StatlineDefensiveOngGoblinWitch",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_995",
+    "Id":  "StatlineOffensiveOngGoblinWitch",
     "Name":  "Goblin Witch",
     "Type":  "Statline",
     "Attributes":  {
@@ -1528,7 +1540,7 @@
            ]
   },
   {
-    "Id":  "statline_996",
+    "Id":  "StatlineGlobalOngGoblinWitchBeastie",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1541,7 +1553,7 @@
     "Children":  [
              {
                "Id":  "rulebook-exclusive",
-               "Info":  "(Goblin, Troll)"
+               "Info":  "(Goblin, Troll, Beast)"
              },
              {
                "Id":  "ong-goblin_cunning"
@@ -1561,19 +1573,19 @@
            ]
   },
   {
-    "Id":  "statline_997",
+    "Id":  "StatlineDefensiveOngGoblinWitchBeastie",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_998",
+    "Id":  "StatlineGlobalOngGoblinWitchBeastieChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1606,19 +1618,19 @@
            ]
   },
   {
-    "Id":  "statline_999",
+    "Id":  "StatlineDefensiveOngGoblinWitchBeastieChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "2",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1000",
+    "Id":  "StatlineGlobalOngGoblinWitchPetMonster",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1631,7 +1643,7 @@
     "Children":  [
              {
                "Id":  "rulebook-exclusive",
-               "Info":  "(Goblin, Troll)"
+               "Info":  "(Goblin, Troll, Beast)"
              },
              {
                "Id":  "rulebook-feigned_flight"
@@ -1644,11 +1656,14 @@
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-light_troops"
              }
            ]
   },
   {
-    "Id":  "statline_3000",
+    "Id":  "StatlineGlobalOngGoblinWitchHuntsmanSpider",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1681,19 +1696,19 @@
            ]
   },
   {
-    "Id":  "statline_1001",
+    "Id":  "StatlineDefensiveOngGoblinWitchPetMonster",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "2",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1002",
+    "Id":  "StatlineGlobalOngGoblinWitchGargantula",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1709,7 +1724,7 @@
              },
              {
                "Id":  "rulebook-exclusive",
-               "Info":  "(Goblin, Troll)"
+               "Info":  "(Goblin, Troll, Beast)"
              },
              {
                "Id":  "rulebook-fearless"
@@ -1735,7 +1750,7 @@
            ]
   },
   {
-    "Id":  "statline_1003",
+    "Id":  "StatlineGlobalOngGogtukInitiate",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1747,7 +1762,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "ong-beastie_whisperer"
@@ -1777,14 +1792,14 @@
            ]
   },
   {
-    "Id":  "statline_1004",
+    "Id":  "StatlineDefensiveOngGogtukInitiate",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "2",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1795,7 +1810,7 @@
            ]
   },
   {
-    "Id":  "statline_1005",
+    "Id":  "StatlineOffensiveOngGogtukInitiate",
     "Name":  "Gogtuk Initiate",
     "Type":  "Statline",
     "Attributes":  {
@@ -1812,7 +1827,7 @@
            ]
   },
   {
-    "Id":  "statline_1006",
+    "Id":  "StatlineMountOngCreepyCrawlies",
     "Name":  "Beastie",
     "Type":  "Statline",
     "Attributes":  {
@@ -1834,7 +1849,7 @@
              }
            ]
   },  {
-    "Id":  "statline_3003",
+    "Id":  "StatlineGlobalOngGogtukInitiateBeastie",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1846,7 +1861,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "ong-beastie_whisperer"
@@ -1879,7 +1894,7 @@
            ]
   },
   {
-    "Id":  "statline_4003",
+    "Id":  "StatlineGlobalOngGogtukInitiateCreepyCrawlies",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1891,7 +1906,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "ong-beastie_whisperer"
@@ -1927,7 +1942,7 @@
            ]
   },
   {
-    "Id":  "statline_1011",
+    "Id":  "StatlineGlobalOngMadGit",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1966,19 +1981,19 @@
            ]
   },
   {
-    "Id":  "statline_1012",
+    "Id":  "StatlineDefensiveOngMadGit",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "2",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1013",
+    "Id":  "StatlineOffensiveOngMadGit",
     "Name":  "Mad Git",
     "Type":  "Statline",
     "Attributes":  {
@@ -2002,7 +2017,7 @@
            ]
   },
   {
-    "Id":  "statline_1014",
+    "Id":  "StatlineGlobalOngMokrogTheOnlyKing",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2041,14 +2056,14 @@
            ]
   },
   {
-    "Id":  "statline_1015",
+    "Id":  "StatlineDefensiveOngMokrogTheOnlyKing",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2063,7 +2078,7 @@
            ]
   },
   {
-    "Id":  "statline_1016",
+    "Id":  "StatlineOffensiveOngMokrogTheOnlyKing",
     "Name":  "Mokrog",
     "Type":  "Statline",
     "Attributes":  {
@@ -2095,7 +2110,7 @@
            ]
   },
   {
-    "Id":  "statline_1017",
+    "Id":  "StatlineGlobalOngMokrogTheOnlyKingTabetha41",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2137,24 +2152,29 @@
            ]
   },
   {
-    "Id":  "statline_1018",
+    "Id":  "StatlineDefensiveOngMokrogTheOnlyKingTabetha41",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              },
     "Children":  [
              {
-               "Id":  "ong-born_in_fire"
+               "Id":  "rulebook-aegis",
+               "Info":  "(5+)"
+             },
+             {
+               "Id":  "rulebook-resistance",
+               "Info":  "(Flaming Attacks)"
              }
            ]
   },
   {
-    "Id":  "statline_1019",
+    "Id":  "StatlineMountOngMokrogTheOnlyKingTabetha41",
     "Name":  "Tabetha 41",
     "Type":  "Statline",
     "Attributes":  {
@@ -2175,7 +2195,7 @@
            ]
   },
   {
-    "Id":  "statline_1020",
+    "Id":  "StatlineGlobalOngLerrgogTheSmartTroll",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2196,23 +2216,29 @@
                "Id":  "ong-higher_standards"
              },
              {
+               "Id":  "ong-ironmaul_limb"
+             },
+             {
                "Id":  "rulebook-strider",
                "Info":  "(Ruins)"
              },
              {
                "Id":  "ong-trolls_bellow"
+             },
+             {
+               "Id":  "ong-troll_toll"
              }
            ]
   },
   {
-    "Id":  "statline_1021",
+    "Id":  "StatlineDefensiveOngLerrgogTheSmartTroll",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2223,7 +2249,7 @@
            ]
   },
   {
-    "Id":  "statline_1022",
+    "Id":  "StatlineOffensiveOngLerrgogTheSmartTroll",
     "Name":  "Lerrgog",
     "Type":  "Statline",
     "Attributes":  {
@@ -2235,18 +2261,12 @@
              },
     "Children":  [
              {
-               "Id":  "ong-ironmaul_limb"
-             },
-             {
-               "Id":  "ong-troll_toll"
-             },
-             {
                "Id":  "rule_tag_troll"
              }
            ]
   },
   {
-    "Id":  "statline_1023",
+    "Id":  "StatlineGlobalOngTheSplendidLeader",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2258,7 +2278,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "ong-beastie_whisperer"
@@ -2300,14 +2320,14 @@
            ]
   },
   {
-    "Id":  "statline_1024",
+    "Id":  "StatlineDefensiveOngTheSplendidLeader",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -2318,7 +2338,7 @@
            ]
   },
   {
-    "Id":  "statline_1025",
+    "Id":  "StatlineOffensiveOngTheSplendidLeader",
     "Name":  "The Splendid Leader",
     "Type":  "Statline",
     "Attributes":  {
@@ -2341,7 +2361,7 @@
            ]
   },
   {
-    "Id":  "statline_1026",
+    "Id":  "StatlineGlobalOngTheSplendidLeaderBeastie",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2353,7 +2373,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "ong-beastie_whisperer"
@@ -2387,6 +2407,9 @@
                "Id":  "rulebook-hit_and_run"
              },
              {
+               "Id":  "rulebook-light_troops"
+             },
+             {
                "Id":  "ong-still_kickin"
              },
              {
@@ -2398,14 +2421,14 @@
            ]
   },
   {
-    "Id":  "statline_1027",
+    "Id":  "StatlineDefensiveOngTheSplendidLeaderBeastie",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -2416,7 +2439,7 @@
            ]
   },
   {
-    "Id":  "statline_1028",
+    "Id":  "StatlineGlobalOngTheSplendidLeaderBeastieCreepyCrawlies",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2428,7 +2451,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "ong-beastie_whisperer"
@@ -2476,19 +2499,19 @@
            ]
   },
   {
-    "Id":  "statline_1029",
+    "Id":  "StatlineGlobalOngTheSplendidLeaderTheSplendidPalanquin",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "Cha":  "7",
-               "Mob":  "7",
+               "Cha":  "4",
+               "Mob":  "4",
                "Dis":  "8",
                "Hgt":  "1",
                "Rsr":  "-"
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "ong-beastie_whisperer"
@@ -2530,14 +2553,14 @@
            ]
   },
   {
-    "Id":  "statline_1030",
+    "Id":  "StatlineDefensiveOngTheSplendidLeaderTheSplendidPalanquin",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "4+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -2548,7 +2571,7 @@
            ]
   },
   {
-    "Id":  "statline_1031",
+    "Id":  "StatlineMountOngTheSplendidLeaderTheSplendidPalanquin",
     "Name":  "The Splendid Palanquin",
     "Type":  "Statline",
     "Attributes":  {
@@ -2574,19 +2597,19 @@
            ]
   },
   {
-    "Id":  "statline_1032",
+    "Id":  "StatlineGlobalOngTheSplendidLeaderBeastieChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "8",
-               "Mob":  "8",
+               "Mob":  "4",
                "Dis":  "8",
                "Hgt":  "4",
                "Rsr":  "-"
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "ong-beastie_whisperer",
@@ -2635,14 +2658,14 @@
            ]
   },
   {
-    "Id":  "statline_1033",
+    "Id":  "StatlineDefensiveOngTheSplendidLeaderBeastieChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -2653,7 +2676,7 @@
            ]
   },
   {
-    "Id":  "statline_1034",
+    "Id":  "StatlineChassisOngTheSplendidLeaderBeastieChariot",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -2674,7 +2697,7 @@
            ]
   },
   {
-    "Id":  "statline_1035",
+    "Id":  "StatlineGlobalOngGoblinRabble",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2693,23 +2716,26 @@
              },
              {
                "Id":  "rulebook-hit_and_run"
+             },
+             {
+               "Id":  "rulebook-fight_in_extra_rank"
              }
            ]
   },
   {
-    "Id":  "statline_1036",
+    "Id":  "StatlineDefensiveOngGoblinRabble",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1037",
+    "Id":  "StatlineOffensiveOngGoblin",
     "Name":  "Goblin",
     "Type":  "Statline",
     "Attributes":  {
@@ -2729,7 +2755,7 @@
            ]
   },
   {
-    "Id":  "statline_1038",
+    "Id":  "StatlineGlobalOngGoblinReavers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2755,19 +2781,19 @@
            ]
   },
   {
-    "Id":  "statline_1039",
+    "Id":  "StatlineDefensiveOngGoblinReavers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1040",
+    "Id":  "StatlineGlobalOngFeralOrcs",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2787,14 +2813,14 @@
            ]
   },
   {
-    "Id":  "statline_1041",
+    "Id":  "StatlineDefensiveOngFeralOrcs",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2804,7 +2830,7 @@
            ]
   },
   {
-    "Id":  "statline_1042",
+    "Id":  "StatlineOffensiveOngFeralOrcs",
     "Name":  "Feral Orc",
     "Type":  "Statline",
     "Attributes":  {
@@ -2836,7 +2862,7 @@
            ]
   },
   {
-    "Id":  "statline_1043",
+    "Id":  "StatlineGlobalOngFeralOrcMarauders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2859,14 +2885,14 @@
            ]
   },
   {
-    "Id":  "statline_1044",
+    "Id":  "StatlineDefensiveOngFeralOrcMarauders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2876,7 +2902,7 @@
            ]
   },
   {
-    "Id":  "statline_1045",
+    "Id":  "StatlineOffensiveOngFeralOrcMarauders",
     "Name":  "Feral Orc",
     "Type":  "Statline",
     "Attributes":  {
@@ -2908,7 +2934,7 @@
            ]
   },
   {
-    "Id":  "statline_1046",
+    "Id":  "StatlineGlobalOngVeteranOrcs",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2925,19 +2951,19 @@
            ]
   },
   {
-    "Id":  "statline_1047",
+    "Id":  "StatlineDefensiveOngVeteranOrcs",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1048",
+    "Id":  "StatlineOffensiveOngVeteranOrcs",
     "Name":  "Veteran Orc",
     "Type":  "Statline",
     "Attributes":  {
@@ -2960,7 +2986,7 @@
            ]
   },
   {
-    "Id":  "statline_1049",
+    "Id":  "StatlineGlobalOngVeteranOrcMarauders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2980,14 +3006,14 @@
            ]
   },
   {
-    "Id":  "statline_1050",
+    "Id":  "StatlineDefensiveOngVeteranOrcMarauders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2997,7 +3023,7 @@
            ]
   },
   {
-    "Id":  "statline_1051",
+    "Id":  "StatlineOffensiveOngVeteranOrcMarauders",
     "Name":  "Veteran Orc",
     "Type":  "Statline",
     "Attributes":  {
@@ -3023,7 +3049,7 @@
            ]
   },
   {
-    "Id":  "statline_1052",
+    "Id":  "StatlineGlobalOngIronOrcs",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3043,14 +3069,14 @@
            ]
   },
   {
-    "Id":  "statline_1053",
+    "Id":  "StatlineDefensiveOngIronOrcs",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3060,7 +3086,7 @@
            ]
   },
   {
-    "Id":  "statline_1054",
+    "Id":  "StatlineOffensiveOngIronOrcs",
     "Name":  "Iron Orc",
     "Type":  "Statline",
     "Attributes":  {
@@ -3095,7 +3121,7 @@
            ]
   },
   {
-    "Id":  "statline_1055",
+    "Id":  "StatlineGlobalOngIronOrcChariots",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3125,19 +3151,19 @@
            ]
   },
   {
-    "Id":  "statline_1056",
+    "Id":  "StatlineDefensiveOngIronOrcChariots",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1057",
+    "Id":  "StatlineOffensiveOngIronOrcChariots",
     "Name":  "Iron Orc (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -3169,7 +3195,7 @@
            ]
   },
   {
-    "Id":  "statline_1058",
+    "Id":  "StatlineChassisOngIronOrcChariots",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -3190,7 +3216,7 @@
            ]
   },
   {
-    "Id":  "statline_1059",
+    "Id":  "StatlineGlobalOngGogtukNeophytes",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3217,19 +3243,19 @@
            ]
   },
   {
-    "Id":  "statline_1060",
+    "Id":  "StatlineDefensiveOngGogtukNeophytes",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1061",
+    "Id":  "StatlineOffensiveOngGogtukNeophytes",
     "Name":  "Gogtuk Neophyte",
     "Type":  "Statline",
     "Attributes":  {
@@ -3256,7 +3282,7 @@
            ]
   },
   {
-    "Id":  "statline_2059",
+    "Id":  "StatlineGlobalOngGogtukNeophytesCreepers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3295,14 +3321,14 @@
            ]
   },
   {
-    "Id":  "statline_2060",
+    "Id":  "StatlineDefensiveOngGogtukNeophytesCreepers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3313,7 +3339,7 @@
            ]
   },
   {
-    "Id":  "statline_1062",
+    "Id":  "StatlineGlobalOngGoblinChariots",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3338,27 +3364,24 @@
                "Id":  "rulebook-hit_and_run"
              },
              {
-               "Id":  "rulebook-light_troops"
-             },
-             {
                "Id":  "rulebook-swiftstride"
              }
            ]
   },
   {
-    "Id":  "statline_1063",
+    "Id":  "StatlineDefensiveOngGoblinChariots",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "2",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1064",
+    "Id":  "StatlineOffensiveOngGoblinChariots",
     "Name":  "Goblin (3)",
     "Type":  "Statline",
     "Attributes":  {
@@ -3385,7 +3408,7 @@
            ]
   },
   {
-    "Id":  "statline_2062",
+    "Id":  "StatlineChassisOngGoblinChariot",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -3406,7 +3429,7 @@
            ]
   },
   {
-    "Id":  "statline_1065",
+    "Id":  "StatlineGlobalOngGrotlings",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3445,14 +3468,14 @@
            ]
   },
   {
-    "Id":  "statline_1066",
+    "Id":  "StatlineDefensiveOngGrotlings",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "2",
                "Res":  "2",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3467,7 +3490,7 @@
            ]
   },
   {
-    "Id":  "statline_1067",
+    "Id":  "StatlineOffensiveOngGrotlings",
     "Name":  "Grotlings",
     "Type":  "Statline",
     "Attributes":  {
@@ -3488,7 +3511,7 @@
            ]
   },
   {
-    "Id":  "statline_1068",
+    "Id":  "StatlineGlobalOngGrotlingScrapWagon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3522,19 +3545,19 @@
            ]
   },
   {
-    "Id":  "statline_1069",
+    "Id":  "StatlineDefensiveOngGrotlingScrapWagon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "6",
                "Def":  "2",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1070",
+    "Id":  "StatlineChassisOngGrotlingScrapWagon",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -3546,11 +3569,11 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-devastating_charge",
-               "Info":  "(+10 Agi)"
+               "Id":  "rulebook-grind_attack",
+               "Info":  "(2D6)"
              },
              {
-               "Id":  "rulebook-grind_attack",
+               "Id":  "rulebook-impact_hits",
                "Info":  "(2D6)"
              },
              {
@@ -3559,7 +3582,7 @@
            ]
   },
   {
-    "Id":  "statline_2067",
+    "Id":  "StatlineOffensiveOngGrotlingScrapWagon",
     "Name":  "Grotlings",
     "Type":  "Statline",
     "Attributes":  {
@@ -3576,7 +3599,7 @@
            ]
   },
   {
-    "Id":  "statline_1071",
+    "Id":  "StatlineGlobalOngGnashers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3597,9 +3620,6 @@
                "Id":  "rulebook-insignificant"
              },
              {
-               "Id":  "rulebook-solitary"
-             },
-             {
                "Id":  "rulebook-swiftstride"
              },
              {
@@ -3608,19 +3628,19 @@
            ]
   },
   {
-    "Id":  "statline_1072",
+    "Id":  "StatlineDefensiveOngGnashers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1073",
+    "Id":  "StatlineOffensiveOngGnashers",
     "Name":  "Gnasher",
     "Type":  "Statline",
     "Attributes":  {
@@ -3637,7 +3657,7 @@
            ]
   },
   {
-    "Id":  "statline_1074",
+    "Id":  "StatlineGlobalOngGnashersDashers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3678,25 +3698,25 @@
            ]
   },
   {
-    "Id":  "statline_1075",
+    "Id":  "StatlineDefensiveOngGnashersDashers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
              {
                "Id":  "rulebook-hard_target",
-                 "Info": "(1)"
+               "Info":  "(1)"
              }
            ]
   },
   {
-    "Id":  "statline_1076",
+    "Id":  "StatlineOffensiveOngGnashersDashers",
     "Name":  "Dashers",
     "Type":  "Statline",
     "Attributes":  {
@@ -3713,7 +3733,7 @@
            ]
   },
   {
-    "Id":  "statline_1077",
+    "Id":  "StatlineGlobalOngWreckingTeam",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3740,14 +3760,14 @@
            ]
   },
   {
-    "Id":  "statline_1078",
+    "Id":  "StatlineDefensiveOngWreckingTeam",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "0",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3758,7 +3778,7 @@
            ]
   },
   {
-    "Id":  "statline_1079",
+    "Id":  "StatlineOffensiveOngWreckingTeam",
     "Name":  "Wrecking Team",
     "Type":  "Statline",
     "Attributes":  {
@@ -3779,7 +3799,7 @@
            ]
   },
   {
-    "Id":  "statline_1080",
+    "Id":  "StatlineGlobalOngTrolls",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3796,14 +3816,14 @@
            ]
   },
   {
-    "Id":  "statline_1081",
+    "Id":  "StatlineDefensiveOngTrolls",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3814,7 +3834,7 @@
            ]
   },
   {
-    "Id":  "statline_1082",
+    "Id":  "StatlineOffensiveOngTrolls",
     "Name":  "Troll",
     "Type":  "Statline",
     "Attributes":  {
@@ -3834,7 +3854,7 @@
            ]
   },
   {
-    "Id":  "statline_2080",
+    "Id":  "StatlineGlobalOngTrollsBridgeTroll",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3855,14 +3875,14 @@
            ]
   },
   {
-    "Id":  "statline_2081",
+    "Id":  "StatlineDefensiveOngTrollsBridgeTroll",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3877,7 +3897,7 @@
            ]
   },
   {
-    "Id":  "statline_3080",
+    "Id":  "StatlineGlobalOngTrollsCaveTroll",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3898,14 +3918,14 @@
            ]
   },
   {
-    "Id":  "statline_3081",
+    "Id":  "StatlineDefensiveOngTrollsCaveTroll",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3916,7 +3936,7 @@
            ]
   },
   {
-    "Id":  "statline_4080",
+    "Id":  "StatlineGlobalOngTrollsForestTroll",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3937,14 +3957,14 @@
            ]
   },
   {
-    "Id":  "statline_4081",
+    "Id":  "StatlineDefensiveOngTrollsForestTroll",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3959,7 +3979,7 @@
            ]
   },
   {
-    "Id":  "statline_1083",
+    "Id":  "StatlineGlobalOngGoblinArtillery",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3979,19 +3999,19 @@
            ]
   },
   {
-    "Id":  "statline_1084",
+    "Id":  "StatlineDefensiveOngGoblinArtillery",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1085",
+    "Id":  "StatlineCrewOngGoblinArtillery",
     "Name":  "Goblin Crew",
     "Type":  "Statline",
     "Attributes":  {
@@ -4014,7 +4034,7 @@
            ]
   },
   {
-    "Id":  "statline_1086",
+    "Id":  "StatlineGlobalOngAdoptedGiant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -4043,20 +4063,20 @@
            ]
   },
   {
-    "Id":  "statline_1087",
+    "Id":  "StatlineDefensiveOngAdoptedGiant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "7",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1088",
-    "Name":  "Giant",
+    "Id":  "StatlineOffensiveOngAdoptedGiant",
+    "Name":  "Adopted Giant",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "5",
@@ -4085,20 +4105,20 @@
            ]
   },
   {
-    "Id":  "statline_3087",
+    "Id":  "StatlineDefensiveOngAdoptedGiantBigBrother",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "9",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_3088",
-    "Name":  "Giant",
+    "Id":  "StatlineOffensiveOngAdoptedGiantBigBrother",
+    "Name":  "Adopted Giant",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "5",
@@ -4127,7 +4147,7 @@
            ]
   },
   {
-    "Id":  "statline_1089",
+    "Id":  "StatlineGlobalOngGreatGreenIdol",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -4165,19 +4185,19 @@
            ]
   },
   {
-    "Id":  "statline_1090",
+    "Id":  "StatlineDefensiveOngGreatGreenIdol",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "7",
                "Def":  "2",
                "Res":  "8",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1091",
+    "Id":  "StatlineOffensiveOngGreatGreenIdol",
     "Name":  "Great Green Idol",
     "Type":  "Statline",
     "Attributes":  {
@@ -4185,7 +4205,7 @@
                "Off":  "2",
                "Str":  "6",
                "AP":  "3",
-               "Agi":  "2"
+               "Agi":  "1"
              },
     "Children":  [
              {
@@ -4205,7 +4225,7 @@
            ]
   },
   {
-    "Id":  "statline_1092",
+    "Id":  "StatlineGlobalOngGuardianBehemoth",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -4240,19 +4260,19 @@
            ]
   },
   {
-    "Id":  "statline_1093",
+    "Id":  "StatlineDefensiveOngGuardianBehemoth",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "6",
+               "HP":  "5",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1094",
+    "Id":  "StatlineOffensiveOngGuardianBehemoth",
     "Name":  "Rider (4)",
     "Type":  "Statline",
     "Attributes":  {
@@ -4276,7 +4296,7 @@
            ]
   },
   {
-    "Id":  "statline_1095",
+    "Id":  "StatlineMountOngGuardianBehemoth",
     "Name":  "Gogyag Behemoth",
     "Type":  "Statline",
     "Attributes":  {
@@ -4300,19 +4320,19 @@
            ]
   },
   {
-    "Id":  "statline_3093",
+    "Id":  "StatlineDefensiveOngGuardianBehemothImmenseBulk",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "8",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_3094",
+    "Id":  "StatlineOffensiveOngGuardianBehemothImmenseBulk",
     "Name":  "Rider (8)",
     "Type":  "Statline",
     "Attributes":  {
@@ -4334,5 +4354,47 @@
                "Id":  "rule_tag_goblin"
              }
            ]
+  },
+  {
+    "Id": "StatlineChassisOngChariot",
+    "Name": "Chassis",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": null,
+      "Off": null,
+      "Str": "5",
+      "AP": "2",
+      "Agi": null
+    },
+    "Children": [
+      {
+        "Id": "rulebook-impact_hits",
+        "Info": "(D6)"
+      },
+      {
+        "Id": "rule_tag_construct"
+      }
+    ]
+  },
+  {
+    "Id": "StatlineMountOngIronOrcChariots",
+    "Name": "Grunter (2)",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": "1",
+      "Off": "3",
+      "Str": "4",
+      "AP": "1",
+      "Agi": "2"
+    },
+    "Children": [
+      {
+        "Id": "rulebook-devastating_charge",
+        "Info": "(+1 Str, +1 AP)"
+      },
+      {
+        "Id": "rule_tag_mount"
+      }
+    ]
   }
 ]

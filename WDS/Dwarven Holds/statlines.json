@@ -1,6 +1,6 @@
 [
   {
-    "Id":  "statline_325",
+    "Id":  "StatlineGlobalDhKing",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -24,14 +24,14 @@
            ]
   },
   {
-    "Id":  "statline_326",
+    "Id":  "StatlineDefensiveDhKing",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -41,7 +41,7 @@
            ]
   },
   {
-    "Id":  "statline_327",
+    "Id":  "StatlineOffensiveDhKing",
     "Name":  "King",
     "Type":  "Statline",
     "Attributes":  {
@@ -65,7 +65,7 @@
            ]
   },
   {
-    "Id":  "statline_328",
+    "Id":  "StatlineGlobalDhKingShieldBearers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -82,28 +82,26 @@
              },
              {
                "Id":  "rulebook-disciplined"
+             },
+             {
+               "Id":  "rulebook-light_troops"
              }
            ]
   },
   {
-    "Id":  "statline_329",
+    "Id":  "StatlineDefensiveDhKingShieldBearers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-shield"
              }
-           ]
   },
   {
-    "Id":  "statline_330",
+    "Id":  "StatlineMountDhShieldBearers",
     "Name":  "Shield Bearer (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -127,7 +125,7 @@
            ]
   },
   {
-    "Id":  "statline_331",
+    "Id":  "StatlineGlobalDhKingWarThrone",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -143,29 +141,28 @@
                "Info":  "(1)"
              },
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-disciplined"
              },
              {
-               "Id":  "rulebook-exclusive",
-               "Info":  "(Height 1)"
+               "Id":  "rulebook-war_platform"
              },
              {
-               "Id":  "rulebook-war_platform"
+               "Id":  "dh-rune_of_high_vengeance"
              }
            ]
   },
   {
-    "Id":  "statline_332",
+    "Id":  "StatlineDefensiveDhKingWarThrone",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "6",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -175,7 +172,7 @@
            ]
   },
   {
-    "Id":  "statline_333",
+    "Id":  "StatlineMountDhKingWarThrone",
     "Name":  "Throne Bearer (4)",
     "Type":  "Statline",
     "Attributes":  {
@@ -196,7 +193,7 @@
            ]
   },
   {
-    "Id":  "statline_334",
+    "Id":  "StatlineGlobalDhThane",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -216,14 +213,14 @@
            ]
   },
   {
-    "Id":  "statline_335",
+    "Id":  "StatlineDefensiveDhThane",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -233,7 +230,7 @@
            ]
   },
   {
-    "Id":  "statline_336",
+    "Id":  "StatlineOffensiveDhThane",
     "Name":  "Thane",
     "Type":  "Statline",
     "Attributes":  {
@@ -257,7 +254,7 @@
            ]
   },
   {
-    "Id":  "statline_337",
+    "Id":  "StatlineGlobalDhThaneShieldBearers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -270,28 +267,26 @@
     "Children":  [
              {
                "Id":  "rulebook-disciplined"
+             },
+             {
+               "Id":  "rulebook-light_troops"
              }
            ]
   },
   {
-    "Id":  "statline_338",
+    "Id":  "StatlineDefensiveDhThaneShieldBearers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-shield"
              }
-           ]
   },
   {
-    "Id":  "statline_339",
+    "Id":  "StatlineGlobalDhRunicSmith",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -319,14 +314,14 @@
            ]
   },
   {
-    "Id":  "statline_340",
+    "Id":  "StatlineDefensiveDhRunicSmith",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -336,7 +331,7 @@
            ]
   },
   {
-    "Id":  "statline_341",
+    "Id":  "StatlineOffensiveDhRunicSmith",
     "Name":  "Runic Smith",
     "Type":  "Statline",
     "Attributes":  {
@@ -360,7 +355,7 @@
            ]
   },
   {
-    "Id":  "statline_342",
+    "Id":  "StatlineGlobalDhEngineer",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -384,14 +379,14 @@
            ]
   },
   {
-    "Id":  "statline_343",
+    "Id":  "StatlineDefensiveDhEngineer",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -401,7 +396,7 @@
            ]
   },
   {
-    "Id":  "statline_344",
+    "Id":  "StatlineOffensiveDhEngineer",
     "Name":  "Engineer",
     "Type":  "Statline",
     "Attributes":  {
@@ -425,7 +420,7 @@
            ]
   },
   {
-    "Id":  "statline_345",
+    "Id":  "StatlineGlobalDhDragonSeeker",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -457,14 +452,14 @@
            ]
   },
   {
-    "Id":  "statline_346",
+    "Id":  "StatlineDefensiveDhDragonSeeker",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "6"
              },
     "Children":  [
@@ -475,7 +470,7 @@
            ]
   },
   {
-    "Id":  "statline_347",
+    "Id":  "StatlineOffensiveDhDragonSeeker",
     "Name":  "Dragon Seeker",
     "Type":  "Statline",
     "Attributes":  {
@@ -508,7 +503,7 @@
            ]
   },
   {
-    "Id":  "statline_348",
+    "Id":  "StatlineGlobalDhDunaBregoldMasterOfTheGuildOfLorekeepers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -531,14 +526,14 @@
            ]
   },
   {
-    "Id":  "statline_349",
+    "Id":  "StatlineDefensiveDhDunaBregoldMasterOfTheGuildOfLorekeepers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -549,7 +544,7 @@
            ]
   },
   {
-    "Id":  "statline_350",
+    "Id":  "StatlineOffensiveDhDunaBregoldMasterOfTheGuildOfLorekeepers",
     "Name":  "Duna Bregold",
     "Type":  "Statline",
     "Attributes":  {
@@ -569,11 +564,14 @@
              },
              {
                "Id":  "rule_tag_dwarf"
+             },
+             {
+               "Id":  "rule_tag_metal_armour"
              }
            ]
   },
   {
-    "Id":  "statline_351",
+    "Id":  "StatlineMountDhDunaBregoldMasterOfTheGuildOfLorekeepers",
     "Name":  "Shield Bearers (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -597,7 +595,7 @@
            ]
   },
   {
-    "Id":  "statline_352",
+    "Id":  "StatlineGlobalDhBrewmasterTadorBerafrig",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -613,7 +611,7 @@
                "Info":  "(Battlefield Edge)"
              },
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-captain"
@@ -631,14 +629,14 @@
            ]
   },
   {
-    "Id":  "statline_353",
+    "Id":  "StatlineDefensiveDhBrewmasterTadorBerafrig",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -650,12 +648,15 @@
                "Id":  "rulebook-shield"
              },
              {
+               "Id":  "dh-shield_wall"
+             },
+             {
                "Id":  "dh-the_aleward_crew"
              }
            ]
   },
   {
-    "Id":  "statline_354",
+    "Id":  "StatlineOffensiveDhBrewmasterTadorBerafrig",
     "Name":  "Tador Berafrig",
     "Type":  "Statline",
     "Attributes":  {
@@ -685,7 +686,7 @@
            ]
   },
   {
-    "Id":  "statline_355",
+    "Id":  "StatlineGlobalDhClanWarriors",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -697,14 +698,14 @@
              }
   },
   {
-    "Id":  "statline_356",
+    "Id":  "StatlineDefensiveDhClanWarriors",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -714,7 +715,7 @@
            ]
   },
   {
-    "Id":  "statline_357",
+    "Id":  "StatlineOffensiveDhClanWarriors",
     "Name":  "Clan Warrior",
     "Type":  "Statline",
     "Attributes":  {
@@ -730,6 +731,9 @@
                "Info":  "(+1 Str, +1 AP)"
              },
              {
+               "Id":  "dh-hold"
+             },
+             {
                "Id":  "rule_tag_dwarf"
              },
              {
@@ -738,7 +742,7 @@
            ]
   },
   {
-    "Id":  "statline_358",
+    "Id":  "StatlineGlobalDhGreybeards",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -759,24 +763,24 @@
            ]
   },
   {
-    "Id":  "statline_359",
+    "Id":  "StatlineDefensiveDhGreybeards",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
              {
-               "Id":  "rulebook-shield"
+               "Id":  "dh-shield_wall"
              }
            ]
   },
   {
-    "Id":  "statline_360",
+    "Id":  "StatlineOffensiveDhGreybeards",
     "Name":  "Greybeard",
     "Type":  "Statline",
     "Attributes":  {
@@ -800,7 +804,7 @@
            ]
   },
   {
-    "Id":  "statline_361",
+    "Id":  "StatlineGlobalDhClanMarksmen",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -812,14 +816,14 @@
              }
   },
   {
-    "Id":  "statline_362",
+    "Id":  "StatlineDefensiveDhClanMarksmen",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -829,7 +833,7 @@
            ]
   },
   {
-    "Id":  "statline_363",
+    "Id":  "StatlineOffensiveDhClanMarksmen",
     "Name":  "Clan Marksman",
     "Type":  "Statline",
     "Attributes":  {
@@ -853,7 +857,7 @@
            ]
   },
   {
-    "Id":  "statline_364",
+    "Id":  "StatlineGlobalDhKingsGuard",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -874,14 +878,14 @@
            ]
   },
   {
-    "Id":  "statline_365",
+    "Id":  "StatlineDefensiveDhKingsGuard",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -891,7 +895,7 @@
            ]
   },
   {
-    "Id":  "statline_366",
+    "Id":  "StatlineOffensiveDhKingsGuard",
     "Name":  "King's Guard",
     "Type":  "Statline",
     "Attributes":  {
@@ -924,7 +928,7 @@
            ]
   },
   {
-    "Id":  "statline_367",
+    "Id":  "StatlineGlobalDhDeepWatch",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -941,21 +945,18 @@
              },
              {
                "Id":  "rulebook-disciplined"
-             },
-             {
-               "Id":  "rulebook-resolute"
              }
            ]
   },
   {
-    "Id":  "statline_368",
+    "Id":  "StatlineDefensiveDhDeepWatch",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -965,11 +966,14 @@
              },
              {
                "Id":  "rulebook-shield"
+             },
+             {
+               "Id":  "dh-shield_sworn"
              }
            ]
   },
   {
-    "Id":  "statline_369",
+    "Id":  "StatlineOffensiveDhDeepWatch",
     "Name":  "Deep Watch",
     "Type":  "Statline",
     "Attributes":  {
@@ -993,7 +997,7 @@
            ]
   },
   {
-    "Id":  "statline_370",
+    "Id":  "StatlineGlobalDhSeekers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1019,14 +1023,14 @@
            ]
   },
   {
-    "Id":  "statline_371",
+    "Id":  "StatlineDefensiveDhSeekers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "6"
              },
     "Children":  [
@@ -1037,7 +1041,7 @@
            ]
   },
   {
-    "Id":  "statline_372",
+    "Id":  "StatlineOffensiveDhSeekers",
     "Name":  "Seeker",
     "Type":  "Statline",
     "Attributes":  {
@@ -1070,7 +1074,7 @@
            ]
   },
   {
-    "Id":  "statline_373",
+    "Id":  "StatlineGlobalDhVengeanceSeeker",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1106,14 +1110,14 @@
            ]
   },
   {
-    "Id":  "statline_374",
+    "Id":  "StatlineDefensiveDhVengeanceSeeker",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "6"
              },
     "Children":  [
@@ -1132,7 +1136,7 @@
            ]
   },
   {
-    "Id":  "statline_375",
+    "Id":  "StatlineOffensiveDhVengeanceSeeker",
     "Name":  "Vengeance Seeker",
     "Type":  "Statline",
     "Attributes":  {
@@ -1159,7 +1163,7 @@
            ]
   },
   {
-    "Id":  "statline_376",
+    "Id":  "StatlineGlobalDhHoldGuardians",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1182,19 +1186,19 @@
            ]
   },
   {
-    "Id":  "statline_377",
+    "Id":  "StatlineDefensiveDhHoldGuardians",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_378",
+    "Id":  "StatlineOffensiveDhHoldGuardians",
     "Name":  "Hold Guardian",
     "Type":  "Statline",
     "Attributes":  {
@@ -1217,7 +1221,7 @@
            ]
   },
   {
-    "Id":  "statline_379",
+    "Id":  "StatlineGlobalDhGrudgeBuster",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1243,19 +1247,19 @@
            ]
   },
   {
-    "Id":  "statline_380",
+    "Id":  "StatlineDefensiveDhGrudgeBuster",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_381",
+    "Id":  "StatlineCrewDhGrudgeBuster",
     "Name":  "Crew (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -1278,7 +1282,7 @@
            ]
   },
   {
-    "Id":  "statline_382",
+    "Id":  "StatlineChassisDhGrudgeBuster",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -1290,10 +1294,6 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-devastating_charge",
-               "Info":  "(+10 Agi)"
-             },
-             {
                "Id":  "rulebook-grind_attack",
                "Info":  "(3D3)"
              },
@@ -1302,12 +1302,16 @@
                "Info":  "(4+)"
              },
              {
+               "Id":  "rulebook-impact_hits",
+               "Info":  "(3D3)"
+             },
+             {
                "Id":  "rule_tag_construct"
              }
            ]
   },
   {
-    "Id":  "statline_383",
+    "Id":  "StatlineGlobalDhMiners",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1325,14 +1329,14 @@
            ]
   },
   {
-    "Id":  "statline_384",
+    "Id":  "StatlineDefensiveDhMiners",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1342,7 +1346,7 @@
            ]
   },
   {
-    "Id":  "statline_385",
+    "Id":  "StatlineOffensiveDhMiners",
     "Name":  "Miner",
     "Type":  "Statline",
     "Attributes":  {
@@ -1366,7 +1370,7 @@
            ]
   },
   {
-    "Id":  "statline_386",
+    "Id":  "StatlineGlobalDhAnvilOfPower",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1403,14 +1407,14 @@
            ]
   },
   {
-    "Id":  "statline_387",
+    "Id":  "StatlineDefensiveDhAnvilOfPower",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1421,7 +1425,7 @@
            ]
   },
   {
-    "Id":  "statline_388",
+    "Id":  "StatlineOffensiveDhAnvilOfPower",
     "Name":  "Anvil Guard (3)",
     "Type":  "Statline",
     "Attributes":  {
@@ -1447,7 +1451,7 @@
            ]
   },
   {
-    "Id":  "statline_389",
+    "Id":  "StatlineGlobalDhRangers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1474,14 +1478,14 @@
            ]
   },
   {
-    "Id":  "statline_390",
+    "Id":  "StatlineDefensiveDhRangers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1491,7 +1495,7 @@
            ]
   },
   {
-    "Id":  "statline_391",
+    "Id":  "StatlineOffensiveDhRangers",
     "Name":  "Ranger",
     "Type":  "Statline",
     "Attributes":  {
@@ -1518,7 +1522,7 @@
            ]
   },
   {
-    "Id":  "statline_392",
+    "Id":  "StatlineGlobalDhForgeWardens",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1535,14 +1539,14 @@
            ]
   },
   {
-    "Id":  "statline_393",
+    "Id":  "StatlineDefensiveDhForgeWardens",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1553,7 +1557,7 @@
            ]
   },
   {
-    "Id":  "statline_394",
+    "Id":  "StatlineOffensiveDhForgeWardens",
     "Name":  "Forge Warden",
     "Type":  "Statline",
     "Attributes":  {
@@ -1581,7 +1585,7 @@
            ]
   },
   {
-    "Id":  "statline_395",
+    "Id":  "StatlineGlobalDhSteamCopters",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1607,19 +1611,19 @@
            ]
   },
   {
-    "Id":  "statline_396",
+    "Id":  "StatlineDefensiveDhSteamCopters",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_397",
+    "Id":  "StatlineCrewDhSteamCopters",
     "Name":  "Crew",
     "Type":  "Statline",
     "Attributes":  {
@@ -1640,7 +1644,7 @@
            ]
   },
   {
-    "Id":  "statline_398",
+    "Id":  "StatlineGlobalDhFieldArtillery",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1663,7 +1667,7 @@
            ]
   },
     {
-    "Id":  "statline_2398",
+    "Id":  "StatlineGlobalDhFieldArtilleryDwarfCatapult",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1686,19 +1690,19 @@
            ]
   },
   {
-    "Id":  "statline_399",
+    "Id":  "StatlineDefensiveDhFieldArtillery",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_400",
+    "Id":  "StatlineCrewDhFieldArtillery",
     "Name":  "Crew",
     "Type":  "Statline",
     "Attributes":  {

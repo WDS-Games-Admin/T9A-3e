@@ -1,508 +1,488 @@
 [
   {
-    "Id": "68357f43790d8280c4b2056b",
+    "Id": "ProfileEosMarshal",
     "Name": "Marshal",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_401"
+        "Id": "StatlineGlobalEosMarshal"
       },
       {
-        "Id": "statline_402"
+        "Id": "StatlineDefensiveEosMarshal"
       },
       {
-        "Id": "statline_403"
+        "Id": "StatlineOffensiveEosMarshal"
       }
     ]
   },
   {
-    "Id": "99a749a6-c6f2-4c25-97ec-15ae88638eb3",
+    "Id": "ProfileEosMarshalHorse",
     "Name": "Marshal on Horse",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_404"
+        "Id": "StatlineGlobalEosMarshalHorse"
       },
       {
-        "Id": "statline_405"
+        "Id": "StatlineDefensiveEosHorse"
       },
       {
-        "Id": "statline_403"
+        "Id": "StatlineOffensiveEosMarshal"
       },
       {
-        "Id": "statline_406"
+        "Id": "StatlineMountEosHorse"
       }
     ]
   },
   {
-    "Id": "30b54ddd-d92f-40d1-a2cc-f2fa0fd58ee6",
-    "Name": "Marshal on Pegasus",
+    "Id": "ProfileEosMarshalRidingPegasus",
+    "Name": "Marshal on Riding Pegasus",
     "Type": "Profile",
     "BaseId": "4",
     "Children": [
       {
-        "Id": "statline_407"
+        "Id": "StatlineGlobalEosMarshalRidingPegasus"
       },
       {
-        "Id": "statline_408"
+        "Id": "StatlineDefensiveEosMarshalRidingPegasus"
       },
       {
-        "Id": "statline_403"
+        "Id": "StatlineOffensiveEosMarshal"
       },
       {
-        "Id": "statline_409"
+        "Id": "StatlineMountEosRidingPegasus"
       }
     ]
   },
   {
-    "Id": "a7ea5646-a50a-4dd0-bf24-be47034c25e3",
-    "Name": "Marshal on Great Griffon",
-    "Type": "Profile",
-    "BaseId": "2",
-    "Children": [
-      {
-        "Id": "statline_410"
-      },
-      {
-        "Id": "statline_411"
-      },
-      {
-        "Id": "statline_403"
-      },
-      {
-        "Id": "statline_412"
-      }
-    ]
-  },
-  {
-    "Id": "93f57ebe-0725-4b88-b18d-e44e4b438e67",
+    "Id": "ProfileEosMarshalCommandingDragon",
     "Name": "Marshal on Commanding Dragon",
     "Type": "Profile",
     "BaseId": "2",
     "Children": [
       {
-        "Id": "statline_413"
+        "Id": "StatlineGlobalEosMarshalCommandingDragon"
       },
       {
-        "Id": "statline_414"
+        "Id": "StatlineDefensiveEosMarshalCommandingDragon"
       },
       {
-        "Id": "statline_403"
+        "Id": "StatlineOffensiveEosMarshal"
       },
       {
-        "Id": "statline_415"
+        "Id": "StatlineMountEosMarshalCommandingDragon"
       }
     ]
   },
   {
-    "Id": "68357f44790d8280c4b2077a",
+    "Id": "ProfileEosKnightCommander",
     "Name": "Knight Commander",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_416"
+        "Id": "StatlineGlobalEosKnightCommander"
       },
       {
-        "Id": "statline_417"
+        "Id": "StatlineDefensiveEosKnightCommander"
       },
       {
-        "Id": "statline_418"
+        "Id": "StatlineOffensiveEosKnightCommander"
       }
     ]
   },
   {
-    "Id": "761cdac2-8ec2-45ce-b096-929b3e761aa4",
+    "Id": "ProfileEosKnightCommanderHorse",
     "Name": "Knight Commander on Horse",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_419"
+        "Id": "StatlineGlobalEosKnightCommanderHorse"
       },
       {
-        "Id": "statline_420"
+        "Id": "StatlineDefensiveEosKnightCommanderHorse"
       },
       {
-        "Id": "statline_418"
+        "Id": "StatlineOffensiveEosKnightCommander"
       },
       {
-        "Id": "statline_406"
+        "Id": "StatlineMountEosHorse"
       }
     ]
   },
   {
-    "Id": "3c33ac6c-c1cd-4b72-8937-a19c16076a37",
+    "Id": "ProfileEosKnightCommanderYoungGriffon",
     "Name": "Knight Commander on Young Griffon",
     "Type": "Profile",
     "BaseId": "7",
     "Children": [
       {
-        "Id": "statline_421"
+        "Id": "StatlineGlobalEosKnightCommanderYoungGriffon"
       },
       {
-        "Id": "statline_422"
+        "Id": "StatlineDefensiveEosKnightCommanderYoungGriffon"
       },
       {
-        "Id": "statline_418"
+        "Id": "StatlineOffensiveEosKnightCommander"
       },
       {
-        "Id": "statline_423"
+        "Id": "StatlineMountEosYoungGriffon"
       }
     ]
   },
   {
-    "Id": "68357f44790d8280c4b2094e",
+    "Id": "ProfileEosBattlefieldWizard",
     "Name": "Battlefield Wizard",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_424"
+        "Id": "StatlineGlobalEosBattlefieldWizard"
       },
       {
-        "Id": "statline_425"
+        "Id": "StatlineDefensiveEosBattlefieldWizard"
       },
       {
-        "Id": "statline_426"
+        "Id": "StatlineOffensiveEosBattlefieldWizard"
       }
     ]
   },
   {
-    "Id": "f88733d7-bafd-4d9c-b50c-bdbd3e382a2a",
+    "Id": "ProfileEosBattlefieldWizardHorse",
     "Name": "Battlefield Wizard on Horse",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_427"
+        "Id": "StatlineGlobalEosBattlefieldWizardHorse"
       },
       {
-        "Id": "statline_428"
+        "Id": "StatlineDefensiveEosBattlefieldWizardHorse"
       },
       {
-        "Id": "statline_426"
+        "Id": "StatlineOffensiveEosBattlefieldWizard"
       },
       {
-        "Id": "statline_406"
+        "Id": "StatlineMountEosHorse"
       }
     ]
   },
   {
-    "Id": "4bc5b111-e57d-4cd9-ace5-ac573a6d4201",
-    "Name": "Battlefield Wizard on Pegasus",
+    "Id": "ProfileEosBattlefieldWizardRidingPegasus",
+    "Name": "Battlefield Wizard on Riding Pegasus",
     "Type": "Profile",
     "BaseId": "4",
     "Children": [
       {
-        "Id": "statline_429"
+        "Id": "StatlineGlobalEosBattlefieldWizardRidingPegasus"
       },
       {
-        "Id": "statline_430"
+        "Id": "StatlineDefensiveEosBattlefieldWizardRidingPegasus"
       },
       {
-        "Id": "statline_426"
+        "Id": "StatlineOffensiveEosBattlefieldWizard"
       },
       {
-        "Id": "statline_409"
+        "Id": "StatlineMountEosRidingPegasus"
       }
     ]
   },
   {
-    "Id": "1a66fe57-1332-469c-b4c5-3b57b134cce2",
+    "Id": "ProfileEosBattlefieldWizardGreatGriffon",
     "Name": "Battlefield Wizard on Great Griffon",
     "Type": "Profile",
     "BaseId": "2",
     "Children": [
       {
-        "Id": "statline_431"
+        "Id": "StatlineGlobalEosBattlefieldWizardGreatGriffon"
       },
       {
-        "Id": "statline_432"
+        "Id": "StatlineDefensiveEosBattlefieldWizardGreatGriffon"
       },
       {
-        "Id": "statline_426"
+        "Id": "StatlineOffensiveEosBattlefieldWizard"
       },
       {
-        "Id": "statline_412"
+        "Id": "StatlineMountEosGreatGriffon"
       }
     ]
   },
   {
-    "Id": "26547df1-f207-4498-9952-89118b545a1f",
+    "Id": "ProfileEosBattlefieldWizardArcaneEngine",
     "Name": "Battlefield Wizard on Arcane Engine",
     "Type": "Profile",
     "BaseId": "2",
     "Children": [
       {
-        "Id": "statline_433"
+        "Id": "StatlineGlobalEosBattlefieldWizardArcaneEngine"
       },
       {
-        "Id": "statline_434"
+        "Id": "StatlineDefensiveEosBattlefieldWizardArcaneEngine"
       },
       {
-        "Id": "statline_426"
+        "Id": "StatlineOffensiveEosBattlefieldWizard"
       },
       {
-        "Id": "statline_435"
+        "Id": "StatlineMountEosArcaneEngine"
       },
       {
-        "Id": "statline_7"
+        "Id": "StatlineChassisEosChassis"
       }
     ]
   },
   {
-    "Id": "68357f44790d8280c4b2086d",
+    "Id": "ProfileEosPrelate",
     "Name": "Prelate",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_436"
+        "Id": "StatlineGlobalEosPrelate"
       },
       {
-        "Id": "statline_437"
+        "Id": "StatlineDefensiveEosPrelate"
       },
       {
-        "Id": "statline_438"
+        "Id": "StatlineOffensiveEosPrelate"
       }
     ]
   },
   {
-    "Id": "56ec7566-841b-4188-947a-91fd27dcb480",
+    "Id": "ProfileEosPrelateHorse",
     "Name": "Prelate on Horse",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_439"
+        "Id": "StatlineGlobalEosPrelateHorse"
       },
       {
-        "Id": "statline_440"
+        "Id": "StatlineDefensiveEosPrelateHorse"
       },
       {
-        "Id": "statline_438"
+        "Id": "StatlineOffensiveEosPrelate"
       },
       {
-        "Id": "statline_406"
+        "Id": "StatlineMountEosHorse"
       }
     ]
   },
   {
-    "Id": "698b79f4-a60b-4744-8b2c-5b84b774f4c7",
+    "Id": "ProfileEosPrelateAltarOfBattle",
     "Name": "Prelate on Altar of Battle",
     "Type": "Profile",
     "BaseId": "2",
     "Children": [
       {
-        "Id": "statline_441"
+        "Id": "StatlineGlobalEosPrelateAltarOfBattle"
       },
       {
-        "Id": "statline_442"
+        "Id": "StatlineDefensiveEosPrelateAltarOfBattle"
       },
       {
-        "Id": "statline_438"
+        "Id": "StatlineOffensiveEosPrelate"
       },
       {
-        "Id": "statline_435"
+        "Id": "StatlineMountEosArcaneEngine"
       },
       {
-        "Id": "statline_7"
+        "Id": "StatlineChassisEosChassis"
       }
     ]
   },
   {
-    "Id": "68357f45790d8280c4b20aad",
+    "Id": "ProfileEosArtificer",
     "Name": "Artificer",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_443"
+        "Id": "StatlineGlobalEosArtificer"
       },
       {
-        "Id": "statline_444"
+        "Id": "StatlineDefensiveEosArtificer"
       },
       {
-        "Id": "statline_445"
+        "Id": "StatlineOffensiveEosArtificer"
       }
     ]
   },
   {
-    "Id": "6ec9e5b8-5247-4108-bc20-d1e8532ce238",
+    "Id": "ProfileEosArtificerHorse",
     "Name": "Artificer on Horse",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_446"
+        "Id": "StatlineGlobalEosArtificerHorse"
       },
       {
-        "Id": "statline_447"
+        "Id": "StatlineDefensiveEosArtificerHorse"
       },
       {
-        "Id": "statline_445"
+        "Id": "StatlineOffensiveEosArtificer"
       },
       {
-        "Id": "statline_406"
+        "Id": "StatlineMountEosHorse"
       }
     ]
   },
   {
-    "Id": "68357f45790d8280c4b20b20",
+    "Id": "ProfileEosInquisitor",
     "Name": "Inquisitor",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_448"
+        "Id": "StatlineGlobalEosInquisitor"
       },
       {
-        "Id": "statline_449"
+        "Id": "StatlineDefensiveEosInquisitor"
       },
       {
-        "Id": "statline_450"
+        "Id": "StatlineOffensiveEosInquisitor"
       }
     ]
   },
   {
-    "Id": "a4d85a37-52e3-422d-b947-6df68cc73585",
+    "Id": "ProfileEosInquisitorHorse",
     "Name": "Inquisitor on Horse",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_451"
+        "Id": "StatlineGlobalEosInquisitorHorse"
       },
       {
-        "Id": "statline_405"
+        "Id": "StatlineDefensiveEosHorse"
       },
       {
-        "Id": "statline_450"
+        "Id": "StatlineOffensiveEosInquisitor"
       },
       {
-        "Id": "statline_406"
+        "Id": "StatlineMountEosHorse"
       }
     ]
   },
   {
-    "Id": "d3a9f6b7c4e2d8a3c1f5b7a9c",
+    "Id": "ProfileEosHeinrichFalkenbach",
     "Name": "Heinrich Falkenbach",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_452"
+        "Id": "StatlineGlobalEosHeinrichFalkenbach"
       },
       {
-        "Id": "statline_453"
+        "Id": "StatlineDefensiveEosHeinrichFalkenbach"
       },
       {
-        "Id": "statline_454"
+        "Id": "StatlineOffensiveEosHeinrichFalkenbach"
       }
     ]
   },
   {
-    "Id": "e4b8f2a7d9e1f6c3a4d5b8a7c",
+    "Id": "ProfileEosBrotherTomaz",
     "Name": "Brother Tomaz",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_455"
+        "Id": "StatlineGlobalEosBrotherTomaz"
       },
       {
-        "Id": "statline_456"
+        "Id": "StatlineDefensiveEosBrotherTomaz"
       },
       {
-        "Id": "statline_457"
+        "Id": "StatlineOffensiveEosBrotherTomaz"
       }
     ]
   },
   {
-    "Id": "68357f45790d8280c4b20bc5",
+    "Id": "ProfileEosStateInfantry",
     "Name": "State Infantry",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_458"
+        "Id": "StatlineGlobalEosStateInfantry"
       },
       {
-        "Id": "statline_459"
+        "Id": "StatlineDefensiveEosStateInfantry"
       },
       {
-        "Id": "statline_460"
+        "Id": "StatlineOffensiveEosStateInfantry"
       }
     ]
   },
   {
-    "Id": "68357f45790d8280c4b20c01",
+    "Id": "ProfileEosStateDetachment",
     "Name": "State Detachment",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_461"
+        "Id": "StatlineGlobalEosStateDetachment"
       },
       {
-        "Id": "statline_462"
+        "Id": "StatlineDefensiveEosStateDetachment"
       },
       {
-        "Id": "statline_463"
+        "Id": "StatlineOffensiveEosStateDetachment"
       }
     ]
   },
   {
-    "Id": "68357f46790d8280c4b20c3d",
+    "Id": "ProfileEosStateMarksmen",
     "Name": "State Marksmen",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_464"
+        "Id": "StatlineGlobalEosStateMarksmen"
       },
       {
-        "Id": "statline_465"
+        "Id": "StatlineDefensiveEosStateMarksmen"
       },
       {
-        "Id": "statline_466"
+        "Id": "StatlineOffensiveEosStateMarksmen"
       }
     ]
   },
   {
-    "Id": "68357f46790d8280c4b20c79",
+    "Id": "ProfileEosLocalMilitia",
     "Name": "Local Militia",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_467"
+        "Id": "StatlineGlobalEosLocalMilitia"
       },
       {
-        "Id": "statline_468"
+        "Id": "StatlineDefensiveEosLocalMilitia"
       },
       {
-        "Id": "statline_469"
+        "Id": "StatlineOffensiveEosLocalMilitia"
       }
     ]
   },
   {
-    "Id": "68357f46790d8280c4b20c78",
+    "Id": "ProfileEosLocalMilitiaIrregulars",
     "Name": "Local Militia - Irregulars",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_2467"
+        "Id": "StatlineGlobalEosLocalMilitiaIrregulars"
       },
       {
-        "Id": "statline_2468"
+        "Id": "StatlineDefensiveEosLocalMilitiaIrregulars"
       },
       {
-        "Id": "statline_469"
+        "Id": "StatlineOffensiveEosLocalMilitia"
       },
       {
         "Id":  "eos-irregulars"
@@ -510,207 +490,227 @@
     ]
   },
   {
-    "Id": "68357f46790d8280c4b20c8b",
+    "Id": "ProfileEosElectoralCavalry",
     "Name": "Electoral Cavalry",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_470"
+        "Id": "StatlineGlobalEosElectoralCavalry"
       },
       {
-        "Id": "statline_471"
+        "Id": "StatlineDefensiveEosElectoralCavalry"
       },
       {
-        "Id": "statline_472"
+        "Id": "StatlineOffensiveEosElectoralCavalry"
       },
       {
-        "Id": "statline_406"
+        "Id": "StatlineMountEosHorse"
       }
     ]
   },
   {
-    "Id": "68357f46790d8280c4b20cca",
+    "Id": "ProfileEosKnightlyOrders",
     "Name": "Knightly Orders",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_473"
+        "Id": "StatlineGlobalEosKnightlyOrders"
       },
       {
-        "Id": "statline_474"
+        "Id": "StatlineDefensiveEosKnightlyOrders"
       },
       {
-        "Id": "statline_475"
+        "Id": "StatlineOffensiveEosKnightlyOrders"
       },
       {
-        "Id": "statline_406"
+        "Id": "StatlineMountEosHorse"
       }
     ]
   },
   {
-    "Id": "68357f46790d8280c4b20d09",
+    "Id": "ProfileEosImperialGuard",
     "Name": "Imperial Guard",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_476"
+        "Id": "StatlineGlobalEosImperialGuard"
       },
       {
-        "Id": "statline_477"
+        "Id": "StatlineDefensiveEosImperial"
       },
       {
-        "Id": "statline_478"
+        "Id": "StatlineOffensiveEosImperial"
       }
     ]
   },
   {
-    "Id": "68357f47790d8280c4b20d45",
+    "Id": "ProfileEosImperialDetachment",
     "Name": "Imperial Detachment",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_479"
+        "Id": "StatlineGlobalEosImperialDetachment"
       },
       {
-        "Id": "statline_477"
+        "Id": "StatlineDefensiveEosImperial"
       },
       {
-        "Id": "statline_478"
+        "Id": "StatlineOffensiveEosImperial"
       }
     ]
   },
   {
-    "Id": "68357f47790d8280c4b20d81",
+    "Id": "ProfileEosKnightsOfTheSunGriffon",
     "Name": "Knights of the Sun Griffon",
     "Type": "Profile",
     "BaseId": "7",
     "Children": [
       {
-        "Id": "statline_480"
+        "Id": "StatlineGlobalEosKnightsOfTheSunGriffon"
       },
       {
-        "Id": "statline_481"
+        "Id": "StatlineDefensiveEosKnightsOfTheSunGriffon"
       },
       {
-        "Id": "statline_482"
+        "Id": "StatlineOffensiveEosKnightsOfTheSunGriffon"
       },
       {
-        "Id": "statline_423"
+        "Id": "StatlineMountEosYoungGriffon"
       }
     ]
   },
   {
-    "Id": "68357f47790d8280c4b20dbb",
+    "Id": "ProfileEosArcaneEngine",
     "Name": "Arcane Engine",
     "Type": "Profile",
     "BaseId": "2",
     "Children": [
       {
-        "Id": "statline_483"
+        "Id": "StatlineGlobalEosArcaneEngine"
       },
       {
-        "Id": "statline_484"
+        "Id": "StatlineDefensiveEosArcaneEngine"
       },
       {
-        "Id": "statline_485"
+        "Id": "StatlineCrewEosArcaneEngine"
       },
       {
-        "Id": "statline_435"
+        "Id": "StatlineMountEosArcaneEngine"
       },
       {
-        "Id": "statline_7"
+        "Id": "StatlineChassisEosChassis"
       }
     ]
   },
   {
-    "Id": "68357f47790d8280c4b20dc1",
+    "Id": "ProfileEosImperialRangers",
     "Name": "Imperial Rangers",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_486"
+        "Id": "StatlineGlobalEosImperialRangers"
       },
       {
-        "Id": "statline_487"
+        "Id": "StatlineDefensiveEosImperialRangers"
       },
       {
-        "Id": "statline_488"
+        "Id": "StatlineOffensiveEosImperialRangers"
       }
     ]
   },
   {
-    "Id": "68357f48790d8280c4b20dcf",
+    "Id": "ProfileEosReiters",
     "Name": "Reiters",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_489"
+        "Id": "StatlineGlobalEosReiters"
       },
       {
-        "Id": "statline_490"
+        "Id": "StatlineDefensiveEosReiters"
       },
       {
-        "Id": "statline_491"
+        "Id": "StatlineOffensiveEosReiters"
       },
       {
-        "Id": "statline_406"
+        "Id": "StatlineMountEosHorse"
       }
     ]
   },
   {
-    "Id": "68357f48790d8280c4b20de1",
+    "Id": "ProfileEosBlackpowderArtillery",
     "Name": "Blackpowder Artillery",
     "Type": "Profile",
     "BaseId": "11",
     "Children": [
       {
-        "Id": "statline_492"
+        "Id": "StatlineGlobalEosBlackpowderArtillery"
       },
       {
-        "Id": "statline_493"
+        "Id": "StatlineDefensiveEosBlackpowderArtillery"
       },
       {
-        "Id": "statline_494"
+        "Id": "StatlineCrewEosBlackpowderArtillery"
       }
     ]
   },
   {
-    "Id": "68357f48790d8280c4b20e01",
+    "Id": "ProfileEosFlagellants",
     "Name": "Flagellants",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_495"
+        "Id": "StatlineGlobalEosFlagellants"
       },
       {
-        "Id": "statline_496"
+        "Id": "StatlineDefensiveEosFlagellants"
       },
       {
-        "Id": "statline_497"
+        "Id": "StatlineOffensiveEosFlagellants"
       }
     ]
   },
   {
-    "Id": "68357f48790d8280c4b20e0d",
+    "Id": "ProfileEosSteamTank",
     "Name": "Steam Tank",
     "Type": "Profile",
     "BaseId": "2",
     "Children": [
       {
-        "Id": "statline_498"
+        "Id": "StatlineGlobalEosSteamTank"
       },
       {
-        "Id": "statline_499"
+        "Id": "StatlineDefensiveEosSteamTank"
       },
       {
-        "Id": "statline_500"
+        "Id": "StatlineChassisEosSteamTank"
+      }
+    ]
+  },
+  {
+    "Id": "ProfileEosKnightCommanderGreatGriffon",
+    "Name": "Knight Commander on Great Griffon",
+    "Type": "Profile",
+    "BaseId": "2",
+    "Children": [
+      {
+        "Id": "StatlineGlobalEosKnightCommanderGreatGriffon"
+      },
+      {
+        "Id": "StatlineDefensiveEosKnightCommanderGreatGriffon"
+      },
+      {
+        "Id": "StatlineOffensiveEosKnightCommander"
+      },
+      {
+        "Id": "StatlineMountEosGreatGriffon"
       }
     ]
   }

@@ -1,6 +1,6 @@
 [
   {
-    "Id":  "statline_1625",
+    "Id":  "StatlineGlobalWdgExaltedHerald",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -32,14 +32,14 @@
            ]
   },
   {
-    "Id":  "statline_1626",
+    "Id":  "StatlineDefensiveWdgExaltedHerald",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "8",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -50,7 +50,7 @@
            ]
   },
   {
-    "Id":  "statline_1627",
+    "Id":  "StatlineOffensiveWdgExaltedHerald",
     "Name":  "Exalted Herald",
     "Type":  "Statline",
     "Attributes":  {
@@ -74,7 +74,7 @@
            ]
   },
   {
-    "Id":  "statline_1628",
+    "Id":  "StatlineGlobalWdgChosenLord",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -101,14 +101,14 @@
            ]
   },
   {
-    "Id":  "statline_1629",
+    "Id":  "StatlineDefensiveWdgChosenLord",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -116,12 +116,12 @@
                "Id":  "wdg-hellforged_armour"
              },
              {
-               "Id":  "rulebook-shield"
+               "Id":  "wdg-spiked_shield"
              }
            ]
   },
   {
-    "Id":  "statline_1630",
+    "Id":  "StatlineOffensiveWdgChosenLord",
     "Name":  "Chosen Lord",
     "Type":  "Statline",
     "Attributes":  {
@@ -141,7 +141,7 @@
            ]
   },
   {
-    "Id":  "statline_1631",
+    "Id":  "StatlineGlobalWdgChosenLordScythedSkywheel",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -173,14 +173,14 @@
            ]
   },
   {
-    "Id":  "statline_1632",
+    "Id":  "StatlineDefensiveWdgChosenLordScythedSkywheel",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -196,12 +196,12 @@
                "Info":  "(1)"
              },
              {
-               "Id":  "rulebook-shield"
+               "Id":  "wdg-spiked_shield"
              }
            ]
   },
   {
-    "Id":  "statline_1633",
+    "Id":  "StatlineMountWdgScythedSkywheel",
     "Name":  "Scythed Skywheel",
     "Type":  "Statline",
     "Attributes":  {
@@ -226,7 +226,7 @@
            ]
   },
   {
-    "Id":  "statline_1634",
+    "Id":  "StatlineGlobalWdgChosenLordKarkadan",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -253,14 +253,14 @@
            ]
   },
   {
-    "Id":  "statline_1635",
+    "Id":  "StatlineDefensiveWdgChosenLordKarkadan",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -268,12 +268,12 @@
                "Id":  "wdg-hellforged_armour"
              },
              {
-               "Id":  "rulebook-shield"
+               "Id":  "wdg-spiked_shield"
              }
            ]
   },
   {
-    "Id":  "statline_1636",
+    "Id":  "StatlineMountWdgKarkadan",
     "Name":  "Karkadan",
     "Type":  "Statline",
     "Attributes":  {
@@ -298,7 +298,7 @@
            ]
   },
   {
-    "Id":  "statline_1637",
+    "Id":  "StatlineGlobalWdgChosenLordWarDais",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -318,18 +318,21 @@
              },
              {
                "Id":  "rulebook-fearless"
+             },
+             {
+               "Id":  "rulebook-light_troops"
              }
            ]
   },
   {
-    "Id":  "statline_1638",
+    "Id":  "StatlineDefensiveWdgChosenLordWarDais",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -337,12 +340,12 @@
                "Id":  "wdg-hellforged_armour"
              },
              {
-               "Id":  "rulebook-shield"
+               "Id":  "wdg-spiked_shield"
              }
            ]
   },
   {
-    "Id":  "statline_1639",
+    "Id":  "StatlineMountWdgWarDais",
     "Name":  "War Dais",
     "Type":  "Statline",
     "Attributes":  {
@@ -362,7 +365,7 @@
            ]
   },
   {
-    "Id":  "statline_1640",
+    "Id":  "StatlineGlobalWdgChosenLordBlackSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -389,14 +392,14 @@
            ]
   },
   {
-    "Id":  "statline_1641",
+    "Id":  "StatlineDefensiveWdgChosenLordBlackSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -404,12 +407,12 @@
                "Id":  "wdg-hellforged_armour"
              },
              {
-               "Id":  "rulebook-shield"
+               "Id":  "wdg-spiked_shield"
              }
            ]
   },
   {
-    "Id":  "statline_1642",
+    "Id":  "StatlineMountWdgBlackSteed",
     "Name":  "Black Steed",
     "Type":  "Statline",
     "Attributes":  {
@@ -426,7 +429,7 @@
            ]
   },
   {
-    "Id":  "statline_1643",
+    "Id":  "StatlineGlobalWdgChosenLordDarkChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -458,14 +461,14 @@
            ]
   },
   {
-    "Id":  "statline_1644",
+    "Id":  "StatlineDefensiveWdgChosenLordDarkChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -473,12 +476,12 @@
                "Id":  "wdg-hellforged_armour"
              },
              {
-               "Id":  "rulebook-shield"
+               "Id":  "wdg-spiked_shield"
              }
            ]
   },
   {
-    "Id":  "statline_1645",
+    "Id":  "StatlineMountWdgWarriorChariot",
     "Name":  "Black Steed (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -495,7 +498,7 @@
            ]
   },
   {
-    "Id":  "statline_3645",
+    "Id":  "StatlineChassisWdgChariot",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -516,7 +519,7 @@
            ]
   },
   {
-    "Id":  "statline_1646",
+    "Id":  "StatlineGlobalWdgChosenLordChimera",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -545,14 +548,14 @@
            ]
   },
   {
-    "Id":  "statline_1647",
+    "Id":  "StatlineDefensiveWdgChosenLordChimera",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -560,12 +563,12 @@
                "Id":  "wdg-hellforged_armour"
              },
              {
-               "Id":  "rulebook-shield"
+               "Id":  "wdg-spiked_shield"
              }
            ]
   },
   {
-    "Id":  "statline_1648",
+    "Id":  "StatlineMountWdgChimera",
     "Name":  "Chimera",
     "Type":  "Statline",
     "Attributes":  {
@@ -589,7 +592,7 @@
            ]
   },
   {
-    "Id":  "statline_1649",
+    "Id":  "StatlineGlobalWdgChosenLordWastelandDragon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -624,14 +627,14 @@
            ]
   },
   {
-    "Id":  "statline_1650",
+    "Id":  "StatlineDefensiveWdgChosenLordWastelandDragon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "5",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -639,12 +642,12 @@
                "Id":  "wdg-hellforged_armour"
              },
              {
-               "Id":  "rulebook-shield"
+               "Id":  "wdg-spiked_shield"
              }
            ]
   },
   {
-    "Id":  "statline_1651",
+    "Id":  "StatlineMountWdgWastelandDragon",
     "Name":  "Wasteland Dragon",
     "Type":  "Statline",
     "Attributes":  {
@@ -675,7 +678,7 @@
            ]
   },
   {
-    "Id":  "statline_1652",
+    "Id":  "StatlineGlobalWdgDoomlord",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -705,14 +708,14 @@
            ]
   },
   {
-    "Id":  "statline_1653",
+    "Id":  "StatlineDefensiveWdgDoomlord",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -720,12 +723,12 @@
                "Id":  "wdg-hellforged_armour"
              },
              {
-               "Id":  "rulebook-shield"
+               "Id":  "wdg-spiked_shield"
              }
            ]
   },
   {
-    "Id":  "statline_1654",
+    "Id":  "StatlineOffensiveWdgDoomlord",
     "Name":  "Doomlord",
     "Type":  "Statline",
     "Attributes":  {
@@ -748,7 +751,7 @@
            ]
   },
   {
-    "Id":  "statline_1655",
+    "Id":  "StatlineGlobalWdgDoomlordWastelandBehemoth",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -780,14 +783,14 @@
            ]
   },
   {
-    "Id":  "statline_1656",
+    "Id":  "StatlineDefensiveWdgDoomlordWastelandBehemoth",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "7",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -795,12 +798,12 @@
                "Id":  "wdg-hellforged_armour"
              },
              {
-               "Id":  "rulebook-shield"
+               "Id":  "wdg-spiked_shield"
              }
            ]
   },
   {
-    "Id":  "statline_1657",
+    "Id":  "StatlineMountWdgWastelandBehemoth",
     "Name":  "Wasteland Behemoth",
     "Type":  "Statline",
     "Attributes":  {
@@ -824,7 +827,7 @@
            ]
   },
   {
-    "Id":  "statline_1658",
+    "Id":  "StatlineGlobalWdgSorcerer",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -847,25 +850,25 @@
            ]
   },
   {
-    "Id":  "statline_1659",
+    "Id":  "StatlineDefensiveWdgSorcerer",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1660",
+    "Id":  "StatlineOffensiveWdgSorcerer",
     "Name":  "Sorcerer",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "2",
                "Off":  "4",
-               "Str":  "1",
+               "Str":  "4",
                "AP":  "1",
                "Agi":  "4"
              },
@@ -879,7 +882,7 @@
            ]
   },
   {
-    "Id":  "statline_1661",
+    "Id":  "StatlineGlobalWdgSorcererWarDais",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -895,23 +898,26 @@
              },
              {
                "Id":  "wdg-veil_walker"
+             },
+             {
+               "Id":  "rulebook-light_troops"
              }
            ]
   },
   {
-    "Id":  "statline_1662",
+    "Id":  "StatlineDefensiveWdgSorcererWarDais",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1663",
+    "Id":  "StatlineGlobalWdgSorcererBlackSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -934,19 +940,19 @@
            ]
   },
   {
-    "Id":  "statline_1664",
+    "Id":  "StatlineDefensiveWdgSorcererBlackSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1665",
+    "Id":  "StatlineGlobalWdgSorcererScythedSkywheel",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -978,14 +984,14 @@
            ]
   },
   {
-    "Id":  "statline_1666",
+    "Id":  "StatlineDefensiveWdgSorcererScythedSkywheel",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1000,7 +1006,7 @@
            ]
   },
   {
-    "Id":  "statline_1667",
+    "Id":  "StatlineGlobalWdgSorcererDarkChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1029,19 +1035,19 @@
            ]
   },
   {
-    "Id":  "statline_1668",
+    "Id":  "StatlineDefensiveWdgSorcererDarkChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1669",
+    "Id":  "StatlineGlobalWdgSorcererBattleshrine",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1067,14 +1073,14 @@
            ]
   },
   {
-    "Id":  "statline_1670",
+    "Id":  "StatlineDefensiveWdgSorcererBattleshrine",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1085,15 +1091,15 @@
            ]
   },
   {
-    "Id":  "statline_1671",
+    "Id":  "StatlineMountWdgBattleshrine",
     "Name":  "Wretched One (2)",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  null,
                "Off":  null,
                "Str":  "4",
-               "AP":  "0",
-               "Agi":  "1"
+               "AP":  "1",
+               "Agi":  "4"
              },
     "Children":  [
              {
@@ -1109,7 +1115,7 @@
            ]
   },
   {
-    "Id":  "statline_1672",
+    "Id":  "StatlineGlobalWdgSorcererWastelandBehemoth",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1138,19 +1144,19 @@
            ]
   },
   {
-    "Id":  "statline_1673",
+    "Id":  "StatlineDefensiveWdgWastelandBehemoth",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "7",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1674",
+    "Id":  "StatlineGlobalWdgSorcererWastelandDragon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1185,19 +1191,19 @@
            ]
   },
   {
-    "Id":  "statline_1675",
+    "Id":  "StatlineDefensiveWdgSorcererWastelandDragon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "5",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1676",
+    "Id":  "StatlineGlobalWdgBarbarianChief",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1217,19 +1223,19 @@
            ]
   },
   {
-    "Id":  "statline_1677",
+    "Id":  "StatlineDefensiveWdgBarbarianChief",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1678",
+    "Id":  "StatlineOffensiveWdgBarbarianChief",
     "Name":  "Barbarian Chief",
     "Type":  "Statline",
     "Attributes":  {
@@ -1252,7 +1258,7 @@
            ]
   },
   {
-    "Id":  "statline_1679",
+    "Id":  "StatlineGlobalWdgBarbarianChiefWarDais",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1265,23 +1271,26 @@
     "Children":  [
              {
                "Id":  "rulebook-courageous"
+             },
+             {
+               "Id":  "rulebook-light_troops"
              }
            ]
   },
   {
-    "Id":  "statline_1680",
+    "Id":  "StatlineDefensiveWdgBarbarianChiefWarDais",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1681",
+    "Id":  "StatlineGlobalWdgBarbarianChiefBlackSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1301,19 +1310,19 @@
            ]
   },
   {
-    "Id":  "statline_1682",
+    "Id":  "StatlineDefensiveWdgBarbarianChiefBlackSteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1683",
+    "Id":  "StatlineGlobalWdgBarbarianChiefShadowChaser",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1343,19 +1352,19 @@
            ]
   },
   {
-    "Id":  "statline_1684",
+    "Id":  "StatlineDefensiveWdgBarbarianChiefShadowChaser",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1685",
+    "Id":  "StatlineMountWdgShadowChaser",
     "Name":  "Shadow Chaser",
     "Type":  "Statline",
     "Attributes":  {
@@ -1372,7 +1381,7 @@
            ]
   },
   {
-    "Id":  "statline_1686",
+    "Id":  "StatlineGlobalWdgBarbarianChiefDarkChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1398,19 +1407,19 @@
            ]
   },
   {
-    "Id":  "statline_1687",
+    "Id":  "StatlineDefensiveWdgBarbarianChiefDarkChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1688",
+    "Id":  "StatlineGlobalWdgBarbarianChiefChimera",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1436,19 +1445,19 @@
            ]
   },
   {
-    "Id":  "statline_1689",
+    "Id":  "StatlineDefensiveWdgBarbarianChiefChimera",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1690",
+    "Id":  "StatlineGlobalWdgBarbarianChiefWastelandBehemoth",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1477,7 +1486,7 @@
            ]
   },
   {
-    "Id":  "statline_1691",
+    "Id":  "StatlineGlobalWdgFeldrakAncestor",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1506,14 +1515,14 @@
            ]
   },
   {
-    "Id":  "statline_1692",
+    "Id":  "StatlineDefensiveWdgFeldrakAncestor",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "8",
                "Def":  "6",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1524,7 +1533,7 @@
            ]
   },
   {
-    "Id":  "statline_1693",
+    "Id":  "StatlineOffensiveWdgFeldrakAncestor",
     "Name":  "Feldrak Ancestor",
     "Type":  "Statline",
     "Attributes":  {
@@ -1559,7 +1568,7 @@
            ]
   },
   {
-    "Id":  "statline_1694",
+    "Id":  "StatlineGlobalWdgJoulgrimTheGiving",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1607,25 +1616,25 @@
            ]
   },
   {
-    "Id":  "statline_1695",
+    "Id":  "StatlineDefensiveWdgJoulgrimTheGiving",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "6",
+               "HP":  "5",
                "Def":  "8",
                "Res":  "5",
-               "Arm":  "3",
-               "Aeg":  "4"
+               "Arm":  "3+",
+               "Aeg":  "-"
              },
     "Children":  [
              {
-               "Id":  "rulebook-aegis",
-               "Info":  "(4+)"
+               "Id":  "rulebook-hard_target",
+               "Info":  "(1)"
              }
            ]
   },
   {
-    "Id":  "statline_1696",
+    "Id":  "StatlineOffensiveWdgJoulgrimTheGiving",
     "Name":  "Joulgrim, the Giving",
     "Type":  "Statline",
     "Attributes":  {
@@ -1648,7 +1657,7 @@
            ]
   },
   {
-    "Id":  "statline_1697",
+    "Id":  "StatlineChassisWdgJoulgrimTheGiving",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -1669,7 +1678,7 @@
            ]
   },
   {
-    "Id":  "statline_1698",
+    "Id":  "StatlineGlobalWdgMravenTheChimerical",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1702,14 +1711,14 @@
            ]
   },
   {
-    "Id":  "statline_1699",
+    "Id":  "StatlineDefensiveWdgMravenTheChimerical",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "6",
-               "Res":  "6",
-               "Arm":  "4",
+               "Res":  "5",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1722,13 +1731,13 @@
            ]
   },
   {
-    "Id":  "statline_1700",
+    "Id":  "StatlineOffensiveWdgMravenTheChimerical",
     "Name":  "Mraven",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "5",
                "Off":  "7",
-               "Str":  "6",
+               "Str":  "5",
                "AP":  "2",
                "Agi":  "5"
              },
@@ -1752,7 +1761,7 @@
            ]
   },
   {
-    "Id":  "statline_1701",
+    "Id":  "StatlineGlobalWdgWarriors",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1772,14 +1781,14 @@
            ]
   },
   {
-    "Id":  "statline_1702",
+    "Id":  "StatlineDefensiveWdgWarriors",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1792,7 +1801,7 @@
            ]
   },
   {
-    "Id":  "statline_1703",
+    "Id":  "StatlineOffensiveWdgWarriors",
     "Name":  "Warrior",
     "Type":  "Statline",
     "Attributes":  {
@@ -1812,7 +1821,7 @@
            ]
   },
   {
-    "Id":  "statline_1704",
+    "Id":  "StatlineGlobalWdgFallen",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1838,14 +1847,14 @@
            ]
   },
   {
-    "Id":  "statline_1705",
+    "Id":  "StatlineDefensiveWdgFallen",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
-               "Def":  "2",
+               "Def":  "3",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1855,7 +1864,7 @@
            ]
   },
   {
-    "Id":  "statline_1706",
+    "Id":  "StatlineOffensiveWdgFallen",
     "Name":  "Fallen",
     "Type":  "Statline",
     "Attributes":  {
@@ -1870,6 +1879,9 @@
                "Id":  "rulebook-paired_weapons"
              },
              {
+               "Id":  "rulebook-fury"
+             },
+             {
                "Id":  "rule_tag_metal_armour"
              },
              {
@@ -1878,7 +1890,7 @@
            ]
   },
   {
-    "Id":  "statline_1707",
+    "Id":  "StatlineGlobalWdgBarbarians",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1895,19 +1907,19 @@
            ]
   },
   {
-    "Id":  "statline_1708",
+    "Id":  "StatlineDefensiveWdgBarbarians",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1709",
+    "Id":  "StatlineOffensiveWdgBarbarians",
     "Name":  "Barbarian",
     "Type":  "Statline",
     "Attributes":  {
@@ -1927,7 +1939,7 @@
            ]
   },
   {
-    "Id":  "statline_1710",
+    "Id":  "StatlineGlobalWdgBarbarianHorsemen",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1947,14 +1959,14 @@
            ]
   },
   {
-    "Id":  "statline_1711",
+    "Id":  "StatlineDefensiveWdgBarbarianHorsemen",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1964,7 +1976,7 @@
            ]
   },
   {
-    "Id":  "statline_1712",
+    "Id":  "StatlineOffensiveWdgBarbarianHorsemen",
     "Name":  "Barbarian Horseman",
     "Type":  "Statline",
     "Attributes":  {
@@ -1984,7 +1996,7 @@
            ]
   },
   {
-    "Id":  "statline_1713",
+    "Id":  "StatlineGlobalWdgWarhounds",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2010,19 +2022,19 @@
            ]
   },
   {
-    "Id":  "statline_1714",
+    "Id":  "StatlineDefensiveWdgWarhounds",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1715",
+    "Id":  "StatlineOffensiveWdgWarhounds",
     "Name":  "Warhound",
     "Type":  "Statline",
     "Attributes":  {
@@ -2042,7 +2054,7 @@
            ]
   },
   {
-    "Id":  "statline_1716",
+    "Id":  "StatlineGlobalWdgWarriorKnights",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2065,14 +2077,14 @@
            ]
   },
   {
-    "Id":  "statline_1717",
+    "Id":  "StatlineDefensiveWdgWarriorKnights",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2085,7 +2097,7 @@
            ]
   },
   {
-    "Id":  "statline_1718",
+    "Id":  "StatlineOffensiveWdgWarriorKnights",
     "Name":  "Warrior Rider",
     "Type":  "Statline",
     "Attributes":  {
@@ -2105,7 +2117,7 @@
            ]
   },
   {
-    "Id":  "statline_1719",
+    "Id":  "StatlineGlobalWdgWarriorChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2134,14 +2146,14 @@
            ]
   },
   {
-    "Id":  "statline_1720",
+    "Id":  "StatlineDefensiveWdgWarriorChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2151,7 +2163,7 @@
            ]
   },
   {
-    "Id":  "statline_1721",
+    "Id":  "StatlineCrewWdgWarriorChariot",
     "Name":  "Warrior Crew (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2174,7 +2186,7 @@
            ]
   },
   {
-    "Id":  "statline_1722",
+    "Id":  "StatlineGlobalWdgChosen",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2194,14 +2206,14 @@
            ]
   },
   {
-    "Id":  "statline_1723",
+    "Id":  "StatlineDefensiveWdgChosen",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "2",
                "Def":  "6",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2214,7 +2226,7 @@
            ]
   },
   {
-    "Id":  "statline_1724",
+    "Id":  "StatlineOffensiveWdgChosen",
     "Name":  "Chosen",
     "Type":  "Statline",
     "Attributes":  {
@@ -2238,7 +2250,7 @@
            ]
   },
   {
-    "Id":  "statline_1725",
+    "Id":  "StatlineGlobalWdgChosenKnights",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2261,14 +2273,14 @@
            ]
   },
   {
-    "Id":  "statline_1726",
+    "Id":  "StatlineDefensiveWdgChosenKnights",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "4",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2278,7 +2290,7 @@
            ]
   },
   {
-    "Id":  "statline_1727",
+    "Id":  "StatlineOffensiveWdgChosenKnights",
     "Name":  "Chosen Rider",
     "Type":  "Statline",
     "Attributes":  {
@@ -2301,7 +2313,7 @@
            ]
   },
   {
-    "Id":  "statline_1728",
+    "Id":  "StatlineGlobalWdgChosenChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2330,14 +2342,14 @@
            ]
   },
   {
-    "Id":  "statline_1729",
+    "Id":  "StatlineDefensiveWdgChosenChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2347,7 +2359,7 @@
            ]
   },
   {
-    "Id":  "statline_1730",
+    "Id":  "StatlineCrewWdgChosenChariot",
     "Name":  "Chosen Crew (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2370,7 +2382,7 @@
            ]
   },
   {
-    "Id":  "statline_1731",
+    "Id":  "StatlineOffensiveWdgChosenChariot",
     "Name":  "Karkadan",
     "Type":  "Statline",
     "Attributes":  {
@@ -2387,7 +2399,7 @@
            ]
   },
   {
-    "Id":  "statline_1732",
+    "Id":  "StatlineGlobalWdgChimera",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2413,19 +2425,19 @@
            ]
   },
   {
-    "Id":  "statline_1733",
+    "Id":  "StatlineDefensiveWdgChimera",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_3648",
+    "Id":  "StatlineOffensiveWdgChimera",
     "Name":  "Chimera",
     "Type":  "Statline",
     "Attributes":  {
@@ -2446,7 +2458,7 @@
            ]
   },
   {
-    "Id":  "statline_1734",
+    "Id":  "StatlineGlobalWdgWretchedOnes",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2485,14 +2497,14 @@
            ]
   },
   {
-    "Id":  "statline_1735",
+    "Id":  "StatlineDefensiveWdgWretchedOnes",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "4",
+               "HP":  "3",
                "Def":  "2",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2503,7 +2515,7 @@
            ]
   },
   {
-    "Id":  "statline_1736",
+    "Id":  "StatlineOffensiveWdgWretchedOnes",
     "Name":  "Wretched One",
     "Type":  "Statline",
     "Attributes":  {
@@ -2524,7 +2536,7 @@
            ]
   },
   {
-    "Id":  "statline_1737",
+    "Id":  "StatlineGlobalWdgForsworn",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2551,14 +2563,14 @@
            ]
   },
   {
-    "Id":  "statline_1738",
+    "Id":  "StatlineDefensiveWdgForsworn",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2571,7 +2583,7 @@
            ]
   },
   {
-    "Id":  "statline_1739",
+    "Id":  "StatlineOffensiveWdgForsworn",
     "Name":  "Forsworn",
     "Type":  "Statline",
     "Attributes":  {
@@ -2591,7 +2603,7 @@
            ]
   },
   {
-    "Id":  "statline_1740",
+    "Id":  "StatlineGlobalWdgFeldraks",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2614,14 +2626,14 @@
            ]
   },
   {
-    "Id":  "statline_1741",
+    "Id":  "StatlineDefensiveWdgFeldraks",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2632,7 +2644,7 @@
            ]
   },
   {
-    "Id":  "statline_1742",
+    "Id":  "StatlineOffensiveWdgFeldraks",
     "Name":  "Feldrak",
     "Type":  "Statline",
     "Attributes":  {
@@ -2663,7 +2675,7 @@
            ]
   },
   {
-    "Id":  "statline_1743",
+    "Id":  "StatlineGlobalWdgBattleshrine",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2693,14 +2705,14 @@
            ]
   },
   {
-    "Id":  "statline_1744",
+    "Id":  "StatlineDefensiveWdgBattleshrine",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2711,15 +2723,15 @@
            ]
   },
   {
-    "Id":  "statline_1745",
+    "Id":  "StatlineOffensiveWdgBattleshrine",
     "Name":  "Shrine Priest",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "1",
+               "Att":  "2",
                "Off":  "4",
-               "Str":  "3",
-               "AP":  "0",
-               "Agi":  "3"
+               "Str":  "4",
+               "AP":  "1",
+               "Agi":  "4"
              },
     "Children":  [
              {
@@ -2728,7 +2740,7 @@
            ]
   },
   {
-    "Id":  "statline_1746",
+    "Id":  "StatlineGlobalWdgFlayers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2757,18 +2769,24 @@
              {
                "Id":  "rulebook-vanguard",
                "Info":  "(3\" Mob)"
+             },
+             {
+               "Id":  "rulebook-rally_and_shoot"
+             },
+             {
+               "Id":  "rulebook-hit_and_run"
              }
            ]
   },
   {
-    "Id":  "statline_1747",
+    "Id":  "StatlineDefensiveWdgFlayers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2778,7 +2796,7 @@
            ]
   },
   {
-    "Id":  "statline_1748",
+    "Id":  "StatlineOffensiveWdgFlayers",
     "Name":  "Flayer",
     "Type":  "Statline",
     "Attributes":  {
@@ -2798,7 +2816,7 @@
            ]
   },
   {
-    "Id":  "statline_1749",
+    "Id":  "StatlineGlobalWdgHellmaw",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2827,14 +2845,14 @@
            ]
   },
   {
-    "Id":  "statline_1750",
+    "Id":  "StatlineDefensiveWdgHellmaw",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "6",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2845,7 +2863,7 @@
            ]
   },
   {
-    "Id":  "statline_1751",
+    "Id":  "StatlineOffensiveWdgHellmaw",
     "Name":  "Hellmaw",
     "Type":  "Statline",
     "Attributes":  {
@@ -2865,7 +2883,7 @@
            ]
   },
   {
-    "Id":  "statline_1752",
+    "Id":  "StatlineGlobalWdgForsakenOne",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2901,14 +2919,14 @@
            ]
   },
   {
-    "Id":  "statline_1753",
+    "Id":  "StatlineDefensiveWdgForsakenOne",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "7",
                "Def":  "2",
                "Res":  "6",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2919,7 +2937,7 @@
            ]
   },
   {
-    "Id":  "statline_1754",
+    "Id":  "StatlineOffensiveWdgForsakenOne",
     "Name":  "Forsaken One",
     "Type":  "Statline",
     "Attributes":  {
@@ -2940,7 +2958,7 @@
            ]
   },
   {
-    "Id":  "statline_1755",
+    "Id":  "StatlineGlobalWdgMaraudingGiant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2969,19 +2987,19 @@
            ]
   },
   {
-    "Id":  "statline_1756",
+    "Id":  "StatlineDefensiveWdgMaraudingGiant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "7",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_1757",
+    "Id":  "StatlineOffensiveWdgMaraudingGiant",
     "Name":  "Marauding Giant",
     "Type":  "Statline",
     "Attributes":  {
@@ -3001,26 +3019,23 @@
              },
              {
                "Id":  "rule_tag_giant"
-             },
-             {
-               "Id":  "rule_tag_light_armour"
              }
            ]
   },
   {
-    "Id":  "statline_3756",
+    "Id":  "StatlineDefensiveWdgMaraudingGiantBigBrother",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "9",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_3757",
+    "Id":  "StatlineOffensiveWdgMaraudingGiantBigBrother",
     "Name":  "Marauding Giant",
     "Type":  "Statline",
     "Attributes":  {
@@ -3047,7 +3062,7 @@
            ]
   },
   {
-    "Id":  "statline_1758",
+    "Id":  "StatlineGlobalWdgFeldrakElder",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3073,14 +3088,14 @@
            ]
   },
   {
-    "Id":  "statline_1759",
+    "Id":  "StatlineDefensiveWdgFeldrakElder",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "5",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3091,7 +3106,7 @@
            ]
   },
   {
-    "Id":  "statline_1760",
+    "Id":  "StatlineOffensiveWdgFeldrakElder",
     "Name":  "Feldrak Elder",
     "Type":  "Statline",
     "Attributes":  {
@@ -3118,6 +3133,47 @@
              },
              {
                "Id":  "rule_tag_feldrak"
+             }
+           ]
+  },
+  {
+    "Id": "StatlineChassisWdgBarbarianChiefDarkChariot",
+    "Name": "Chassis",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": null,
+      "Off": null,
+      "Str": "5",
+      "AP": "2",
+      "Agi": null
+    },
+    "Children": [
+      {
+        "Id": "rulebook-impact_hits",
+        "Info": "(D6)"
+      },
+      {
+        "Id": "rule_tag_construct"
+      }
+    ]
+  },
+  {
+    "Id":  "StatlineMountWdgJoulgrimTheGiving",
+    "Name":  "Hellsteed (2)",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Att":  "1",
+               "Off":  "3",
+               "Str":  "3",
+               "AP":  "0",
+               "Agi":  "3"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-magical_attacks"
+             },
+             {
+               "Id":  "rule_tag_mount"
              }
            ]
   }

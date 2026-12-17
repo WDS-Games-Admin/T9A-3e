@@ -1,6 +1,6 @@
 [
   {
-    "Id":  "statline_401",
+    "Id":  "StatlineGlobalEosMarshal",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -20,19 +20,19 @@
            ]
   },
   {
-    "Id":  "statline_402",
+    "Id":  "StatlineDefensiveEosMarshal",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_403",
+    "Id":  "StatlineOffensiveEosMarshal",
     "Name":  "Marshal",
     "Type":  "Statline",
     "Attributes":  {
@@ -52,7 +52,7 @@
            ]
   },
   {
-    "Id":  "statline_404",
+    "Id":  "StatlineGlobalEosMarshalHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -75,19 +75,19 @@
            ]
   },
   {
-    "Id":  "statline_405",
+    "Id":  "StatlineDefensiveEosHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_406",
+    "Id":  "StatlineMountEosHorse",
     "Name":  "Horse",
     "Type":  "Statline",
     "Attributes":  {
@@ -104,14 +104,14 @@
            ]
   },
   {
-    "Id":  "statline_407",
+    "Id":  "StatlineGlobalEosMarshalRidingPegasus",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "8",
                "Mob":  "8",
                "Dis":  "8",
-               "Hgt":  "3",
+               "Hgt":  "2",
                "Rsr":  "-"
              },
     "Children":  [
@@ -126,18 +126,21 @@
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "eos-lead_the_charge"
              }
            ]
   },
   {
-    "Id":  "statline_408",
+    "Id":  "StatlineDefensiveEosMarshalRidingPegasus",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -148,8 +151,8 @@
            ]
   },
   {
-    "Id":  "statline_409",
-    "Name":  "Pegasus",
+    "Id":  "StatlineMountEosRidingPegasus",
+    "Name":  "Riding Pegasus",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "2",
@@ -168,48 +171,7 @@
            ]
   },
   {
-    "Id":  "statline_410",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Cha":  "8",
-               "Mob":  "8",
-               "Dis":  "8",
-               "Hgt":  "4",
-               "Rsr":  "-"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-disciplined"
-             },
-             {
-               "Id":  "rulebook-fly"
-             },
-             {
-               "Id":  "rulebook-light_troops"
-             },
-             {
-               "Id":  "rulebook-solitary"
-             },
-             {
-               "Id":  "rulebook-swiftstride"
-             }
-           ]
-  },
-  {
-    "Id":  "statline_411",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "HP":  "5",
-               "Def":  "5",
-               "Res":  "5",
-               "Arm":  "4",
-               "Aeg":  "-"
-             }
-  },
-  {
-    "Id":  "statline_412",
+    "Id":  "StatlineMountEosGreatGriffon",
     "Name":  "Great Griffon",
     "Type":  "Statline",
     "Attributes":  {
@@ -225,9 +187,6 @@
                "Info":  "(D3)"
              },
              {
-               "Id":  "eos-trained_ferocity"
-             },
-             {
                "Id":  "rule_tag_beast"
              },
              {
@@ -236,7 +195,7 @@
            ]
   },
   {
-    "Id":  "statline_413",
+    "Id":  "StatlineGlobalEosMarshalCommandingDragon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -264,23 +223,26 @@
              },
              {
                "Id":  "rulebook-terror"
+             },
+             {
+               "Id":  "eos-lead_the_charge"
              }
            ]
   },
   {
-    "Id":  "statline_414",
+    "Id":  "StatlineDefensiveEosMarshalCommandingDragon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "5",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_415",
+    "Id":  "StatlineMountEosMarshalCommandingDragon",
     "Name":  "Commanding Dragon",
     "Type":  "Statline",
     "Attributes":  {
@@ -311,7 +273,7 @@
            ]
   },
   {
-    "Id":  "statline_416",
+    "Id":  "StatlineGlobalEosKnightCommander",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -334,19 +296,19 @@
            ]
   },
   {
-    "Id":  "statline_417",
+    "Id":  "StatlineDefensiveEosKnightCommander",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_418",
+    "Id":  "StatlineOffensiveEosKnightCommander",
     "Name":  "Knight Commander",
     "Type":  "Statline",
     "Attributes":  {
@@ -366,7 +328,7 @@
            ]
   },
   {
-    "Id":  "statline_419",
+    "Id":  "StatlineGlobalEosKnightCommanderHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -389,19 +351,19 @@
            ]
   },
   {
-    "Id":  "statline_420",
+    "Id":  "StatlineDefensiveEosKnightCommanderHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "4",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_421",
+    "Id":  "StatlineGlobalEosKnightCommanderYoungGriffon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -420,23 +382,26 @@
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "eos-lead_the_charge"
              }
            ]
   },
   {
-    "Id":  "statline_422",
+    "Id":  "StatlineDefensiveEosKnightCommanderYoungGriffon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "6",
                "Res":  "4",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_423",
+    "Id":  "StatlineMountEosYoungGriffon",
     "Name":  "Young Griffon",
     "Type":  "Statline",
     "Attributes":  {
@@ -460,7 +425,7 @@
            ]
   },
   {
-    "Id":  "statline_424",
+    "Id":  "StatlineGlobalEosBattlefieldWizard",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -477,19 +442,19 @@
            ]
   },
   {
-    "Id":  "statline_425",
+    "Id":  "StatlineDefensiveEosBattlefieldWizard",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_426",
+    "Id":  "StatlineOffensiveEosBattlefieldWizard",
     "Name":  "Battlefield Wizard",
     "Type":  "Statline",
     "Attributes":  {
@@ -506,7 +471,7 @@
            ]
   },
   {
-    "Id":  "statline_427",
+    "Id":  "StatlineGlobalEosBattlefieldWizardHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -526,26 +491,26 @@
            ]
   },
   {
-    "Id":  "statline_428",
+    "Id":  "StatlineDefensiveEosBattlefieldWizardHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_429",
+    "Id":  "StatlineGlobalEosBattlefieldWizardRidingPegasus",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "8",
                "Mob":  "8",
                "Dis":  "7",
-               "Hgt":  "3",
+               "Hgt":  "2",
                "Rsr":  "-"
              },
     "Children":  [
@@ -557,18 +522,21 @@
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "eos-lead_the_charge"
              }
            ]
   },
   {
-    "Id":  "statline_430",
+    "Id":  "StatlineDefensiveEosBattlefieldWizardRidingPegasus",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -579,7 +547,7 @@
            ]
   },
   {
-    "Id":  "statline_431",
+    "Id":  "StatlineGlobalEosBattlefieldWizardGreatGriffon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -601,23 +569,26 @@
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "eos-lead_the_charge"
              }
            ]
   },
   {
-    "Id":  "statline_432",
+    "Id":  "StatlineDefensiveEosBattlefieldWizardGreatGriffon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_433",
+    "Id":  "StatlineGlobalEosBattlefieldWizardArcaneEngine",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -647,19 +618,19 @@
            ]
   },
   {
-    "Id":  "statline_434",
+    "Id":  "StatlineDefensiveEosBattlefieldWizardArcaneEngine",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_435",
+    "Id":  "StatlineMountEosArcaneEngine",
     "Name":  "Horse (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -676,7 +647,7 @@
            ]
   },
   {
-    "Id":  "statline_436",
+    "Id":  "StatlineGlobalEosPrelate",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -696,19 +667,19 @@
            ]
   },
   {
-    "Id":  "statline_437",
+    "Id":  "StatlineDefensiveEosPrelate",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_438",
+    "Id":  "StatlineOffensiveEosPrelate",
     "Name":  "Prelate",
     "Type":  "Statline",
     "Attributes":  {
@@ -731,7 +702,7 @@
            ]
   },
   {
-    "Id":  "statline_439",
+    "Id":  "StatlineGlobalEosPrelateHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -754,19 +725,19 @@
            ]
   },
   {
-    "Id":  "statline_440",
+    "Id":  "StatlineDefensiveEosPrelateHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_441",
+    "Id":  "StatlineGlobalEosPrelateAltarOfBattle",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -798,14 +769,14 @@
            ]
   },
   {
-    "Id":  "statline_442",
+    "Id":  "StatlineDefensiveEosPrelateAltarOfBattle",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -816,7 +787,7 @@
            ]
   },
   {
-    "Id":  "statline_443",
+    "Id":  "StatlineGlobalEosArtificer",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -828,7 +799,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-light_troops"
@@ -843,19 +814,19 @@
            ]
   },
   {
-    "Id":  "statline_444",
+    "Id":  "StatlineDefensiveEosArtificer",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_445",
+    "Id":  "StatlineOffensiveEosArtificer",
     "Name":  "Artificer",
     "Type":  "Statline",
     "Attributes":  {
@@ -875,7 +846,7 @@
            ]
   },
   {
-    "Id":  "statline_446",
+    "Id":  "StatlineGlobalEosArtificerHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -887,7 +858,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-engineer",
@@ -905,19 +876,19 @@
            ]
   },
   {
-    "Id":  "statline_447",
+    "Id":  "StatlineDefensiveEosArtificerHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_448",
+    "Id":  "StatlineGlobalEosInquisitor",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -929,7 +900,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-exclusive",
@@ -944,19 +915,19 @@
            ]
   },
   {
-    "Id":  "statline_449",
+    "Id":  "StatlineDefensiveEosInquisitor",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_450",
+    "Id":  "StatlineOffensiveEosInquisitor",
     "Name":  "Inquisitor",
     "Type":  "Statline",
     "Attributes":  {
@@ -988,7 +959,7 @@
            ]
   },
   {
-    "Id":  "statline_451",
+    "Id":  "StatlineGlobalEosInquisitorHorse",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1000,7 +971,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-exclusive",
@@ -1018,7 +989,7 @@
            ]
   },
   {
-    "Id":  "statline_452",
+    "Id":  "StatlineGlobalEosHeinrichFalkenbach",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1039,9 +1010,6 @@
                "Id":  "rulebook-fearless"
              },
              {
-               "Id":  "rulebook-general"
-             },
-             {
                "Id":  "eos-imperial_authority"
              },
              {
@@ -1050,14 +1018,14 @@
            ]
   },
   {
-    "Id":  "statline_453",
+    "Id":  "StatlineDefensiveEosHeinrichFalkenbach",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -1071,7 +1039,7 @@
            ]
   },
   {
-    "Id":  "statline_454",
+    "Id":  "StatlineOffensiveEosHeinrichFalkenbach",
     "Name":  "Heinrich Falkenbach",
     "Type":  "Statline",
     "Attributes":  {
@@ -1109,7 +1077,7 @@
            ]
   },
   {
-    "Id":  "statline_455",
+    "Id":  "StatlineGlobalEosBrotherTomaz",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1121,7 +1089,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-captain"
@@ -1148,14 +1116,14 @@
            ]
   },
   {
-    "Id":  "statline_456",
+    "Id":  "StatlineDefensiveEosBrotherTomaz",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1169,7 +1137,7 @@
            ]
   },
   {
-    "Id":  "statline_457",
+    "Id":  "StatlineOffensiveEosBrotherTomaz",
     "Name":  "Brother Tomaz",
     "Type":  "Statline",
     "Attributes":  {
@@ -1192,7 +1160,7 @@
            ]
   },
   {
-    "Id":  "statline_458",
+    "Id":  "StatlineGlobalEosStateInfantry",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1209,14 +1177,14 @@
            ]
   },
   {
-    "Id":  "statline_459",
+    "Id":  "StatlineDefensiveEosStateInfantry",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1226,7 +1194,7 @@
            ]
   },
   {
-    "Id":  "statline_460",
+    "Id":  "StatlineOffensiveEosStateInfantry",
     "Name":  "State Infantry",
     "Type":  "Statline",
     "Attributes":  {
@@ -1246,7 +1214,7 @@
            ]
   },
   {
-    "Id":  "statline_461",
+    "Id":  "StatlineGlobalEosStateDetachment",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1266,14 +1234,14 @@
            ]
   },
   {
-    "Id":  "statline_462",
+    "Id":  "StatlineDefensiveEosStateDetachment",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1283,7 +1251,7 @@
            ]
   },
   {
-    "Id":  "statline_463",
+    "Id":  "StatlineOffensiveEosStateDetachment",
     "Name":  "State Detachment",
     "Type":  "Statline",
     "Attributes":  {
@@ -1303,7 +1271,7 @@
            ]
   },
   {
-    "Id":  "statline_464",
+    "Id":  "StatlineGlobalEosStateMarksmen",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1323,19 +1291,19 @@
            ]
   },
   {
-    "Id":  "statline_465",
+    "Id":  "StatlineDefensiveEosStateMarksmen",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_466",
+    "Id":  "StatlineOffensiveEosStateMarksmen",
     "Name":  "State Marksman",
     "Type":  "Statline",
     "Attributes":  {
@@ -1352,7 +1320,7 @@
            ]
   },
   {
-    "Id":  "statline_467",
+    "Id":  "StatlineGlobalEosLocalMilitia",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1375,19 +1343,19 @@
            ]
   },
   {
-    "Id":  "statline_468",
+    "Id":  "StatlineDefensiveEosLocalMilitia",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_469",
+    "Id":  "StatlineOffensiveEosLocalMilitia",
     "Name":  "Local Militia",
     "Type":  "Statline",
     "Attributes":  {
@@ -1415,7 +1383,7 @@
            ]
   },
   {
-    "Id":  "statline_2467",
+    "Id":  "StatlineGlobalEosLocalMilitiaIrregulars",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1441,14 +1409,14 @@
            ]
   },
   {
-    "Id":  "statline_2468",
+    "Id":  "StatlineDefensiveEosLocalMilitiaIrregulars",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1458,7 +1426,7 @@
            ]
   },
   {
-    "Id":  "statline_470",
+    "Id":  "StatlineGlobalEosElectoralCavalry",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1475,19 +1443,19 @@
            ]
   },
   {
-    "Id":  "statline_471",
+    "Id":  "StatlineDefensiveEosElectoralCavalry",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_472",
+    "Id":  "StatlineOffensiveEosElectoralCavalry",
     "Name":  "Knight",
     "Type":  "Statline",
     "Attributes":  {
@@ -1507,7 +1475,7 @@
            ]
   },
   {
-    "Id":  "statline_473",
+    "Id":  "StatlineGlobalEosKnightlyOrders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1524,19 +1492,24 @@
            ]
   },
   {
-    "Id":  "statline_474",
+    "Id":  "StatlineDefensiveEosKnightlyOrders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-shield"
              }
+           ]
   },
   {
-    "Id":  "statline_475",
+    "Id":  "StatlineOffensiveEosKnightlyOrders",
     "Name":  "Knight",
     "Type":  "Statline",
     "Attributes":  {
@@ -1548,6 +1521,15 @@
              },
     "Children":  [
              {
+               "Id":  "rulebook-weapon_master"
+             },
+             {
+               "Id":  "rulebook-lance"
+             },
+             {
+               "Id":  "eos-cavalry_pick"
+             },
+             {
                "Id":  "rule_tag_human"
              },
              {
@@ -1556,7 +1538,7 @@
            ]
   },
   {
-    "Id":  "statline_476",
+    "Id":  "StatlineGlobalEosImperialGuard",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1580,14 +1562,14 @@
            ]
   },
   {
-    "Id":  "statline_477",
+    "Id":  "StatlineDefensiveEosImperial",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1597,7 +1579,7 @@
            ]
   },
   {
-    "Id":  "statline_478",
+    "Id":  "StatlineOffensiveEosImperial",
     "Name":  "Imperial Guard",
     "Type":  "Statline",
     "Attributes":  {
@@ -1617,7 +1599,7 @@
            ]
   },
   {
-    "Id":  "statline_479",
+    "Id":  "StatlineGlobalEosImperialDetachment",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1628,10 +1610,6 @@
                "Rsr":  "-"
              },
     "Children":  [
-             {
-               "Id":  "rulebook-bodyguard",
-               "Info":  "(General, Marshal)"
-             },
              {
                "Id":  "rulebook-disciplined"
              },
@@ -1644,7 +1622,7 @@
            ]
   },
   {
-    "Id":  "statline_480",
+    "Id":  "StatlineGlobalEosKnightsOfTheSunGriffon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1664,14 +1642,14 @@
            ]
   },
   {
-    "Id":  "statline_481",
+    "Id":  "StatlineDefensiveEosKnightsOfTheSunGriffon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1681,7 +1659,7 @@
            ]
   },
   {
-    "Id":  "statline_482",
+    "Id":  "StatlineOffensiveEosKnightsOfTheSunGriffon",
     "Name":  "Knight",
     "Type":  "Statline",
     "Attributes":  {
@@ -1701,7 +1679,7 @@
            ]
   },
   {
-    "Id":  "statline_483",
+    "Id":  "StatlineGlobalEosArcaneEngine",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1731,19 +1709,19 @@
            ]
   },
   {
-    "Id":  "statline_484",
+    "Id":  "StatlineDefensiveEosArcaneEngine",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_485",
+    "Id":  "StatlineCrewEosArcaneEngine",
     "Name":  "Crew (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -1760,7 +1738,7 @@
            ]
   },
   {
-    "Id":  "statline_486",
+    "Id":  "StatlineGlobalEosImperialRangers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1798,14 +1776,14 @@
            ]
   },
   {
-    "Id":  "statline_487",
+    "Id":  "StatlineDefensiveEosImperialRangers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1816,7 +1794,7 @@
            ]
   },
   {
-    "Id":  "statline_488",
+    "Id":  "StatlineOffensiveEosImperialRangers",
     "Name":  "Imperial Ranger",
     "Type":  "Statline",
     "Attributes":  {
@@ -1837,7 +1815,7 @@
            ]
   },
   {
-    "Id":  "statline_489",
+    "Id":  "StatlineGlobalEosReiters",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1861,24 +1839,25 @@
                "Id":  "rulebook-swiftstride"
              },
              {
-               "Id":  "rulebook-vanguard"
+               "Id":  "rulebook-vanguard",
+               "Info":  "(3\" Mob)"
              }
            ]
   },
   {
-    "Id":  "statline_490",
+    "Id":  "StatlineDefensiveEosReiters",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_491",
+    "Id":  "StatlineOffensiveEosReiters",
     "Name":  "Reiter",
     "Type":  "Statline",
     "Attributes":  {
@@ -1898,7 +1877,7 @@
            ]
   },
   {
-    "Id":  "statline_492",
+    "Id":  "StatlineGlobalEosBlackpowderArtillery",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1918,19 +1897,19 @@
            ]
   },
   {
-    "Id":  "statline_493",
+    "Id":  "StatlineDefensiveEosBlackpowderArtillery",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_494",
+    "Id":  "StatlineCrewEosBlackpowderArtillery",
     "Name":  "Crew",
     "Type":  "Statline",
     "Attributes":  {
@@ -1951,7 +1930,7 @@
            ]
   },
   {
-    "Id":  "statline_495",
+    "Id":  "StatlineGlobalEosFlagellants",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1991,19 +1970,19 @@
            ]
   },
   {
-    "Id":  "statline_496",
+    "Id":  "StatlineDefensiveEosFlagellants",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_497",
+    "Id":  "StatlineOffensiveEosFlagellants",
     "Name":  "Flagellant",
     "Type":  "Statline",
     "Attributes":  {
@@ -2026,7 +2005,7 @@
            ]
   },
   {
-    "Id":  "statline_498",
+    "Id":  "StatlineGlobalEosSteamTank",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2062,23 +2041,26 @@
              },
              {
                "Id":  "rulebook-unstable"
+             },
+             {
+               "Id":  "rulebook-courageous"
              }
            ]
   },
   {
-    "Id":  "statline_499",
+    "Id":  "StatlineDefensiveEosSteamTank",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "6",
                "Def":  "1",
-               "Res":  "8",
-               "Arm":  "4",
+               "Res":  "6",
+               "Arm":  "1+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_500",
+    "Id":  "StatlineChassisEosSteamTank",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -2106,10 +2088,90 @@
                "Info":  "(3+)"
              },
              {
+               "Id":  "rulebook-impact_hits",
+               "Info":  "(3D3)"
+             },
+             {
                "Id":  "rule_tag_construct"
              },
              {
                "Id":  "rule_tag_metal_armour"
+             }
+           ]
+  },
+  {
+    "Id": "StatlineChassisEosChassis",
+    "Name": "Chassis",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": null,
+      "Off": null,
+      "Str": "5",
+      "AP": "2",
+      "Agi": null
+    },
+    "Children": [
+      {
+        "Id": "rulebook-impact_hits",
+        "Info": "(D6)"
+      },
+      {
+        "Id": "rule_tag_construct"
+      }
+    ]
+  },
+  {
+    "Id":  "StatlineGlobalEosKnightCommanderGreatGriffon",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Cha":  "8",
+               "Mob":  "8",
+               "Dis":  "9",
+               "Hgt":  "4",
+               "Rsr":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-disciplined"
+             },
+             {
+               "Id":  "eos-first_knight"
+             },
+             {
+               "Id":  "rulebook-weapon_master"
+             },
+             {
+               "Id":  "rulebook-fly"
+             },
+             {
+               "Id":  "eos-lead_the_charge"
+             },
+             {
+               "Id":  "rulebook-light_troops"
+             },
+             {
+               "Id":  "rulebook-solitary"
+             },
+             {
+               "Id":  "rulebook-swiftstride"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineDefensiveEosKnightCommanderGreatGriffon",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "HP":  "4",
+               "Def":  "6",
+               "Res":  "5",
+               "Arm":  "3+",
+               "Aeg":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-shield"
              }
            ]
   }

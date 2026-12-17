@@ -1,6 +1,6 @@
 [
   {
-    "Id":  "statline_87",
+    "Id":  "StatlineGlobalDlHarbingerOfFatherChaos",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -26,14 +26,14 @@
            ]
   },
   {
-    "Id":  "statline_88",
+    "Id":  "StatlineDefensiveDlHarbingerOfFatherChaos",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -44,7 +44,7 @@
            ]
   },
   {
-    "Id":  "statline_89",
+    "Id":  "StatlineOffensiveDlHarbingerOfFatherChaos",
     "Name":  "Harbinger",
     "Type":  "Statline",
     "Attributes":  {
@@ -64,7 +64,7 @@
            ]
   },
   {
-    "Id":  "statline_90",
+    "Id":  "StatlineGlobalDlHarbingerOfFatherChaosHellsteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -102,14 +102,14 @@
            ]
   },
   {
-    "Id":  "statline_91",
+    "Id":  "StatlineDefensiveDlHarbingerOfFatherChaosHellsteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -120,7 +120,7 @@
            ]
   },
   {
-    "Id":  "statline_92",
+    "Id":  "StatlineMountDlHellsteed",
     "Name":  "Hellsteed",
     "Type":  "Statline",
     "Attributes":  {
@@ -143,7 +143,7 @@
            ]
   },
   {
-    "Id":  "statline_93",
+    "Id":  "StatlineGlobalDlHarbingerOfFatherChaosGreatBeastOfProphecy",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -166,14 +166,14 @@
            ]
   },
   {
-    "Id":  "statline_94",
+    "Id":  "StatlineDefensiveDlHarbingerOfFatherChaosGreatBeastOfProphecy",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -184,7 +184,7 @@
            ]
   },
   {
-    "Id":  "statline_95",
+    "Id":  "StatlineMountDlHarbingerOfFatherChaosGreatBeastOfProphecy",
     "Name":  "Great Beast",
     "Type":  "Statline",
     "Attributes":  {
@@ -203,12 +203,23 @@
                "Info":  "(1)"
              },
              {
+               "Id":  "rulebook-impact_hits",
+               "Info":  "(2)"
+             },
+             {
+               "Id":  "rulebook-devastating_charge",
+               "Info":  "(+1 Str, +1 AP)"
+             },
+             {
                "Id":  "rule_tag_mount"
+             },
+             {
+               "Id":  "rule_tag_daemon"
              }
            ]
   },
   {
-    "Id":  "statline_96",
+    "Id":  "StatlineGlobalDlHarbingerOfFatherChaosBurningWheel",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -243,14 +254,14 @@
            ]
   },
   {
-    "Id":  "statline_97",
+    "Id":  "StatlineDefensiveDlHarbingerOfFatherChaosBurningWheel",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -265,14 +276,14 @@
            ]
   },
   {
-    "Id":  "statline_98",
+    "Id":  "StatlineMountDlBurningWheel",
     "Name":  "Burning Wheel",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "2",
                "Off":  "3",
                "Str":  "5",
-               "AP":   "2",
+               "AP":  "2",
                "Agi":  "3"
              },
     "Children":  [
@@ -284,11 +295,14 @@
              },
              {
                "Id":  "rule_tag_mount"
+             },
+             {
+               "Id":  "rule_tag_daemon"
              }
            ]
   },
   {
-    "Id":  "statline_99",
+    "Id":  "StatlineGlobalDlHarbingerOfFatherChaosDarkPulpit",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -318,14 +332,14 @@
            ]
   },
   {
-    "Id":  "statline_100",
+    "Id":  "StatlineDefensiveDlHarbingerOfFatherChaosDarkPulpit",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -336,7 +350,7 @@
            ]
   },
   {
-    "Id":  "statline_101",
+    "Id":  "StatlineMountDlDarkPulpit",
     "Name":  "Dark Pulpit",
     "Type":  "Statline",
     "Attributes":  {
@@ -352,11 +366,14 @@
              },
              {
                "Id":  "rule_tag_mount"
+             },
+             {
+               "Id":  "rule_tag_daemon"
              }
            ]
   },
   {
-    "Id":  "statline_102",
+    "Id":  "StatlineGlobalDlKuulimasDeceiver",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -385,14 +402,14 @@
            ]
   },
   {
-    "Id":  "statline_103",
+    "Id":  "StatlineDefensiveDlKuulimasDeceiver",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "4"
              },
     "Children":  [
@@ -403,7 +420,7 @@
            ]
   },
   {
-    "Id":  "statline_104",
+    "Id":  "StatlineOffensiveDlKuulimasDeceiver",
     "Name":  "Kuulima's Deceiver",
     "Type":  "Statline",
     "Attributes":  {
@@ -429,7 +446,7 @@
            ]
   },
   {
-    "Id":  "statline_2102",
+    "Id":  "StatlineGlobalDlKuulimasDeceiverWings",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -461,7 +478,7 @@
            ]
   },
   {
-    "Id":  "statline_105",
+    "Id":  "StatlineGlobalDlMawOfAkaan",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -490,14 +507,14 @@
            ]
   },
   {
-    "Id":  "statline_106",
+    "Id":  "StatlineDefensiveDlMawOfAkaan",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "10",
+               "HP":  "9",
                "Def":  "5",
                "Res":  "6",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "0"
              },
     "Children":  [
@@ -515,7 +532,7 @@
            ]
   },
   {
-    "Id":  "statline_107",
+    "Id":  "StatlineOffensiveDlMawOfAkaan",
     "Name":  "Maw of Akaan",
     "Type":  "Statline",
     "Attributes":  {
@@ -542,7 +559,7 @@
            ]
   },
   {
-    "Id":  "statline_108",
+    "Id":  "StatlineGlobalDlMiserOfSugulag",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -574,29 +591,25 @@
            ]
   },
   {
-    "Id":  "statline_109",
+    "Id":  "StatlineDefensiveDlMiserOfSugulag",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "7",
                "Def":  "7",
-               "Res":  "6",
-               "Arm":  "3",
+               "Res":  "7",
+               "Arm":  "4+",
                "Aeg":  "5"
              },
     "Children":  [
              {
                "Id":  "rulebook-aegis",
                "Info":  "(5+)"
-             },
-             {
-               "Id":  "rulebook-resistance",
-               "Info":  "(against Melee Attacks from models engaged in the Front Facing)"
              }
            ]
   },
   {
-    "Id":  "statline_110",
+    "Id":  "StatlineOffensiveDlMiserOfSugulag",
     "Name":  "Miser of Sugulag",
     "Type":  "Statline",
     "Attributes":  {
@@ -620,7 +633,7 @@
            ]
   },
   {
-    "Id":  "statline_111",
+    "Id":  "StatlineGlobalDlCourtesanOfCibaresh",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -655,14 +668,14 @@
            ]
   },
   {
-    "Id":  "statline_112",
+    "Id":  "StatlineDefensiveDlCourtesanOfCibaresh",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "7",
                "Def":  "7",
                "Res":  "6",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -681,7 +694,7 @@
            ]
   },
   {
-    "Id":  "statline_113",
+    "Id":  "StatlineOffensiveDlCourtesanOfCibaresh",
     "Name":  "Courtesan of Cibaresh",
     "Type":  "Statline",
     "Attributes":  {
@@ -712,7 +725,7 @@
            ]
   },
   {
-    "Id":  "statline_114",
+    "Id":  "StatlineGlobalDlOmenOfSavar",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -741,14 +754,14 @@
            ]
   },
   {
-    "Id":  "statline_115",
+    "Id":  "StatlineDefensiveDlOmenOfSavar",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "9",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -759,7 +772,7 @@
            ]
   },
   {
-    "Id":  "statline_116",
+    "Id":  "StatlineOffensiveDlOmenOfSavar",
     "Name":  "Omen of Savar",
     "Type":  "Statline",
     "Attributes":  {
@@ -787,7 +800,7 @@
            ]
   },
   {
-    "Id":  "statline_117",
+    "Id":  "StatlineGlobalDlOmenOfSavarThroneOfOverwhelmingSplendour",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -828,25 +841,29 @@
            ]
   },
   {
-    "Id":  "statline_118",
+    "Id":  "StatlineDefensiveDlOmenOfSavarThroneOfOverwhelmingSplendour",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "6",
+               "HP":  "5",
                "Def":  "9",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "4"
              },
     "Children":  [
              {
                "Id":  "rulebook-aegis",
                "Info":  "(4+)"
+             },
+             {
+               "Id":  "rulebook-hard_target",
+               "Info":  "(1)"
              }
            ]
   },
   {
-    "Id":  "statline_119",
+    "Id":  "StatlineMountDlThreshingEngine",
     "Name":  "Hellsteed (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -869,7 +886,7 @@
            ]
   },
   {
-    "Id":  "statline_120",
+    "Id":  "StatlineChassisDlOmenOfSavarThroneOfOverwhelmingSplendour",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -893,7 +910,7 @@
            ]
   },
   {
-    "Id":  "statline_121",
+    "Id":  "StatlineGlobalDlSentinelOfNukuja",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -926,14 +943,14 @@
            ]
   },
   {
-    "Id":  "statline_122",
+    "Id":  "StatlineDefensiveDlSentinelOfNukuja",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "5",
                "Res":  "6",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -944,7 +961,7 @@
            ]
   },
   {
-    "Id":  "statline_123",
+    "Id":  "StatlineOffensiveDlSentinelOfNukuja",
     "Name":  "Sentinel of Nukuja",
     "Type":  "Statline",
     "Attributes":  {
@@ -968,7 +985,7 @@
            ]
   },
   {
-    "Id":  "statline_2123",
+    "Id":  "StatlineOffensiveDlSentinelOfNukujaStrixianSpirit",
     "Name":  "Sentinel of Nukuja",
     "Type":  "Statline",
     "Attributes":  {
@@ -996,7 +1013,7 @@
            ]
   },
   {
-    "Id":  "statline_124",
+    "Id":  "StatlineGlobalDlSentinelOfNukujaDarkPulpit",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1036,14 +1053,14 @@
            ]
   },
   {
-    "Id":  "statline_125",
+    "Id":  "StatlineDefensiveDlSentinelOfNukujaDarkPulpit",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "5",
                "Res":  "6",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1054,7 +1071,7 @@
            ]
   },
   {
-    "Id":  "statline_126",
+    "Id":  "StatlineGlobalDlSentinelOfNukujaStrixianSpirit",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1099,14 +1116,14 @@
            ]
   },
   {
-    "Id":  "statline_127",
+    "Id":  "StatlineDefensiveDlSentinelOfNukujaStrixianSpirit",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "7",
                "Def":  "5",
                "Res":  "6",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1117,7 +1134,7 @@
            ]
   },
   {
-    "Id":  "statline_128",
+    "Id":  "StatlineGlobalDlVanadrasScourge",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1149,14 +1166,14 @@
            ]
   },
   {
-    "Id":  "statline_129",
+    "Id":  "StatlineDefensiveDlVanadrasScourge",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "7",
                "Def":  "4",
                "Res":  "6",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1167,7 +1184,7 @@
            ]
   },
   {
-    "Id":  "statline_130",
+    "Id":  "StatlineOffensiveDlVanadrasScourge",
     "Name":  "Vanadra's Scourge",
     "Type":  "Statline",
     "Attributes":  {
@@ -1200,7 +1217,7 @@
            ]
   },
   {
-    "Id":  "statline_131",
+    "Id":  "StatlineGlobalDlTristitia",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1224,9 +1241,6 @@
                "Id":  "dl-growing_despair"
              },
              {
-               "Id":  "rulebook-horror"
-             },
-             {
                "Id":  "rulebook-solitary"
              },
              {
@@ -1245,14 +1259,14 @@
            ]
   },
   {
-    "Id":  "statline_132",
+    "Id":  "StatlineDefensiveDlTristitia",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "7",
                "Def":  "4",
                "Res":  "6",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1267,7 +1281,7 @@
            ]
   },
   {
-    "Id":  "statline_133",
+    "Id":  "StatlineOffensiveDlTristitia",
     "Name":  "Tristitia",
     "Type":  "Statline",
     "Attributes":  {
@@ -1288,7 +1302,7 @@
                "Id":  "rulebook-psychic_attacks"
              },
              {
-               "Id":  "rulebook-stomp_attacks_attack",
+               "Id":  "rulebook-stomp_attack",
                "Info":  "(D6 hits)"
              },
              {
@@ -1297,7 +1311,7 @@
            ]
   },
   {
-    "Id":  "statline_134",
+    "Id":  "StatlineGlobalDlTergonKhan",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1340,55 +1354,36 @@
                "Info":  "(Divination)"
              },
              {
-               "Id":  "rulebook-aegis",
-               "Info":  "(4+, against Magical Attacks ; 5+)"
-             },
-             {
                "Id":  "dl-bronze_backbone",
                "Info":  "(Dominant)"
-             },
-             {
-               "Id":  "rulebook-lethal_strike",
-               "Info":  "(against Characters)"
-             },
-             {
-               "Id":  "rulebook-magical_attacks"
-             },
-             {
-               "Id":  "rulebook-multiple_wounds",
-               "Info":  "(2, against Characters)"
-             },
-             {
-               "Id":  "rulebook-zeal",
-               "Info":  "(Dragons)"
              }
            ]
   },
   {
-    "Id":  "statline_135",
+    "Id":  "StatlineDefensiveDlTergonKhan",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "9",
-               "Res":  "2",
-               "Arm":  "0",
-               "Aeg":  "4"
+               "Res":  "5",
+               "Arm":  "7+",
+               "Aeg":  "5"
              },
     "Children":  [
              {
                "Id":  "rulebook-aegis",
-               "Info":  "(4+, against Magical Attacks ; 5+)"
+               "Info":  "(5+)"
              }
            ]
   },
   {
-    "Id":  "statline_136",
+    "Id":  "StatlineOffensiveDlTergonKhan",
     "Name":  "Tergon Khan",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "3D3+3",
-               "Off":  "3D3+3",
+               "Att":  "D3+3",
+               "Off":  "D6+4",
                "Str":  "6",
                "AP":  "3",
                "Agi":  "6"
@@ -1419,7 +1414,7 @@
            ]
   },
   {
-    "Id":  "statline_137",
+    "Id":  "StatlineGlobalDlTergonKhanHellsteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1479,25 +1474,25 @@
            ]
   },
   {
-    "Id":  "statline_138",
+    "Id":  "StatlineDefensiveDlTergonKhanHellsteed",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "9",
                "Res":  "5",
-               "Arm":  "0",
-               "Aeg":  "4"
+               "Arm":  "7+",
+               "Aeg":  "5"
              },
     "Children":  [
              {
                "Id":  "rulebook-aegis",
-               "Info":  "(4+, against Magical Attacks ; 5+)"
+               "Info":  "(5+)"
              }
            ]
   },
   {
-    "Id":  "statline_139",
+    "Id":  "StatlineGlobalDlTergonKhanGreatBeastOfProphecy",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1542,25 +1537,25 @@
            ]
   },
   {
-    "Id":  "statline_140",
+    "Id":  "StatlineDefensiveDlTergonKhanGreatBeastOfProphecy",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "9",
                "Res":  "5",
-               "Arm":  "0",
-               "Aeg":  "4"
+               "Arm":  "7+",
+               "Aeg":  "5"
              },
     "Children":  [
              {
                "Id":  "rulebook-aegis",
-               "Info":  "(4+, against Magical Attacks ; 5+)"
+               "Info":  "(5+)"
              }
            ]
   },
   {
-    "Id":  "statline_141",
+    "Id":  "StatlineMountDlTergonKhanGreatBeastOfProphecy",
     "Name":  "Great Beast",
     "Type":  "Statline",
     "Attributes":  {
@@ -1587,12 +1582,15 @@
                "Info":  "(1 hit)"
              },
              {
+               "Id":  "rule_tag_daemon"
+             },
+             {
                "Id":  "rule_tag_mount"
              }
            ]
   },
   {
-    "Id":  "statline_142",
+    "Id":  "StatlineGlobalDlImps",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1615,14 +1613,14 @@
            ]
   },
   {
-    "Id":  "statline_143",
+    "Id":  "StatlineDefensiveDlImps",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1633,7 +1631,7 @@
            ]
   },
   {
-    "Id":  "statline_144",
+    "Id":  "StatlineOffensiveDlImps",
     "Name":  "Imp",
     "Type":  "Statline",
     "Attributes":  {
@@ -1657,7 +1655,7 @@
            ]
   },
   {
-    "Id":  "statline_145",
+    "Id":  "StatlineGlobalDlSuccubi",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1680,14 +1678,14 @@
            ]
   },
   {
-    "Id":  "statline_146",
+    "Id":  "StatlineDefensiveDlSuccubi",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1698,7 +1696,7 @@
            ]
   },
   {
-    "Id":  "statline_147",
+    "Id":  "StatlineOffensiveDlSuccubi",
     "Name":  "Succubus",
     "Type":  "Statline",
     "Attributes":  {
@@ -1722,7 +1720,7 @@
            ]
   },
   {
-    "Id":  "statline_148",
+    "Id":  "StatlineGlobalDlLemures",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1745,14 +1743,14 @@
            ]
   },
   {
-    "Id":  "statline_149",
+    "Id":  "StatlineDefensiveDlLemures",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1763,7 +1761,7 @@
            ]
   },
   {
-    "Id":  "statline_150",
+    "Id":  "StatlineOffensiveDlLemures",
     "Name":  "Lemure",
     "Type":  "Statline",
     "Attributes":  {
@@ -1783,7 +1781,7 @@
            ]
   },
   {
-    "Id":  "statline_151",
+    "Id":  "StatlineGlobalDlMyrmidons",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1806,14 +1804,14 @@
            ]
   },
   {
-    "Id":  "statline_152",
+    "Id":  "StatlineDefensiveDlMyrmidons",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1824,7 +1822,7 @@
            ]
   },
   {
-    "Id":  "statline_153",
+    "Id":  "StatlineOffensiveDlMyrmidons",
     "Name":  "Myrmidon",
     "Type":  "Statline",
     "Attributes":  {
@@ -1850,7 +1848,7 @@
            ]
   },
   {
-    "Id":  "statline_154",
+    "Id":  "StatlineGlobalDlEidolons",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1879,14 +1877,14 @@
            ]
   },
   {
-    "Id":  "statline_155",
+    "Id":  "StatlineDefensiveDlEidolons",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1901,7 +1899,7 @@
            ]
   },
   {
-    "Id":  "statline_156",
+    "Id":  "StatlineOffensiveDlEidolons",
     "Name":  "Eidolon",
     "Type":  "Statline",
     "Attributes":  {
@@ -1928,7 +1926,7 @@
            ]
   },
   {
-    "Id":  "statline_157",
+    "Id":  "StatlineGlobalDlHellhounds",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1943,9 +1941,6 @@
                "Id":  "rulebook-fearless"
              },
              {
-               "Id":  "rulebook-horror"
-             },
-             {
                "Id":  "rulebook-supernal"
              },
              {
@@ -1954,14 +1949,14 @@
            ]
   },
   {
-    "Id":  "statline_158",
+    "Id":  "StatlineDefensiveDlHellhounds",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -1972,7 +1967,7 @@
            ]
   },
   {
-    "Id":  "statline_159",
+    "Id":  "StatlineOffensiveDlHellhounds",
     "Name":  "Hellhound",
     "Type":  "Statline",
     "Attributes":  {
@@ -1995,7 +1990,7 @@
            ]
   },
   {
-    "Id":  "statline_160",
+    "Id":  "StatlineGlobalDlThreshingEngine",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2024,14 +2019,14 @@
            ]
   },
   {
-    "Id":  "statline_161",
+    "Id":  "StatlineDefensiveDlThreshingEngine",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2046,7 +2041,7 @@
            ]
   },
   {
-    "Id":  "statline_162",
+    "Id":  "StatlineOffensiveDlThreshingEngine",
     "Name":  "Tiller (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2070,14 +2065,14 @@
            ]
   },
   {
-    "Id":  "statline_2161",
+    "Id":  "StatlineDefensiveDlThreshingEngineHordeThresher",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "6",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2092,7 +2087,7 @@
            ]
   },
   {
-    "Id":  "statline_2162",
+    "Id":  "StatlineOffensiveDlThreshingEngineHordeThresher",
     "Name":  "Tiller (3)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2116,7 +2111,7 @@
            ]
   },
   {
-    "Id":  "statline_2119",
+    "Id":  "StatlineMountDlThreshingEngineHordeThresher",
     "Name":  "Hellsteed (3)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2139,7 +2134,7 @@
            ]
   },
   {
-    "Id":  "statline_2120",
+    "Id":  "StatlineChassisDlThreshingEngineHordeThresher",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -2163,14 +2158,14 @@
            ]
   },
   {
-    "Id":  "statline_3161",
+    "Id":  "StatlineDefensiveDlThreshingEngineLegionThresher",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "8",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2185,7 +2180,7 @@
            ]
   },
   {
-    "Id":  "statline_3162",
+    "Id":  "StatlineOffensiveDlThreshingEngineLegionThresher",
     "Name":  "Tiller (4)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2209,7 +2204,7 @@
            ]
   },
   {
-    "Id":  "statline_3119",
+    "Id":  "StatlineMountDlThreshingEngineLegionThresher",
     "Name":  "Hellsteed (4)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2232,7 +2227,7 @@
            ]
   },
   {
-    "Id":  "statline_3120",
+    "Id":  "StatlineChassisDlThreshingEngineLegionThresher",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -2256,7 +2251,7 @@
            ]
   },
   {
-    "Id":  "statline_4120",
+    "Id":  "StatlineChassisDlThreshingEngine",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -2280,7 +2275,7 @@
            ]
   },
   {
-    "Id":  "statline_163",
+    "Id":  "StatlineGlobalDlTitanslayerChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2312,14 +2307,14 @@
            ]
   },
   {
-    "Id":  "statline_164",
+    "Id":  "StatlineDefensiveDlTitanslayerChariot",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2330,7 +2325,7 @@
            ]
   },
   {
-    "Id":  "statline_165",
+    "Id":  "StatlineOffensiveDlTitanslayerChariot",
     "Name":  "Myrmidon (2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -2354,7 +2349,7 @@
            ]
   },
   {
-    "Id":  "statline_166",
+    "Id":  "StatlineMountDlTitanslayerChariot",
     "Name":  "Beast",
     "Type":  "Statline",
     "Attributes":  {
@@ -2381,7 +2376,7 @@
            ]
   },
   {
-    "Id":  "statline_167",
+    "Id":  "StatlineChassisDlTitanslayerChariot",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -2405,7 +2400,7 @@
            ]
   },
   {
-    "Id":  "statline_168",
+    "Id":  "StatlineGlobalDlMageblightGremlins",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2438,14 +2433,14 @@
            ]
   },
   {
-    "Id":  "statline_169",
+    "Id":  "StatlineDefensiveDlMageblightGremlins",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "2",
                "Res":  "2",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2467,7 +2462,7 @@
            ]
   },
   {
-    "Id":  "statline_170",
+    "Id":  "StatlineOffensiveDlMageblightGremlins",
     "Name":  "Mageblight Gremlin",
     "Type":  "Statline",
     "Attributes":  {
@@ -2498,7 +2493,7 @@
            ]
   },
   {
-    "Id":  "statline_171",
+    "Id":  "StatlineGlobalDlClawedFiends",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2521,14 +2516,14 @@
            ]
   },
   {
-    "Id":  "statline_172",
+    "Id":  "StatlineDefensiveDlClawedFiends",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2539,7 +2534,7 @@
            ]
   },
   {
-    "Id":  "statline_173",
+    "Id":  "StatlineOffensiveDlClawedFiends",
     "Name":  "Clawed Fiend",
     "Type":  "Statline",
     "Attributes":  {
@@ -2566,7 +2561,7 @@
            ]
   },
   {
-    "Id":  "statline_174",
+    "Id":  "StatlineGlobalDlHoarders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2592,14 +2587,14 @@
            ]
   },
   {
-    "Id":  "statline_175",
+    "Id":  "StatlineDefensiveDlHoarders",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2613,7 +2608,7 @@
            ]
   },
   {
-    "Id":  "statline_176",
+    "Id":  "StatlineOffensiveDlHoarders",
     "Name":  "Hoarder",
     "Type":  "Statline",
     "Attributes":  {
@@ -2636,7 +2631,7 @@
            ]
   },
   {
-    "Id":  "statline_177",
+    "Id":  "StatlineGlobalDlSuccubiTempters",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2674,14 +2669,14 @@
            ]
   },
   {
-    "Id":  "statline_178",
+    "Id":  "StatlineDefensiveDlSuccubiTempters",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2692,7 +2687,7 @@
            ]
   },
   {
-    "Id":  "statline_2147",
+    "Id":  "StatlineOffensiveDlSuccubiTempters",
     "Name":  "Succubus",
     "Type":  "Statline",
     "Attributes":  {
@@ -2716,7 +2711,7 @@
            ]
   },
   {
-    "Id":  "statline_179",
+    "Id":  "StatlineGlobalDlBlazingGlory",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2744,18 +2739,21 @@
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-fly"
              }
            ]
   },
   {
-    "Id":  "statline_180",
+    "Id":  "StatlineDefensiveDlBlazingGlory",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "*",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2770,7 +2768,7 @@
            ]
   },
   {
-    "Id":  "statline_181",
+    "Id":  "StatlineOffensiveDlBlazingGlory",
     "Name":  "Blazing Glory",
     "Type":  "Statline",
     "Attributes":  {
@@ -2794,7 +2792,7 @@
            ]
   },
   {
-    "Id":  "statline_182",
+    "Id":  "StatlineGlobalDlHopeHarvester",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2806,7 +2804,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-exclusive",
@@ -2827,14 +2825,14 @@
            ]
   },
   {
-    "Id":  "statline_183",
+    "Id":  "StatlineDefensiveDlHopeHarvester",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2845,7 +2843,7 @@
            ]
   },
   {
-    "Id":  "statline_184",
+    "Id":  "StatlineOffensiveDlHopeHarvester",
     "Name":  "Hope Harvester",
     "Type":  "Statline",
     "Attributes":  {
@@ -2869,7 +2867,7 @@
            ]
   },
   {
-    "Id":  "statline_2182",
+    "Id":  "StatlineGlobalDlHopeHarvesterEngineOfDamnation",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2898,14 +2896,14 @@
            ]
   },
   {
-    "Id":  "statline_2183",
+    "Id":  "StatlineDefensiveDlHopeHarvesterEngineOfDamnation",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "9",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2916,7 +2914,7 @@
            ]
   },
   {
-    "Id":  "statline_2184",
+    "Id":  "StatlineOffensiveDlHopeHarvesterEngineOfDamnation",
     "Name":  "Hope Harvester",
     "Type":  "Statline",
     "Attributes":  {
@@ -2944,7 +2942,7 @@
            ]
   },
   {
-    "Id":  "statline_185",
+    "Id":  "StatlineGlobalDlBrazenBeasts",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -2967,14 +2965,14 @@
            ]
   },
   {
-    "Id":  "statline_186",
+    "Id":  "StatlineDefensiveDlBrazenBeasts",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -2985,7 +2983,7 @@
            ]
   },
   {
-    "Id":  "statline_187",
+    "Id":  "StatlineOffensiveDlBrazenBeasts",
     "Name":  "Myrmidon",
     "Type":  "Statline",
     "Attributes":  {
@@ -3012,7 +3010,7 @@
            ]
   },
   {
-    "Id":  "statline_188",
+    "Id":  "StatlineMountDlBrazenBeasts",
     "Name":  "Beast",
     "Type":  "Statline",
     "Attributes":  {
@@ -3047,7 +3045,7 @@
            ]
   },
   {
-    "Id":  "statline_189",
+    "Id":  "StatlineGlobalDlFuries",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3079,14 +3077,14 @@
            ]
   },
   {
-    "Id":  "statline_190",
+    "Id":  "StatlineDefensiveDlFuries",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -3101,7 +3099,7 @@
            ]
   },
   {
-    "Id":  "statline_191",
+    "Id":  "StatlineOffensiveDlFuries",
     "Name":  "Fury",
     "Type":  "Statline",
     "Attributes":  {
@@ -3125,7 +3123,7 @@
            ]
   },
   {
-    "Id":  "statline_192",
+    "Id":  "StatlineGlobalDlVeilSerpents",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3157,14 +3155,14 @@
            ]
   },
   {
-    "Id":  "statline_193",
+    "Id":  "StatlineDefensiveDlVeilSerpents",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "5"
              },
     "Children":  [
@@ -3179,7 +3177,7 @@
            ]
   },
   {
-    "Id":  "statline_194",
+    "Id":  "StatlineOffensiveDlVeilSerpents",
     "Name":  "Veil Serpent",
     "Type":  "Statline",
     "Attributes":  {
@@ -3199,7 +3197,7 @@
            ]
   },
   {
-    "Id":  "statline_195",
+    "Id":  "StatlineGlobalDlBloatFlies",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -3228,14 +3226,14 @@
            ]
   },
   {
-    "Id":  "statline_196",
+    "Id":  "StatlineDefensiveDlBloatFlies",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "0"
              },
     "Children":  [
@@ -3250,7 +3248,7 @@
            ]
   },
   {
-    "Id":  "statline_197",
+    "Id":  "StatlineOffensiveDlBloatFlies",
     "Name":  "Bloat Fly",
     "Type":  "Statline",
     "Attributes":  {

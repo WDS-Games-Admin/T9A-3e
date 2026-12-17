@@ -1,16 +1,16 @@
 [
   {
-    "Id": "ba56e51b-834f-46cd-8ecb-ec54dfaeee6c",
+    "Id": "OptionDhShieldBearers",
     "Name": "Shield Bearers",
     "Type": 0
   },
   {
-    "Id": "8bd8e4bf-30b5-458a-afab-a99b2f43545f",
+    "Id": "OptionDhWarThrone",
     "Name": "War Throne",
     "Type": 0
   },
   {
-    "Id": "472f5e73-f607-4d3e-972c-749073557325",
+    "Id": "OptionDhDwarfBallista",
     "Name": "Dwarf Ballista",
     "Type": 1,
     "ItemsToAdd": [
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "Id": "8be84392-df21-4335-9b88-6a6807ca1e2d",
+    "Id": "OptionDhFlameCannon",
     "Name": "Flame Cannon",
     "Type": 1,
     "ItemsToAdd": [
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "Id": "58cb9147-4e43-4e05-b4f1-fc316c28a7e5",
+    "Id": "OptionDhDwarfCatapult",
     "Name": "Dwarf Catapult",
     "Type": 3,
     "ItemsToAdd": [
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "Id": "8858a367-9828-40f5-b362-cc1ed59273c5",
+    "Id": "OptionDhDwarfCannon",
     "Name": "Dwarf Cannon",
     "Type": 1,
     "ItemsToAdd": [
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "Id": "3d47e20a-d152-48e7-9149-8957cbe5859b",
+    "Id": "OptionDhOrganGun",
     "Name": "Organ Gun",
     "Type": 1,
     "ItemsToAdd": [
@@ -60,12 +60,12 @@
     ]
   },
   {
-    "Id": "cb56f8d7-d6e5-4d9a-94ed-a6a05af5da49",
+    "Id": "OptionDhCrossbowAndGreatWeapon",
     "Name": "Crossbow and Great Weapon",
     "Type": 1
   },
   {
-    "Id": "6d367d53-373b-4b58-8e48-9e62c641bf41",
+    "Id": "OptionDhForgeRepeater",
     "Name": "Forge Repeater",
     "Type": 1,
     "ItemsToAdd": [
@@ -75,7 +75,7 @@
     ]
   },
   {
-    "Id": "e21fb9a8-3056-45e4-84f5-7dc477f1ca99",
+    "Id": "OptionDhGuildCraftedHandgun",
     "Name": "Guild-Crafted Handgun",
     "Type": 1,
     "ItemsToAdd": [
@@ -85,7 +85,7 @@
     ]
   },
   {
-    "Id": "28d44040-8214-47b3-908d-4cb33425eb97",
+    "Id": "OptionDhShrapnelGrenades",
     "Name": "Shrapnel Grenades",
     "Type": 1,
     "ItemsToAdd": [
@@ -95,7 +95,7 @@
     ]
   },
   {
-    "Id": "e5a4b032-4602-42a8-b38e-2aea83267125",
+    "Id": "OptionDhShrapnelBombs",
     "Name": "Shrapnel Bombs",
     "Type": 1,
     "ItemsToAdd": [
@@ -105,7 +105,7 @@
     ]
   },
   {
-    "Id": "8cd89dcc-deb5-4748-ba80-47f572e81fef",
+    "Id": "OptionDhWyrmSlayerRocket",
     "Name": "Wyrm-Slayer Rocket",
     "Type": 1,
     "ItemsToAdd": [
@@ -115,7 +115,7 @@
     ]
   },
   {
-    "Id": "498e7313-7624-4920-b9cb-419b1020f554",
+    "Id": "OptionDhBattleRune",
     "Name": "Battle Rune",
     "Type": 7,
     "ExtraItems": [
@@ -174,7 +174,7 @@
     ]
   },
   {
-    "Id": "d52d3e95-fb3c-4c6a-b43e-a294768fd325",
+    "Id": "OptionDhAncientGrudge",
     "Name": "Ancient Grudge",
     "Type": 7,
     "ExtraItems": [
@@ -185,6 +185,76 @@
       {
         "Id": "ancient grudge/dh - ancient grudge",
         "Type": "Card"
+      }
+    ]
+  },
+  {
+    "Id": "OptionDhHoldstone",
+    "Name": "Holdstone",
+    "Type": 1,
+    "ItemsToAdd": [
+      {
+        "Id": "dh-holdstone"
+      }
+    ]
+  },
+  {
+    "Id": "OptionDhFlamingShot",
+    "Name": "Flaming Shot",
+    "Type": 1,
+    "ItemsToAdd": [
+      {
+        "Id": "dh-flaming_shot"
+      }
+    ]
+  },
+  {
+    "Id": "OptionDhRunecraftedDwarfBallista",
+    "Name": "Runecrafted (Dwarf Ballista)",
+    "Type": 1,
+    "ItemsToAdd": [
+      {
+        "Id": "dh-runecrafted_dwarf_ballista"
+      }
+    ]
+  },
+  {
+    "Id": "OptionDhRunecraftedFlameCannon",
+    "Name": "Runecrafted (Flame Cannon)",
+    "Type": 1,
+    "ItemsToAdd": [
+      {
+        "Id": "dh-runecrafted_flame_cannon"
+      }
+    ]
+  },
+  {
+    "Id": "OptionDhRunecraftedDwarfCatapult",
+    "Name": "Runecrafted (Dwarf Catapult)",
+    "Type": 1,
+    "ItemsToAdd": [
+      {
+        "Id": "dh-runecrafted_dwarf_catapult"
+      }
+    ]
+  },
+  {
+    "Id": "OptionDhRunecraftedDwarfCannon",
+    "Name": "Runecrafted (Dwarf Cannon)",
+    "Type": 1,
+    "ItemsToAdd": [
+      {
+        "Id": "dh-runecrafted_dwarf_cannon"
+      }
+    ]
+  },
+  {
+    "Id": "OptionDhRunecraftedOrganGun",
+    "Name": "Runecrafted (Organ Gun)",
+    "Type": 1,
+    "ItemsToAdd": [
+      {
+        "Id": "dh-runecrafted_organ_gun"
       }
     ]
   }

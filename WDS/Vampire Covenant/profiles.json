@@ -1,35 +1,35 @@
 [
   {
-    "Id": "68357f8b790d8280c4b26614",
+    "Id": "ProfileVcVampireCount",
     "Name": "Vampire Count",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_1394"
+        "Id": "StatlineGlobalVcVampireCount"
       },
       {
-        "Id": "statline_1395"
+        "Id": "StatlineDefensiveVcVampireCount"
       },
       {
-        "Id": "statline_1396"
+        "Id": "StatlineOffensiveVcVampireCount"
       }
     ]
   },
   {
-    "Id": "68357f8b790d8280c4b26614_bestial_bulk",
+    "Id": "ProfileVcVampireCountBestialBulk",
     "Name": "Vampire Count - Bestial Bulk",
     "Type": "Profile",
     "BaseId": "4",
     "Children": [
       {
-        "Id": "statline_3394"
+        "Id": "StatlineGlobalVcVampireCountBestialBulk"
       },
       {
-        "Id": "statline_3395"
+        "Id": "StatlineDefensiveVcVampireCountBestialBulk"
       },
       {
-        "Id": "statline_3396"
+        "Id": "StatlineOffensiveVcVampireCountBestialBulk"
       },
       {
         "Id": "vc-bestial_bulk"
@@ -37,82 +37,62 @@
     ]
   },
   {
-    "Id": "fa697a3b-8c97-41f6-962f-9ef1ffc02a06",
+    "Id": "ProfileVcVampireCountSkeletalSteed",
     "Name": "Vampire Count on Skeletal Steed",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_1397"
+        "Id": "StatlineGlobalVcVampireCountSkeletalSteed"
       },
       {
-        "Id": "statline_1398"
+        "Id": "StatlineDefensiveVcVampireCountSkeletalSteed"
       },
       {
-        "Id": "statline_1396"
+        "Id": "StatlineOffensiveVcVampireCount"
       },
       {
-        "Id": "statline_1399"
+        "Id": "StatlineMountVcSkeletalSteed"
       }
     ]
   },
   {
-    "Id": "94ad039b-dd93-4f8b-8565-6f0b276b7c4a",
-    "Name": "Vampire Count on Spectral Steed",
-    "Type": "Profile",
-    "BaseId": "3",
-    "Children": [
-      {
-        "Id": "statline_1400"
-      },
-      {
-        "Id": "statline_1401"
-      },
-      {
-        "Id": "statline_1396"
-      },
-      {
-        "Id": "statline_1402"
-      }
-    ]
-  },
-  {
-    "Id": "206cfc11-417f-48f2-9fde-f40029e93149",
+    "Id": "ProfileVcVampireCountMonstrousRevenant",
     "Name": "Vampire Count on Monstrous Revenant",
     "Type": "Profile",
     "BaseId": "6",
     "Children": [
       {
-        "Id": "statline_1403"
+        "Id": "StatlineGlobalVcVampireCountMonstrousRevenant"
       },
       {
-        "Id": "statline_1404"
+        "Id": "StatlineDefensiveVcVampireCountMonstrousRevenant"
       },
       {
-        "Id": "statline_1396"
+        "Id": "StatlineOffensiveVcVampireCount"
       },
       {
-        "Id": "statline_1405"
+        "Id": "StatlineMountVcMonstrousRevenant"
       }
     ]
   },
   {
-    "Id": "68357f8b790d8280c4b26614_great_monstruous_revenant",
+    "Id": "ProfileVcVampireCountGreatMonstruousRevenant",
     "Name": "Vampire Count on Great Monstrous Revenant",
     "Type": "Profile",
     "BaseId": "10",
     "Children": [
       {
-        "Id": "statline_1403"
+        "Id": "StatlineGlobalVcVampireCountMonstrousRevenant"
       },
       {
-        "Id": "statline_1404"
+        "Id": "StatlineDefensiveVcVampireCountMonstrousRevenant"
       },
       {
-        "Id": "statline_1396"
+        "Id": "StatlineOffensiveVcVampireCount"
       },
       {
-        "Id": "statline_3405"
+        "Id": "StatlineMountVcGreatMonstruousRevenant"
       },
       {
         "Id": "vc-great_monstrous_revenant"
@@ -120,122 +100,102 @@
     ]
   },
   {
-    "Id": "aa936f8f-8b71-498f-a7e3-7fe4396bb24c",
+    "Id": "ProfileVcVampireCountCourtOfTheDamned",
     "Name": "Vampire Count on Court of the Damned",
     "Type": "Profile",
     "BaseId": "10",
     "Children": [
       {
-        "Id": "statline_1406"
+        "Id": "StatlineGlobalVcVampireCountCourtOfTheDamned"
       },
       {
-        "Id": "statline_1407"
+        "Id": "StatlineDefensiveVcCourtOfTheDamnedMount"
       },
       {
-        "Id": "statline_1396"
+        "Id": "StatlineOffensiveVcVampireCount"
       },
       {
-        "Id": "statline_1409"
+        "Id": "StatlineMountVcPhantomHost"
       },
       {
-        "Id": "statline_1408"
+        "Id": "StatlineMountVcCourtOfTheDamnedMount"
       },
       {
-        "Id": "statline_7"
+        "Id": "StatlineChassisVcChassis"
       }
     ]
   },
   {
-    "Id": "c97a3879-e522-4dff-8b2c-5577b4c885b2",
+    "Id": "ProfileVcVampireCountZombieDragon",
     "Name": "Vampire Count on Zombie Dragon",
     "Type": "Profile",
     "BaseId": "2",
     "Children": [
       {
-        "Id": "statline_1410"
+        "Id": "StatlineGlobalVcVampireCountZombieDragon"
       },
       {
-        "Id": "statline_1411"
+        "Id": "StatlineDefensiveVcZombieDragon"
       },
       {
-        "Id": "statline_1396"
+        "Id": "StatlineOffensiveVcVampireCount"
       },
       {
-        "Id": "statline_1412"
+        "Id": "StatlineMountVcZombieDragon"
       }
     ]
   },
   {
-    "Id": "1510e39a-213b-4d51-afa9-a0e93c28700b",
+    "Id": "ProfileVcVampireCountShriekingHorror",
     "Name": "Vampire Count on Shrieking Horror",
     "Type": "Profile",
     "BaseId": "14",
     "Children": [
       {
-        "Id": "statline_1413"
+        "Id": "StatlineGlobalVcVampireCountShriekingHorror"
       },
       {
-        "Id": "statline_1414"
+        "Id": "StatlineDefensiveVcVampireCountShriekingHorror"
       },
       {
-        "Id": "statline_1396"
+        "Id": "StatlineOffensiveVcVampireCount"
       },
       {
-        "Id": "statline_1415"
+        "Id": "StatlineMountVcVampireCountShriekingHorror"
       }
     ]
   },
   {
-    "Id": "399a4460-b2e3-41c2-9944-3251a56a0dc5",
-    "Name": "Vampire Count on Colossal Zombie Dragon",
-    "Type": "Profile",
-    "BaseId": "14",
-    "Children": [
-      {
-        "Id": "statline_1416"
-      },
-      {
-        "Id": "statline_1417"
-      },
-      {
-        "Id": "statline_1396"
-      },
-      {
-        "Id": "statline_1418"
-      }
-    ]
-  },
-  {
-    "Id": "68357f8c790d8280c4b26a24",
+    "Id": "ProfileVcVampireCourtier",
     "Name": "Vampire Courtier",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_1419"
+        "Id": "StatlineGlobalVcVampireCourtier"
       },
       {
-        "Id": "statline_1420"
+        "Id": "StatlineDefensiveVcVampireCourtier"
       },
       {
-        "Id": "statline_1421"
+        "Id": "StatlineOffensiveVcVampireCourtier"
       }
     ]
   },
   {
-    "Id": "68357f8c790d8280c4b26a24_bestial_bulk",
+    "Id": "ProfileVcVampireCourtierBestialBulk",
     "Name": "Vampire Courtier - Bestial Bulk",
     "Type": "Profile",
     "BaseId": "4",
     "Children": [
       {
-        "Id": "statline_3419"
+        "Id": "StatlineGlobalVcVampireCourtierBestialBulk"
       },
       {
-        "Id": "statline_3420"
+        "Id": "StatlineDefensiveVcVampireCourtierBestialBulk"
       },
       {
-        "Id": "statline_3421"
+        "Id": "StatlineOffensiveVcVampireCourtierBestialBulk"
       },
       {
         "Id": "vc-bestial_bulk"
@@ -243,82 +203,62 @@
     ]
   },
   {
-    "Id": "34657fff-38c4-4c53-b199-be941b45eca5",
+    "Id": "ProfileVcVampireCourtierSkeletalSteed",
     "Name": "Vampire Courtier on Skeletal Steed",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_1422"
+        "Id": "StatlineGlobalVcVampireCourtierSkeletalSteed"
       },
       {
-        "Id": "statline_1423"
+        "Id": "StatlineDefensiveVcVampireCourtierSkeletalSteed"
       },
       {
-        "Id": "statline_1421"
+        "Id": "StatlineOffensiveVcVampireCourtier"
       },
       {
-        "Id": "statline_1399"
+        "Id": "StatlineMountVcSkeletalSteed"
       }
     ]
   },
   {
-    "Id": "eeb7b63d-537e-4ad0-b675-fa8a5ea95ee3",
-    "Name": "Vampire Courtier on Spectral Steed",
-    "Type": "Profile",
-    "BaseId": "3",
-    "Children": [
-      {
-        "Id": "statline_1424"
-      },
-      {
-        "Id": "statline_1425"
-      },
-      {
-        "Id": "statline_1421"
-      },
-      {
-        "Id": "statline_1402"
-      }
-    ]
-  },
-  {
-    "Id": "9f43fddd-d6a2-4144-a1f2-a2ec791648a1",
+    "Id": "ProfileVcVampireCourtierMonstrousRevenant",
     "Name": "Vampire Courtier on Monstrous Revenant",
     "Type": "Profile",
     "BaseId": "6",
     "Children": [
       {
-        "Id": "statline_1426"
+        "Id": "StatlineGlobalVcVampireCourtierMonstrousRevenant"
       },
       {
-        "Id": "statline_1427"
+        "Id": "StatlineDefensiveVcVampireCourtierMonstrousRevenant"
       },
       {
-        "Id": "statline_1421"
+        "Id": "StatlineOffensiveVcVampireCourtier"
       },
       {
-        "Id": "statline_1405"
+        "Id": "StatlineMountVcMonstrousRevenant"
       }
     ]
   },
   {
-    "Id": "68357f8c790d8280c4b26a24_great_monstruous_revenant",
+    "Id": "ProfileVcVampireCourtierGreatMonstruousRevenant",
     "Name": "Vampire Courtier on Great Monstrous Revenant",
     "Type": "Profile",
     "BaseId": "10",
     "Children": [
       {
-        "Id": "statline_1426"
+        "Id": "StatlineGlobalVcVampireCourtierMonstrousRevenant"
       },
       {
-        "Id": "statline_1427"
+        "Id": "StatlineDefensiveVcVampireCourtierMonstrousRevenant"
       },
       {
-        "Id": "statline_1421"
+        "Id": "StatlineOffensiveVcVampireCourtier"
       },
       {
-        "Id": "statline_3405"
+        "Id": "StatlineMountVcGreatMonstruousRevenant"
       },
       {
         "Id": "vc-great_monstrous_revenant"
@@ -326,105 +266,105 @@
     ]
   },
   {
-    "Id": "b7348151-e871-421f-a584-4ed287dd0321",
+    "Id": "ProfileVcVampireCourtierCourtOfTheDamned",
     "Name": "Vampire Courtier on Court of the Damned",
     "Type": "Profile",
     "BaseId": "10",
     "Children": [
       {
-        "Id": "statline_1428"
+        "Id": "StatlineGlobalVcVampireCourtierCourtOfTheDamned"
       },
       {
-        "Id": "statline_1407"
+        "Id": "StatlineDefensiveVcCourtOfTheDamnedMount"
       },
       {
-        "Id": "statline_1421"
+        "Id": "StatlineOffensiveVcVampireCourtier"
       },
       {
-        "Id": "statline_1409"
+        "Id": "StatlineMountVcPhantomHost"
       },
       {
-        "Id": "statline_1408"
+        "Id": "StatlineMountVcCourtOfTheDamnedMount"
       },
       {
-        "Id": "statline_7"
+        "Id": "StatlineChassisVcChassis"
       }
     ]
   },
   {
-    "Id": "68357f8d790d8280c4b26ccc",
+    "Id": "ProfileVcNecromancer",
     "Name": "Necromancer",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_1429"
+        "Id": "StatlineGlobalVcNecromancer"
       },
       {
-        "Id": "statline_1430"
+        "Id": "StatlineDefensiveVcNecromancer"
       },
       {
-        "Id": "statline_1431"
+        "Id": "StatlineOffensiveVcNecromancer"
       }
     ]
   },
   {
-    "Id": "9a1ef4a2-b4f2-46a7-a4c9-5846a8e6b94e",
+    "Id": "ProfileVcNecromancerSkeletalSteed",
     "Name": "Necromancer on Skeletal Steed",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_1432"
+        "Id": "StatlineGlobalVcNecromancerSkeletalSteed"
       },
       {
-        "Id": "statline_1433"
+        "Id": "StatlineDefensiveVcNecromancerSkeletalSteed"
       },
       {
-        "Id": "statline_1431"
+        "Id": "StatlineOffensiveVcNecromancer"
       },
       {
-        "Id": "statline_1399"
+        "Id": "StatlineMountVcSkeletalSteed"
       }
     ]
   },
   {
-    "Id": "eeec692b-711a-4064-a4b7-fb7afda22395",
+    "Id": "ProfileVcNecromancerMonstrousRevenant",
     "Name": "Necromancer on Monstrous Revenant",
     "Type": "Profile",
     "BaseId": "6",
     "Children": [
       {
-        "Id": "statline_1434"
+        "Id": "StatlineGlobalVcNecromancerMonstrousRevenant"
       },
       {
-        "Id": "statline_1435"
+        "Id": "StatlineDefensiveVcNecromancerMonstrousRevenant"
       },
       {
-        "Id": "statline_1431"
+        "Id": "StatlineOffensiveVcNecromancer"
       },
       {
-        "Id": "statline_1405"
+        "Id": "StatlineMountVcMonstrousRevenant"
       }
     ]
   },
   {
-    "Id": "68357f8d790d8280c4b26ccc_great_monstruous_revenant",
+    "Id": "ProfileVcNecromancerGreatMonstruousRevenant",
     "Name": "Necromancer on Great Monstrous Revenant",
     "Type": "Profile",
     "BaseId": "10",
     "Children": [
       {
-        "Id": "statline_1434"
+        "Id": "StatlineGlobalVcNecromancerMonstrousRevenant"
       },
       {
-        "Id": "statline_1435"
+        "Id": "StatlineDefensiveVcNecromancerMonstrousRevenant"
       },
       {
-        "Id": "statline_1431"
+        "Id": "StatlineOffensiveVcNecromancer"
       },
       {
-        "Id": "statline_3405"
+        "Id": "StatlineMountVcGreatMonstruousRevenant"
       },
       {
         "Id": "vc-great_monstrous_revenant"
@@ -432,358 +372,358 @@
     ]
   },
   {
-    "Id": "493766de-0023-4109-8396-6995bc45283e",
+    "Id": "ProfileVcNecromancerCadaverWagon",
     "Name": "Necromancer on Cadaver Wagon",
     "Type": "Profile",
     "BaseId": "10",
     "Children": [
       {
-        "Id": "statline_1436"
+        "Id": "StatlineGlobalVcNecromancerCadaverWagon"
       },
       {
-        "Id": "statline_1437"
+        "Id": "StatlineDefensiveVcNecromancerCadaverWagon"
       },
       {
-        "Id": "statline_1431"
+        "Id": "StatlineOffensiveVcNecromancer"
       },
       {
-        "Id": "statline_1438"
+        "Id": "StatlineMountVcCadaverWagon"
       },
       {
-        "Id": "statline_1439"
+        "Id": "StatlineChassisVcCadaverWagonMount"
       }
     ]
   },
   {
-    "Id": "7e0e0aef-04b9-43d2-a9fd-49934ca2bd6e",
+    "Id": "ProfileVcNecromancerZombieDragon",
     "Name": "Necromancer on Zombie Dragon",
     "Type": "Profile",
     "BaseId": "2",
     "Children": [
       {
-        "Id": "statline_1440"
+        "Id": "StatlineGlobalVcNecromancerZombieDragon"
       },
       {
-        "Id": "statline_1411"
+        "Id": "StatlineDefensiveVcZombieDragon"
       },
       {
-        "Id": "statline_1431"
+        "Id": "StatlineOffensiveVcNecromancer"
       },
       {
-        "Id": "statline_1412"
+        "Id": "StatlineMountVcZombieDragon"
       }
     ]
   },
   {
-    "Id": "68357f8d790d8280c4b26e16",
+    "Id": "ProfileVcBarrowKing",
     "Name": "Barrow King",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_1441"
+        "Id": "StatlineGlobalVcBarrowKing"
       },
       {
-        "Id": "statline_1442"
+        "Id": "StatlineDefensiveVcBarrowKing"
       },
       {
-        "Id": "statline_1443"
+        "Id": "StatlineOffensiveVcBarrowKing"
       }
     ]
   },
   {
-    "Id": "f678c876-4549-408f-8341-4b3c54546072",
+    "Id": "ProfileVcBarrowKingSkeletalSteed",
     "Name": "Barrow King on Skeletal Steed",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_1444"
+        "Id": "StatlineGlobalVcBarrowKingSkeletalSteed"
       },
       {
-        "Id": "statline_1445"
+        "Id": "StatlineDefensiveVcBarrowKingSkeletalSteed"
       },
       {
-        "Id": "statline_1443"
+        "Id": "StatlineOffensiveVcBarrowKing"
       },
       {
-        "Id": "statline_1399"
+        "Id": "StatlineMountVcSkeletalSteed"
       }
     ]
   },
   {
-    "Id": "68357f8e790d8280c4b26ed3",
+    "Id": "ProfileVcBanshee",
     "Name": "Banshee",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_1446"
+        "Id": "StatlineGlobalVcBanshee"
       },
       {
-        "Id": "statline_1447"
+        "Id": "StatlineDefensiveVcBanshee"
       },
       {
-        "Id": "statline_1448"
+        "Id": "StatlineOffensiveVcBanshee"
       }
     ]
   },
   {
-    "Id": "a7b4f3c1e8d9f6a2b7d3c9e5f",
+    "Id": "ProfileVcLadyChryselie",
     "Name": "Lady Chrysélie",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_1449"
+        "Id": "StatlineGlobalVcLadyChryselie"
       },
       {
-        "Id": "statline_1450"
+        "Id": "StatlineDefensiveVcLadyChryselie"
       },
       {
-        "Id": "statline_1451"
+        "Id": "StatlineOffensiveVcLadyChryselie"
       }
     ]
   },
   {
-    "Id": "d3f7b1e9c4a2d8f6e5c9a0b3d",
+    "Id": "ProfileVcTheCollectiveOfVaryagTheSainted",
     "Name": "The Collective of Varyag the Sainted",
     "Type": "Profile",
     "BaseId": "14",
     "Children": [
       {
-        "Id": "statline_1452"
+        "Id": "StatlineGlobalVcTheCollectiveOfVaryagTheSainted"
       },
       {
-        "Id": "statline_1453"
+        "Id": "StatlineDefensiveVcTheCollectiveOfVaryagTheSainted"
       },
       {
-        "Id": "statline_1454"
+        "Id": "StatlineOffensiveVcTheCollectiveOfVaryagTheSainted"
       }
     ]
   },
   {
-    "Id": "68357f8e790d8280c4b26edf",
+    "Id": "ProfileVcZombies",
     "Name": "Zombies",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_1455"
+        "Id": "StatlineGlobalVcZombies"
       },
       {
-        "Id": "statline_1456"
+        "Id": "StatlineDefensiveVcZombies"
       },
       {
-        "Id": "statline_1457"
+        "Id": "StatlineOffensiveVcZombies"
       }
     ]
   },
   {
-    "Id": "68357f8e790d8280c4b26ef7",
+    "Id": "ProfileVcSkeletons",
     "Name": "Skeletons",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_1458"
+        "Id": "StatlineGlobalVcSkeletons"
       },
       {
-        "Id": "statline_1459"
+        "Id": "StatlineDefensiveVcSkeletons"
       },
       {
-        "Id": "statline_1460"
+        "Id": "StatlineOffensiveVcSkeletons"
       }
     ]
   },
   {
-    "Id": "68357f8e790d8280c4b26f30",
+    "Id": "ProfileVcGhouls",
     "Name": "Ghouls",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_1461"
+        "Id": "StatlineGlobalVcGhouls"
       },
       {
-        "Id": "statline_1462"
+        "Id": "StatlineDefensiveVcGhouls"
       },
       {
-        "Id": "statline_1463"
+        "Id": "StatlineOffensiveVcGhouls"
       }
     ]
   },
   {
-    "Id": "68357f8f790d8280c4b26f50",
+    "Id": "ProfileVcBatSwarms",
     "Name": "Bat Swarms",
     "Type": "Profile",
     "BaseId": "4",
     "Children": [
       {
-        "Id": "statline_1464"
+        "Id": "StatlineGlobalVcBatSwarms"
       },
       {
-        "Id": "statline_1465"
+        "Id": "StatlineDefensiveVcBatSwarms"
       },
       {
-        "Id": "statline_1466"
+        "Id": "StatlineOffensiveVcBatSwarms"
       }
     ]
   },
   {
-    "Id": "68357f8f790d8280c4b26f4b",
+    "Id": "ProfileVcDireWolves",
     "Name": "Dire Wolves",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_1467"
+        "Id": "StatlineGlobalVcDireWolves"
       },
       {
-        "Id": "statline_1468"
+        "Id": "StatlineDefensiveVcDireWolves"
       },
       {
-        "Id": "statline_1469"
+        "Id": "StatlineOffensiveVcDireWolves"
       }
     ]
   },
   {
-    "Id": "68357f90790d8280c4b26fd3",
+    "Id": "ProfileVcGreatBats",
     "Name": "Great Bats",
     "Type": "Profile",
     "BaseId": "4",
     "Children": [
       {
-        "Id": "statline_1470"
+        "Id": "StatlineGlobalVcGreatBats"
       },
       {
-        "Id": "statline_1471"
+        "Id": "StatlineDefensiveVcGreatBats"
       },
       {
-        "Id": "statline_1472"
+        "Id": "StatlineOffensiveVcGreatBats"
       }
     ]
   },
   {
-    "Id": "68357f90790d8280c4b26fbb",
+    "Id": "ProfileVcGhasts",
     "Name": "Ghasts",
     "Type": "Profile",
     "BaseId": "4",
     "Children": [
       {
-        "Id": "statline_1473"
+        "Id": "StatlineGlobalVcGhasts"
       },
       {
-        "Id": "statline_1474"
+        "Id": "StatlineDefensiveVcGhasts"
       },
       {
-        "Id": "statline_1475"
+        "Id": "StatlineOffensiveVcGhasts"
       }
     ]
   },
   {
-    "Id": "68357f8f790d8280c4b26f55",
+    "Id": "ProfileVcBarrowGuard",
     "Name": "Barrow Guard",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_1476"
+        "Id": "StatlineGlobalVcBarrowGuard"
       },
       {
-        "Id": "statline_1477"
+        "Id": "StatlineDefensiveVcBarrowGuard"
       },
       {
-        "Id": "statline_1478"
+        "Id": "StatlineOffensiveVcBarrowGuard"
       }
     ]
   },
   {
-    "Id": "68357f8f790d8280c4b26f8e",
+    "Id": "ProfileVcBarrowKnights",
     "Name": "Barrow Knights",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_1479"
+        "Id": "StatlineGlobalVcBarrowKnights"
       },
       {
-        "Id": "statline_1480"
+        "Id": "StatlineDefensiveVcBarrowKnights"
       },
       {
-        "Id": "statline_1481"
+        "Id": "StatlineOffensiveVcBarrowKnights"
       },
       {
-        "Id": "statline_1399"
+        "Id": "StatlineMountVcSkeletalSteed"
       }
     ]
   },
   {
-    "Id": "68357f90790d8280c4b26fd6",
+    "Id": "ProfileVcCadaverWagon",
     "Name": "Cadaver Wagon",
     "Type": "Profile",
     "BaseId": "10",
     "Children": [
       {
-        "Id": "statline_1482"
+        "Id": "StatlineGlobalVcCadaverWagon"
       },
       {
-        "Id": "statline_1483"
+        "Id": "StatlineDefensiveVcCadaverWagon"
       },
       {
-        "Id": "statline_1484"
+        "Id": "StatlineOffensiveVcCadaverWagon"
       },
       {
-        "Id": "statline_1438"
+        "Id": "StatlineMountVcCadaverWagon"
       },
       {
-        "Id": "statline_1439"
+        "Id": "StatlineChassisVcCadaverWagonMount"
       }
     ]
   },
   {
-    "Id": "68357f91790d8280c4b26fd9",
+    "Id": "ProfileVcDarkCoach",
     "Name": "Dark Coach",
     "Type": "Profile",
     "BaseId": "2",
     "Children": [
       {
-        "Id": "statline_1485"
+        "Id": "StatlineGlobalVcDarkCoach"
       },
       {
-        "Id": "statline_1486"
+        "Id": "StatlineDefensiveVcDarkCoach"
       },
       {
-        "Id": "statline_1487"
+        "Id": "StatlineOffensiveVcDarkCoach"
       },
       {
-        "Id": "statline_1409"
+        "Id": "StatlineMountVcPhantomHost"
       },
       {
-        "Id": "statline_3410"
+        "Id": "StatlineChassisVcDarkCoach"
       }
     ]
   },
   {
-    "Id": "68357f91790d8280c4b26fd9_extended_chassis",
+    "Id": "ProfileVcDarkCoachExtendedChassis",
     "Name": "Dark Coach - Extended Chassis",
     "Type": "Profile",
     "BaseId": "22",
     "Children": [
       {
-        "Id": "statline_1485"
+        "Id": "StatlineGlobalVcDarkCoach"
       },
       {
-        "Id": "statline_1486"
+        "Id": "StatlineDefensiveVcDarkCoach"
       },
       {
-        "Id": "statline_1487"
+        "Id": "StatlineOffensiveVcDarkCoach"
       },
       {
-        "Id": "statline_3409"
+        "Id": "StatlineMountVcDarkCoachExtendedChassis"
       },
       {
-        "Id": "statline_3410"
+        "Id": "StatlineChassisVcDarkCoach"
       },
       {
         "Id": "vc-extended_chassis"
@@ -791,190 +731,190 @@
     ]
   },
   {
-    "Id": "68357f90790d8280c4b26fd7",
+    "Id": "ProfileVcCourtOfTheDamned",
     "Name": "Court of the Damned",
     "Type": "Profile",
     "BaseId": "10",
     "Children": [
       {
-        "Id": "statline_1488"
+        "Id": "StatlineGlobalVcCourtOfTheDamned"
       },
       {
-        "Id": "statline_1489"
+        "Id": "StatlineDefensiveVcCourtOfTheDamned"
       },
       {
-        "Id": "statline_1409"
+        "Id": "StatlineMountVcPhantomHost"
       },
       {
-        "Id": "statline_1490"
+        "Id": "StatlineMountVcCourtOfTheDamned"
       },
       {
-        "Id": "statline_7"
+        "Id": "StatlineChassisVcChassis"
       }
     ]
   },
   {
-    "Id": "68357f91790d8280c4b26fd8",
+    "Id": "ProfileVcAltarOfUndeath",
     "Name": "Altar of Undeath",
     "Type": "Profile",
     "BaseId": "2",
     "Children": [
       {
-        "Id": "statline_1491"
+        "Id": "StatlineGlobalVcAltarOfUndeath"
       },
       {
-        "Id": "statline_1492"
+        "Id": "StatlineDefensiveVcAltarOfUndeath"
       },
       {
-        "Id": "statline_1493"
+        "Id": "StatlineOffensiveVcAltarOfUndeath"
       },
       {
-        "Id": "statline_1494"
+        "Id": "StatlineMountVcAltarOfUndeath"
       },
       {
-        "Id": "statline_7"
+        "Id": "StatlineChassisVcChassis"
       }
     ]
   },
   {
-    "Id": "68357f91790d8280c4b26fe5",
+    "Id": "ProfileVcPhantomHosts",
     "Name": "Phantom Hosts",
     "Type": "Profile",
     "BaseId": "4",
     "Children": [
       {
-        "Id": "statline_1495"
+        "Id": "StatlineGlobalVcPhantomHosts"
       },
       {
-        "Id": "statline_1496"
+        "Id": "StatlineDefensiveVcPhantomHosts"
       },
       {
-        "Id": "statline_3409"
+        "Id": "StatlineOffensiveVcPhantomHosts"
       }
     ]
   },
   {
-    "Id": "68357f91790d8280c4b26fea",
+    "Id": "ProfileVcWraiths",
     "Name": "Wraiths",
     "Type": "Profile",
     "BaseId": "5",
     "Children": [
       {
-        "Id": "statline_1497"
+        "Id": "StatlineGlobalVcWraiths"
       },
       {
-        "Id": "statline_1498"
+        "Id": "StatlineDefensiveVcWraiths"
       },
       {
-        "Id": "statline_1499"
+        "Id": "StatlineOffensiveVcWraiths"
       }
     ]
   },
   {
-    "Id": "68357f91790d8280c4b26ff2",
+    "Id": "ProfileVcSpectralHunters",
     "Name": "Spectral Hunters",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_1500"
+        "Id": "StatlineGlobalVcSpectralHunters"
       },
       {
-        "Id": "statline_1501"
+        "Id": "StatlineDefensiveVcSpectralHunters"
       },
       {
-        "Id": "statline_1502"
+        "Id": "StatlineOffensiveVcSpectralHunters"
       },
       {
-        "Id": "statline_1503"
+        "Id": "StatlineMountVcSpectralHunters"
       }
     ]
   },
   {
-    "Id": "68357f92790d8280c4b26ffb",
+    "Id": "ProfileVcVampireKnights",
     "Name": "Vampire Knights",
     "Type": "Profile",
     "BaseId": "3",
     "Children": [
       {
-        "Id": "statline_1504"
+        "Id": "StatlineGlobalVcVampireKnights"
       },
       {
-        "Id": "statline_1505"
+        "Id": "StatlineDefensiveVcVampireKnights"
       },
       {
-        "Id": "statline_1506"
+        "Id": "StatlineOffensiveVcVampireKnights"
       },
       {
-        "Id": "statline_1507"
+        "Id": "StatlineMountVcVampireKnights"
       }
     ]
   },
   {
-    "Id": "68357f93790d8280c4b27030",
+    "Id": "ProfileVcVampireSpawn",
     "Name": "Vampire Spawn",
     "Type": "Profile",
     "BaseId": "4",
     "Children": [
       {
-        "Id": "statline_1508"
+        "Id": "StatlineGlobalVcVampireSpawn"
       },
       {
-        "Id": "statline_1509"
+        "Id": "StatlineDefensiveVcVampireSpawn"
       },
       {
-        "Id": "statline_1510"
+        "Id": "StatlineOffensiveVcVampireSpawn"
       }
     ]
   },
   {
-    "Id": "68357f92790d8280c4b2702d",
+    "Id": "ProfileVcVarkolak",
     "Name": "Varkolak",
     "Type": "Profile",
     "BaseId": "6",
     "Children": [
       {
-        "Id": "statline_1511"
+        "Id": "StatlineGlobalVcVarkolak"
       },
       {
-        "Id": "statline_1512"
+        "Id": "StatlineDefensiveVcVarkolak"
       },
       {
-        "Id": "statline_1513"
+        "Id": "StatlineOffensiveVcVarkolak"
       }
     ]
   },
   {
-    "Id": "68357f92790d8280c4b27028",
+    "Id": "ProfileVcWingedReapers",
     "Name": "Winged Reapers",
     "Type": "Profile",
     "BaseId": "7",
     "Children": [
       {
-        "Id": "statline_1514"
+        "Id": "StatlineGlobalVcWingedReapers"
       },
       {
-        "Id": "statline_1515"
+        "Id": "StatlineDefensiveVcWingedReapers"
       },
       {
-        "Id": "statline_1516"
+        "Id": "StatlineOffensiveVcWingedReapers"
       }
     ]
   },
   {
-    "Id": "68357f92790d8280c4b26ff8",
+    "Id": "ProfileVcShriekingHorror",
     "Name": "Shrieking Horror",
     "Type": "Profile",
     "BaseId": "14",
     "Children": [
       {
-        "Id": "statline_1517"
+        "Id": "StatlineGlobalVcShriekingHorror"
       },
       {
-        "Id": "statline_3414"
+        "Id": "StatlineDefensiveVcShriekingHorror"
       },
       {
-        "Id": "statline_3415"
+        "Id": "StatlineOffensiveVcShriekingHorror"
       }
     ]
   }

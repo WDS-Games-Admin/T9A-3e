@@ -1,12 +1,12 @@
 [
   {
-    "Id": "68357f84790d8280c4b25ec3",
+    "Id": "UdPharaoh",
     "Name": "Pharaoh",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f84790d8280c4b25ec3"
+      "ProfileUdPharaoh"
     ],
     "ExtraItems": [
       {
@@ -18,13 +18,13 @@
     "Formation": 0
   },
   {
-    "Id": "68357f84790d8280c4b25ec3_skeletal_horse",
+    "Id": "UdPharaohSkeletalHorse",
     "Name": "Pharaoh on Skeletal Horse",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "b6d46a1f-8bf9-4f79-9c64-a584b96af6fc"
+      "ProfileUdPharaohSkeletalHorse"
     ],
     "ExtraItems": [
       {
@@ -36,13 +36,13 @@
     "Formation": 0
   },
   {
-    "Id": "68357f84790d8280c4b25ec3_skeleton_chariot",
+    "Id": "UdPharaohSkeletonChariot",
     "Name": "Pharaoh on Skeleton Chariot",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "faeeb918-063d-4fcb-82b6-22d17a782464"
+      "ProfileUdPharaohSkeletonChariot"
     ],
     "ExtraItems": [
       {
@@ -54,13 +54,13 @@
     "Formation": 0
   },
   {
-    "Id": "68357f84790d8280c4b25ec3_sha_guardian",
+    "Id": "UdPharaohShaGuardian",
     "Name": "Pharaoh on Sha Guardian",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "8361dbfe-f13a-48ba-9155-3edfdba97609"
+      "ProfileUdPharaohShaGuardian"
     ],
     "ExtraItems": [
       {
@@ -72,13 +72,31 @@
     "Formation": 0
   },
   {
-    "Id": "68357f84790d8280c4b2602b",
+    "Id": "UdPharaohAmuut",
+    "Name": "Pharaoh on Amuut",
+    "Type": "Unit",
+    "Attributes": {
+    },
+    "BasicProfileIds": [
+      "ProfileUdPharaohAmuut"
+    ],
+    "ExtraItems": [
+      {
+        "Id": "undying will/ud - crown of the pharaohs",
+        "Type": "Card"
+      }
+    ],
+    "DefaultFront": 1,
+    "Formation": 0
+  },
+  {
+    "Id": "UdNomarch",
     "Name": "Nomarch",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f84790d8280c4b2602b"
+      "ProfileUdNomarch"
     ],
     "ExtraItems": [
       {
@@ -90,13 +108,13 @@
     "Formation": 0
   },
   {
-    "Id": "68357f84790d8280c4b2602b_skeletal_horse",
+    "Id": "UdNomarchSkeletalHorse",
     "Name": "Nomarch on Skeletal Horse",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "acece582-6e0e-4e06-a015-64fb11f4ceb0"
+      "ProfileUdNomarchSkeletalHorse"
     ],
     "ExtraItems": [
       {
@@ -108,13 +126,13 @@
     "Formation": 0
   },
   {
-    "Id": "68357f84790d8280c4b2602b_skeleton_chariot",
+    "Id": "UdNomarchSkeletonChariot",
     "Name": "Nomarch on Skeleton Chariot",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "ec4efaf4-aa40-4d14-b321-2813ac068d81"
+      "ProfileUdNomarchSkeletonChariot"
     ],
     "ExtraItems": [
       {
@@ -126,13 +144,13 @@
     "Formation": 0
   },
   {
-    "Id": "68357f84790d8280c4b2602b_amuut",
+    "Id": "UdNomarchAmuut",
     "Name": "Nomarch on Amuut",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "f0908543-75cd-4824-8fa4-fe14d95b706c"
+      "ProfileUdNomarchAmuut"
     ],
     "ExtraItems": [
       {
@@ -144,13 +162,13 @@
     "Formation": 0
   },
   {
-    "Id": "68357f84790d8280c4b2602b_sha_guardian",
+    "Id": "UdNomarchShaGuardian",
     "Name": "Nomarch on Sha Guardian",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "37338895-29a6-462f-b894-9552f450e647"
+      "ProfileUdNomarchShaGuardian"
     ],
     "ExtraItems": [
       {
@@ -162,17 +180,17 @@
     "Formation": 0
   },
   {
-    "Id": "68357f85790d8280c4b2624c",
+    "Id": "UdDeathCultHierarch",
     "Name": "Death Cult Hierarch",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f85790d8280c4b2624c"
+      "ProfileUdDeathCultHierarch"
     ],
     "ExtraItems": [
       {
-        "Id": "duty is eternal/hereditary spells",
+        "Id": "scouring sands/hereditary spells",
         "Type": "Card"
       }
     ],
@@ -180,17 +198,17 @@
     "Formation": 0
   },
   {
-    "Id": "68357f85790d8280c4b2624c_skeletal_horse",
+    "Id": "UdDeathCultHierarchSkeletalHorse",
     "Name": "Death Cult Hierarch on Skeletal Horse",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "45808f95-a5ba-489c-8676-2a37ee58aac0"
+      "ProfileUdDeathCultHierarchSkeletalHorse"
     ],
     "ExtraItems": [
       {
-        "Id": "duty is eternal/hereditary spells",
+        "Id": "scouring sands/hereditary spells",
         "Type": "Card"
       }
     ],
@@ -198,17 +216,17 @@
     "Formation": 0
   },
   {
-    "Id": "68357f85790d8280c4b2624c_ark_of_ages",
+    "Id": "UdDeathCultHierarchArkOfAges",
     "Name": "Death Cult Hierarch on Ark of Ages",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "115604f7-b1d0-4583-9c87-f3d842f5ecee"
+      "ProfileUdDeathCultHierarchArkOfAges"
     ],
     "ExtraItems": [
       {
-        "Id": "duty is eternal/hereditary spells",
+        "Id": "scouring sands/hereditary spells",
         "Type": "Card"
       }
     ],
@@ -216,17 +234,17 @@
     "Formation": 0
   },
   {
-    "Id": "a3b7f5e2d1c9a4b8d2e6f3c",
+    "Id": "UdAshotetCustodianOfSouls",
     "Name": "Ashotet, Custodian of Souls",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "a7d1c3f8b2e6d9a4c1f5e7d8b"
+      "ProfileUdAshotetCustodianOfSouls"
     ],
     "ExtraItems": [
       {
-        "Id": "duty is eternal/hereditary spells",
+        "Id": "scouring sands/hereditary spells",
         "Type": "Card"
       },
       {
@@ -238,169 +256,169 @@
     "Formation": 0
   },
   {
-    "Id": "b7a9e2f6d3a1c4f8b5d7e2c9a",
+    "Id": "UdRehnepehTheUndyingSun",
     "Name": "Rehnepeh, the Undying Sun",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "b4e2c8f7d1a5b9c3e6d7f2a1c"
+      "ProfileUdRehnepehTheUndyingSun"
     ],
     "DefaultFront": 1,
     "Formation": 0
   },
   {
-    "Id": "68357f86790d8280c4b2631e",
+    "Id": "UdSkeletonWarriors",
     "Name": "Skeleton Warriors",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f86790d8280c4b26320"
+      "ProfileUdSkeletonWarriors"
     ],
     "DefaultFront": 5,
     "Formation": 0
   },
   {
-    "Id": "68357f86790d8280c4b26372",
+    "Id": "UdSkeletonArchers",
     "Name": "Skeleton Archers",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f86790d8280c4b26374"
+      "ProfileUdSkeletonArchers"
     ],
     "DefaultFront": 5,
     "Formation": 0
   },
   {
-    "Id": "68357f86790d8280c4b263bd",
+    "Id": "UdSkeletonCavalry",
     "Name": "Skeleton Cavalry",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f86790d8280c4b263bf"
+      "ProfileUdSkeletonCavalry"
     ],
     "DefaultFront": 5,
     "Formation": 0
   },
   {
-    "Id": "68357f86790d8280c4b263fc",
+    "Id": "UdSkeletonScouts",
     "Name": "Skeleton Scouts",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f86790d8280c4b263fe"
+      "ProfileUdSkeletonScouts"
     ],
     "DefaultFront": 5,
     "Formation": 0
   },
   {
-    "Id": "68357f87790d8280c4b26435",
+    "Id": "UdSkeletonChariots",
     "Name": "Skeleton Chariots",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f87790d8280c4b26437"
+      "ProfileUdSkeletonChariots"
     ],
     "DefaultFront": 3,
     "Formation": 0
   },
   {
-    "Id": "68357f87790d8280c4b2648e",
+    "Id": "UdNecropolisGuard",
     "Name": "Necropolis Guard",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f87790d8280c4b26490"
+      "ProfileUdNecropolisGuard"
     ],
     "DefaultFront": 5,
     "Formation": 0
   },
   {
-    "Id": "68357f87790d8280c4b264dc",
+    "Id": "UdTombCataphracts",
     "Name": "Tomb Cataphracts",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f87790d8280c4b264de"
+      "ProfileUdTombCataphracts"
     ],
     "DefaultFront": 3,
     "Formation": 0
   },
   {
-    "Id": "68357f87790d8280c4b2651e",
+    "Id": "UdShabtis",
     "Name": "Shabtis",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f87790d8280c4b26520"
+      "ProfileUdShabtis"
     ],
     "DefaultFront": 3,
     "Formation": 0
   },
   {
-    "Id": "68357f88790d8280c4b26579",
+    "Id": "UdShabtiArchers",
     "Name": "Shabti Archers",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f88790d8280c4b2657b"
+      "ProfileUdShabtiArchers"
     ],
     "DefaultFront": 3,
     "Formation": 0
   },
   {
-    "Id": "68357f88790d8280c4b26569",
+    "Id": "UdGreatVultures",
     "Name": "Great Vultures",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f88790d8280c4b2656b"
+      "ProfileUdGreatVultures"
     ],
     "DefaultFront": 3,
     "Formation": 0
   },
   {
-    "Id": "68357f88790d8280c4b26570",
+    "Id": "UdScarabSwarms",
     "Name": "Scarab Swarms",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f88790d8280c4b26572"
+      "ProfileUdScarabSwarms"
     ],
     "DefaultFront": 3,
     "Formation": 0
   },
   {
-    "Id": "68357f88790d8280c4b265a0",
+    "Id": "UdSandStalkers",
     "Name": "Sand Stalkers",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f88790d8280c4b265a2"
+      "ProfileUdSandStalkers"
     ],
     "DefaultFront": 3,
     "Formation": 0
   },
   {
-    "Id": "68357f87790d8280c4b26489",
+    "Id": "UdCasketOfPhatep",
     "Name": "Casket of Phatep",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f87790d8280c4b26489"
+      "ProfileUdCasketOfPhatep"
     ],
     "ExtraItems": [
       {
@@ -420,73 +438,73 @@
     "Formation": 0
   },
   {
-    "Id": "68357f88790d8280c4b265bc",
+    "Id": "UdCharnelCatapult",
     "Name": "Charnel Catapult",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f88790d8280c4b265bc"
+      "ProfileUdCharnelCatapult"
     ],
     "DefaultFront": 1,
     "Formation": 0
   },
   {
-    "Id": "68357f89790d8280c4b265cb",
+    "Id": "UdBattleSphinx",
     "Name": "Battle Sphinx",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f89790d8280c4b265cb"
+      "ProfileUdBattleSphinx"
     ],
     "DefaultFront": 1,
     "Formation": 0
   },
   {
-    "Id": "68357f89790d8280c4b265c8",
+    "Id": "UdDreadSphinx",
     "Name": "Dread Sphinx",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f89790d8280c4b265c8"
+      "ProfileUdDreadSphinx"
     ],
     "DefaultFront": 1,
     "Formation": 0
   },
   {
-    "Id": "68357f89790d8280c4b265cd",
+    "Id": "UdTombReapers",
     "Name": "Tomb Reapers",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f89790d8280c4b265cf"
+      "ProfileUdTombReapers"
     ],
     "DefaultFront": 3,
     "Formation": 0
   },
   {
-    "Id": "68357f8a790d8280c4b265d8",
+    "Id": "UdColossus",
     "Name": "Colossus",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f8a790d8280c4b265d8"
+      "ProfileUdColossus"
     ],
     "DefaultFront": 1,
     "Formation": 0
   },
   {
-    "Id": "68357f89790d8280c4b265c2",
+    "Id": "UdSandScorpion",
     "Name": "Sand Scorpion",
     "Type": "Unit",
     "Attributes": {
     },
     "BasicProfileIds": [
-      "68357f89790d8280c4b265c2"
+      "ProfileUdSandScorpion"
     ],
     "DefaultFront": 1,
     "Formation": 0

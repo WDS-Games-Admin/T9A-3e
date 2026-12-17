@@ -15,13 +15,13 @@
     "Id": "bh-aura_of_madness",
     "Name": "Aura of Madness",
     "Type": "Rule",
-    "Description": "All units not containing Aura of Madness within 6\" of the model gain <u><link=\"rulebook-fearless\">Fearless</link></u>, <u><link=\"rulebook-frenzy\">Frenzy</link></u>, and <u><link=\"rulebook-unruly\">Unruly</link></u>.\nFriendly units engaged in the same <u><link=\"rulebook-combine_combats\">Combined Combat</link></u> as the bearer's model automatically pass their <u><link=\"bh-primal_instinct\">Primal Instinct</link></u> tests."
+    "Description": "All units not containing <u><link=\"bh-aura_of_madness\">Aura of Madness</link></u> within 6\" of the model benefit from <u><link=\"rulebook-fearless\">Fearless</link></u>, <u><link=\"rulebook-frenzy\">Frenzy</link></u>, and <u><link=\"rulebook-unruly\">Unruly</link></u> and automatically pass their <u><link=\"bh-primal_instinct\">Primal Instinct</link></u> tests."
   },
   {
     "Id": "bh-banner_of_the_wild_herd",
     "Name": "Banner of the Wild Herd",
     "Type": "Rule",
-    "Description": "One use only. Duration: One Phase.\nMay be activated during Combat Choices.\nRank-and-File model parts with <i>Wildhorn</i> in the bearer's unit have their Str <b>set</b> to 4 and their AP <b>set</b> to 1."
+    "Description": "One use only. Duration: End of Phase.\n<b>May</b> be activated during Combat Choices.\nRank-and-File model parts with <i>Wildhorn</i> in the bearer's unit have their Str <b>set</b> to 4 and their AP <b>set</b> to 1."
   },
   {
     "Id": "bh-beast_axe",
@@ -33,7 +33,7 @@
     "Id": "bh-beer_barrel",
     "Name": "Beer Barrel",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"bh-looted_booze\">Looted Booze</link></u>. One use only.\nThis weapon can be used as a Shooting Weapon with the following profile:\n\nAim 2+, Range 8\", Shots 1, Str 4, AP 0, <u><link=\"rulebook-accurate\">Accurate</link></u>, <u><link=\"rulebook-area_attack\">Area Attack (3×3)</link></u>, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>"
+    "Description": "The model gains <u><link=\"bh-looted_booze\">Looted Booze</link></u>. One use only: this weapon can be used as a Shooting Weapon with the following profile.\nAfter this weapon has been used as a Shooting Weapon, the model loses <u><link=\"bh-looted_booze\">Looted Booze</link></u>."
   },
   {
     "Id": "bh-black_wing_totem",
@@ -45,7 +45,7 @@
     "Id": "bh-blood_offering",
     "Name": "Blood Offering",
     "Type": "Rule",
-    "Description": "A unit that includes at least one Character with Blood Offering <b>may</b> reroll failed Panic Tests at the cost of inflicting one wound with no saves of any kind allowed on a Character with Blood Offering in the unit."
+    "Description": "A unit containing <u><link=\"bh-blood_offering\">Blood Offering</link></u> <b>may</b> re-roll failed Panic Tests at the cost of inflicting one HP loss on a Character with <u><link=\"bh-blood_offering\">Blood Offering</link></u> in the unit."
   },
   {
     "Id": "bh-blooded_horn_totem",
@@ -75,25 +75,25 @@
     "Id": "bh-drunk",
     "Name": "Drunk",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-fearless\">Fearless</link></u>, <u><link=\"rulebook-unruly\">Unruly</link></u>, and <u><link=\"rulebook-devastating_charge\">Devastating Charge (+1 Str, +1 AP)</link></u>.\nDrunk units cannot choose to <u><link=\"rulebook-ambush\">Ambush</link></u>."
+    "Description": "Model parts with <i>Centauroid</i>, <i>Giant</i> and/or <i>Wildhorn</i> gain <u><link=\"rulebook-devastating_charge\">Devastating Charge (+1 Str, +1 AP)</link></u>, <u><link=\"rulebook-fearless\">Fearless</link></u>, and <u><link=\"rulebook-unruly\">Unruly</link></u>.\n<u><link=\"rulebook-ambush\">Ambush</link></u> rolls by units containing <u><link=\"bh-drunk\">Drunk</link></u> gain <b>Minimised</b>."
   },
   {
-    "Id": "bh-drunkard",
-    "Name": "Drunkard",
+    "Id": "bh-echoes_of_the_dark_forest",
+    "Name": "Echoes of the Dark Forest",
     "Type": "Rule",
-    "Description": "The unit gains one of two sets of effects depending on whether it shows up Sober or Drunk on the Battlefield.\nDuring Pre-game Selections, each unit containing Drunkard <b>must</b> choose whether it is Sober or Drunk.\nDrunk Characters cannot join units containing any Sober models and vice versa ; models without <b>Drunkard</b> are considered neither Drunk nor Sober).\n\n<u><link=\"bh-sober\">Sober</link></u>:\nThe model gains <u><link=\"rulebook-light_troops\">Light Troops</link></u> and <u><link=\"rulebook-vanguard\">Vanguard</link></u>.\nA unit that has been Sober at any point during the game is never considered <u><link=\"rulebook-scoring\">Scoring</link></u>.\n\n<u><link=\"bh-drunk\">Drunk</link></u>:\nThe model gains <u><link=\"rulebook-fearless\">Fearless</link></u>, <u><link=\"rulebook-unruly\">Unruly</link></u>, and <u><link=\"rulebook-devastating_charge\">Devastating Charge (+1 Str, +1 AP)</link></u>.\nDrunk units cannot choose to <u><link=\"rulebook-ambush\">Ambush</link></u>."
+    "Description": "The target gains <u><link=\"rulebook-fearless\">Fearless</link></u>, and it <b>may</b> immediately perform a <u><link=\"rulebook-magical_move\">Magical Move (5\" Mob)</link></u>.\nIf targeting a unit in <u><link=\"rulebook-ambush\">Ambush</link></u>, instead the target unit (as well as any Attachable Model in <u><link=\"rulebook-ambush\">Ambush</link></u> that are joined to it) immediately enters the Battlefield following normal <u><link=\"rulebook-ambush\">Ambush</link></u> rules and gains <u><link=\"rulebook-fearless\">Fearless</link></u>."
   },
   {
     "Id": "bh-fatal_folly",
     "Name": "Fatal Folly",
     "Type": "Rule",
-    "Description": "For each <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attack</link></u> allocated against the wielder's model that results inato-hit rollof '1', the wielder <b>must</b> perform a Standard Melee Attack at the end of the same Agility Step, before any casualties are removed.\nThis overrides the normal restriction that <u><link=\"bh-beast_axe\">Beast Axe</link></u> attacks always strikeat Agility Step 0.\nThis attack must be allocated towards the model’s Health Pool that rolled the '1' to hit, and it does not count against the number of attacks the wielder's model can make due to Restricted Attacks."
+    "Description": "For each Standard Melee Attack allocated against the wielder's model that results in a to-hit roll of 1, the wielder <b>must</b> perform a Standard Melee Attack at the end of the same Agility Step, before any casualties are removed <i>(note: this overrides the normal restriction that <u><link=\"bh-beast_axe\">Beast Axe</link></u> attacks <b>always</b> strike at Agility Step 0)</i>.\nThis attack must be allocated versus the model's Health Pool that rolled the 1 to hit, and it does not count against the number of attacks the wielder's model can make due to Restricted Attacks."
   },
   {
     "Id": "bh-giant_see_giant_do",
     "Name": "Giant See, Giant Do (BH)",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"bh-drunkard\">Drunkard</link></u> and <u><link=\"rulebook-strider\">Strider (Forest)</link></u>.\nAt the end of a friendly Movement Phase, if the model is in contact with a Forest, it <b>may</b> lose all its current weapons and gain <u><link=\"bh-uprooted_tree\">Uprooted Tree</link></u>, with Duration: Permanent."
+    "Description": "The model gains <u><link=\"bh-looted_booze\">Looted Booze</link></u>, <u><link=\"rulebook-strider\">Strider (Forest)</link></u>, and <u><link=\"rulebook-vanguard\">Vanguard</link></u>.\nAt the end of a friendly <u><link=\"rulebook-movement_phase\">Movement Phase</link></u>, if the model is in contact with a Forest, it <b>may</b> lose all its current weapons and gain <u><link=\"bh-uprooted_tree\">Uprooted Tree</link></u>, with Duration: Permanent."
   },
   {
     "Id": "bh-gnarled_hide_totem",
@@ -123,13 +123,13 @@
     "Id": "bh-hunting_call",
     "Name": "Hunting Call",
     "Type": "Rule",
-    "Description": "If the Army List includes a model with Hunting Call, the owner <b>may</b> reroll <u><link=\"rulebook-ambush\">Ambush</link></u> rolls of ‘1’ and ‘2’.\nIf the owner has the second Player Turn, any unit containing <u><link=\"bh-pack_tactics\">Pack Tactics</link></u> <b>may</b> choose to roll for its <u><link=\"rulebook-ambush\">Ambush</link></u> starting from Player Turn 1."
+    "Description": "In an army contains <u><link=\"bh-hunting_call\">Hunting Call</link></u>, its owner <b>may</b> choose to gain <b>Maximised</b> when rolling for <u><link=\"rulebook-ambush\">Ambush</link></u>.\nIf the owner has the second Player Turn, all <b>friendly</b> units <b>may</b> choose to make their <u><link=\"rulebook-ambush\">Ambush</link></u> rolls as early as Game Round 1.\nMoreover, friendly units using <u><link=\"rulebook-ambush\">Ambush (Battlefield Edge)</link></u> must place three of the four corners of their Unit Boundary within 8\" from the designated point instead of the normal 6\".\nThis ability works even if the bearer is not on the Battlefield."
   },
   {
     "Id": "bh-hunting_horn",
     "Name": "Hunting Horn",
     "Type": "Rule",
-    "Description": "Friendly units within 6\" of one or more models with Hunting Horn benefit from +1\" Charge Speed."
+    "Description": "Friendly units within 6\" of one or more models with <u><link=\"bh-hunting_horn\">Hunting Horn</link></u> benefit from +1\" Cha."
   },
   {
     "Id": "bh-hurl_attack",
@@ -141,7 +141,7 @@
     "Id": "bh-looted_booze",
     "Name": "Looted Booze",
     "Type": "Rule",
-    "Description": "One use only. May be activated at the start of any Player Turn.\nAll models with <u><link=\"bh-drunkard\">Drunkard</link></u> in the model's unit change from <u><link=\"bh-sober\">Sober</link></u> to <u><link=\"bh-drunk\">Drunk</link></u>."
+    "Description": "One use only. Duration: Permanent – Lingering.\n<b>May</b> be activated at the start of your Player Turn (step 1 of the Charge Phase): the bearer's unit gains <u><link=\"bh-drunk\">Drunk</link></u>."
   },
   {
     "Id": "bh-obscuring_fog",
@@ -159,13 +159,13 @@
     "Id": "bh-pillager_icon",
     "Name": "Pillager Icon",
     "Type": "Rule",
-    "Description": "All friendly units of Raiding Chariots, Razortusks, and Razortusk Chariots, excluding Characters, within 12\" of the bearer gain <u><link=\"rulebook-vanguard\">Vanguard</link></u>."
+    "Description": "All friendly units of Raiding Chariots, Razortusk Herds and Razortusk Chariots, excluding Characters, within 12\" of the bearer gain <u><link=\"rulebook-vanguard\">Vanguard</link></u>."
   },
   {
     "Id": "bh-primal_instinct",
     "Name": "Primal Instinct",
     "Type": "Rule",
-    "Description": "Special Attack.\nDuring Combat Choices, each unit containing this Attack Attribute <b>must</b> take a <u><link=\"rulebook-courage_tests\">Courage test</link></u>.\nIf the test is passed, all model parts with <u><link=\"bh-primal_instinct\">Primal Instinct</link></u> in the unit gain <u><link=\"rulebook-hatred\">Hatred</link></u> during this Round of Combat."
+    "Description": "During Combat Choices, each unit containing this Attack Attribute <b>must</b> take a Courage Test.\nIf the test is passed, all model parts with <u><link=\"bh-primal_instinct\">Primal Instinct</link></u> in the unit gain <u><link=\"rulebook-hatred\">Hatred</link></u>, with Duration: Round of Combat."
   },
   {
     "Id": "bh-rain_augur_brew",
@@ -183,7 +183,7 @@
     "Id": "bh-sleeper",
     "Name": "Sleeper",
     "Type": "Rule",
-    "Description": "Starting on Game Turn 1, a model with <u>Sleeper may</u> decide whether its arrival from <u><link=\"rulebook-ambush\">Ambush</link></u> succeeds or fails, without rolling."
+    "Description": "Starting on Game Round 1, a model with <u><link=\"bh-sleeper\">Sleeper</link></u> <b>may</b> decide whether its arrival from <u><link=\"rulebook-ambush\">Ambush</link></u> succeeds or fails, without rolling."
   },
   {
     "Id": "bh-sober",
@@ -201,7 +201,7 @@
     "Id": "bh-standing_in_wait",
     "Name": "Standing in Wait",
     "Type": "Rule",
-    "Description": "During Pre-game Selections, select either:\n• <u><link=\"rulebook-attached\">Attached</link></u> and <u><link=\"bh-teach_by_example\">Teach by Example</link></u>\n• <u><link=\"bh-sleeper\">Sleeper</link></u>, <u><link=\"rulebook-solitary\">Solitary</link></u> and <u><link=\"rulebook-ambush\">Ambush</link></u> (<u><link=\"rulebook-fields\">Field</link></u>, <u><link=\"rulebook-forests\">Forest</link></u>, <u><link=\"rulebook-water_terrain\">Water Terrain</link></u>)"
+    "Description": "During Pre-game Selections, select either:\n-   <u><link=\"rulebook-assigned\">Assigned</link></u> and <u><link=\"bh-teach_by_example\">Teach by Example</link></u>\n-   <u><link=\"rulebook-solitary\">Solitary</link></u> and <u><link=\"bh-sleeper\">Sleeper</link></u>, and <u><link=\"rulebook-ambush\">Ambush (Field, Forest, Water Terrain)</link></u>."
   },
   {
     "Id": "bh-strength_from_flesh",
@@ -213,13 +213,13 @@
     "Id": "bh-tales_of_the_fallen",
     "Name": "Tales of the Fallen",
     "Type": "Rule",
-    "Description": "Mooarrgh has the following <u><link=\"special-scroll_of_power\">Scrolls of Power</link></u>:\n\n• <u><link=\"rulebook-danse_macabre\">Danse Macabre</link></u> (Evocation)\n• <u><link=\"rulebook-umbral_majesty\">Umbral Majesty</link></u> (Occultism)\n• <u><link=\"rulebook-dragons_roar\">Dragon's Roar</link></u> (Pyromancy)\n• <u><link=\"rulebook-wild_guardian\">Wild Guardian</link></u> (Shamanism)\n\nIf a friendly Character anywhere on the Battlefield is removed as a casualty or removes an enemy Character as a casualty whilst being <u><link=\"rulebook-engaged_in_combat\">Engaged in Combat</link></u>, select one of Mooarrgh's used Scroll of Power: the selected Scroll can be used again."
+    "Description": "Mooarrgh has the following Spell Scrolls:\n-   <u><link=\"rulebook-danse macabre\">Danse Macabre</link></u> (Evocation)\n-   <u><link=\"rulebook-umbral majesty\">Umbral Majesty</link></u> (Occultism)\n-   <u><link=\"rulebook-wild_guardian\">Wild Guardian</link></u> (Shamanism)\n-   <u><link=\"rulebook-dragons_roar\">Dragon's Roar</link></u> (Pyromancy)\nIf a friendly Character anywhere on the Battlefield is removed as a casualty or removes an enemy Character as a casualty while being Engaged in Combat, select one of Mooarrgh used Spell Scrolls: the selected Scroll can be used again."
   },
   {
     "Id": "bh-teach_by_example",
     "Name": "Teach by Example",
     "Type": "Rule",
-    "Description": "Any unit containing Ghaa! benefits from <u><link=\"rulebook-mindless\">Mindless</link></u>, <u><link=\"rulebook-stubborn\">Stubborn</link></u>, and <u><link=\"rulebook-swiftstride\">Swiftstride</link></u>.\nIn addition, choose a single Minotaurs unit with a maximum of 5 models. The selected unit gains <u><link=\"rulebook-ambush\">Ambush (Battlefield Edge)</link></u>, and Ghaa! must enter the Battlefield joined to it."
+    "Description": "Any unit containing Ghaa! benefits from <u><link=\"rulebook-swiftstride\">Swiftstride</link></u>, <u><link=\"rulebook-stubborn\">Stubborn</link></u>, and <u><link=\"rulebook-mindless\">Mindless</link></u>.\nIn addition, choose a single Minotaurs unit with a maximum of 5 models. The selected unit gains <u><link=\"rulebook-ambush\">Ambush (Battlefield Edge)</link></u>, and Ghaa! must enter the Battlefield joined to it."
   },
   {
     "Id": "bh-totem_bearers",
@@ -255,6 +255,6 @@
     "Id": "bh-wild_form",
     "Name": "Wild Form",
     "Type": "Rule",
-    "Description": "Duration: Round of Combat.\nDuring Choose Equipment and Abilities, the bearer may gain either of the following:\n\n• -1 Res, +1 Str, +1 AP\n• +1 Res, -1 Str, -1 AP"
+    "Description": "During Combat Choices, the bearer <b>may</b> gain either of the following, with Duration: Round of Combat:\n-   textbullet -1 Res, +1 Str, +1 AP\n-   textbullet +1 Res, -1 Str, -1 AP"
   }
 ]

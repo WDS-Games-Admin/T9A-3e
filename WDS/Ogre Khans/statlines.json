@@ -1,6 +1,6 @@
 [
   {
-    "Id":  "statline_854",
+    "Id":  "StatlineGlobalOkGreatKhan",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -20,19 +20,19 @@
            ]
   },
   {
-    "Id":  "statline_855",
+    "Id":  "StatlineDefensiveOkGreatKhan",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "6",
                "Res":  "6",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_856",
+    "Id":  "StatlineOffensiveOkGreatKhan",
     "Name":  "Great Khan",
     "Type":  "Statline",
     "Attributes":  {
@@ -48,8 +48,7 @@
                "Info":  "(D3)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rule_tag_metal_armour"
@@ -60,7 +59,7 @@
            ]
   },
   {
-    "Id":  "statline_857",
+    "Id":  "StatlineGlobalOkKhan",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -77,19 +76,19 @@
            ]
   },
   {
-    "Id":  "statline_858",
+    "Id":  "StatlineDefensiveOkKhan",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_859",
+    "Id":  "StatlineOffensiveOkKhan",
     "Name":  "Khan",
     "Type":  "Statline",
     "Attributes":  {
@@ -105,8 +104,7 @@
                "Info":  "(D3)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rule_tag_metal_armour"
@@ -117,7 +115,7 @@
            ]
   },
   {
-    "Id":  "statline_860",
+    "Id":  "StatlineGlobalOkShaman",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -134,19 +132,19 @@
            ]
   },
   {
-    "Id":  "statline_861",
+    "Id":  "StatlineDefensiveOkShaman",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_862",
+    "Id":  "StatlineOffensiveOkShaman",
     "Name":  "Shaman",
     "Type":  "Statline",
     "Attributes":  {
@@ -162,8 +160,7 @@
                "Info":  "(D3)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rule_tag_light_armour"
@@ -174,7 +171,7 @@
            ]
   },
   {
-    "Id":  "statline_863",
+    "Id":  "StatlineGlobalOkMammothHunter",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -186,31 +183,32 @@
              },
     "Children":  [
              {
-               "Id":  "ok-animal_master"
-             },
-             {
                "Id":  "rulebook-exclusive",
                "Info":  "(Yetis)"
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-commanding_presence",
+               "Info":  "(12”, Sabretooth Tigers)"
              }
            ]
   },
   {
-    "Id":  "statline_864",
+    "Id":  "StatlineDefensiveOkMammothHunter",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_865",
+    "Id":  "StatlineOffensiveOkMammothHunterLeaderOfThePack",
     "Name":  "Mammoth Hunter",
     "Type":  "Statline",
     "Attributes":  {
@@ -238,7 +236,7 @@
            ]
   },
   {
-    "Id":  "statline_2863",
+    "Id":  "StatlineGlobalOkMammothHunterLeaderOfThePack",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -250,9 +248,6 @@
              },
     "Children":  [
              {
-               "Id":  "ok-animal_master"
-             },
-             {
                "Id":  "rulebook-exclusive",
                "Info":  "(Sabretooth Tigers)"
              },
@@ -262,7 +257,7 @@
            ]
   },
   {
-    "Id":  "statline_2865",
+    "Id":  "StatlineOffensiveOkMammothHunter",
     "Name":  "Mammoth Hunter",
     "Type":  "Statline",
     "Attributes":  {
@@ -274,6 +269,9 @@
              },
     "Children":  [
              {
+               "Id":  "ok-sons_of_the_avalanche"
+             },
+             {
                "Id":  "rule_tag_light_armour"
              },
              {
@@ -282,7 +280,7 @@
            ]
   },
   {
-    "Id":  "statline_866",
+    "Id":  "StatlineGlobalOkMammothHunterTusker",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -294,30 +292,31 @@
              },
     "Children":  [
              {
-               "Id":  "ok-animal_master"
-             },
-             {
                "Id":  "rulebook-solitary"
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-commanding_presence",
+               "Info":  "(12”, Sabretooth Tigers)"
              }
            ]
   },
   {
-    "Id":  "statline_867",
+    "Id":  "StatlineDefensiveOkMammothHunterTusker",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_868",
+    "Id":  "StatlineMountOkTusker",
     "Name":  "Tusker",
     "Type":  "Statline",
     "Attributes":  {
@@ -345,7 +344,7 @@
            ]
   },
   {
-    "Id":  "statline_869",
+    "Id":  "StatlineGlobalOkMammothHunterRockAurochs",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -356,9 +355,6 @@
                "Rsr":  "-"
              },
     "Children":  [
-             {
-               "Id":  "ok-animal_master"
-             },
              {
                "Id":  "rulebook-fearless"
              },
@@ -376,18 +372,22 @@
              },
              {
                "Id":  "rulebook-unruly"
+             },
+             {
+               "Id":  "rulebook-commanding_presence",
+               "Info":  "(12”, Sabretooth Tigers)"
              }
            ]
   },
   {
-    "Id":  "statline_870",
+    "Id":  "StatlineDefensiveOkMammothHunterRockAurochs",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -397,7 +397,7 @@
            ]
   },
   {
-    "Id":  "statline_871",
+    "Id":  "StatlineMountOkMammothHunterRockAurochs",
     "Name":  "Rock Aurochs",
     "Type":  "Statline",
     "Attributes":  {
@@ -420,10 +420,6 @@
                "Info":  "(3D3)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(D6)"
-             },
-             {
                "Id":  "rule_tag_beast"
              },
              {
@@ -432,14 +428,14 @@
            ]
   },
   {
-    "Id":  "statline_872",
+    "Id":  "StatlineGlobalOkGanzorigIronbond",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "6",
                "Mob":  "6",
                "Dis":  "9",
-               "Hgt":  "1",
+               "Hgt":  "3",
                "Rsr":  "-"
              },
     "Children":  [
@@ -467,14 +463,14 @@
            ]
   },
   {
-    "Id":  "statline_873",
+    "Id":  "StatlineDefensiveOkGanzorigIronbond",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "6",
-               "Res":  "5",
-               "Arm":  "4",
+               "Res":  "6",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -484,7 +480,7 @@
            ]
   },
   {
-    "Id":  "statline_874",
+    "Id":  "StatlineOffensiveOkGanzorigIronbond",
     "Name":  "Ganzorig",
     "Type":  "Statline",
     "Attributes":  {
@@ -500,8 +496,7 @@
                "Info":  "(D3 hits)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1 hit)"
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rulebook-weapon_master"
@@ -539,7 +534,7 @@
            ]
   },
   {
-    "Id":  "statline_875",
+    "Id":  "StatlineGlobalOkValishTheChefling",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -551,7 +546,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "ok-erus_secret_recipes"
@@ -563,24 +558,24 @@
                "Id":  "ok-gone_but_not_forgotten"
              },
              {
-               "Id":  "war_platform"
+               "Id":  "rulebook-war_platform"
              }
            ]
   },
   {
-    "Id":  "statline_876",
+    "Id":  "StatlineDefensiveOkValishTheChefling",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_877",
+    "Id":  "StatlineOffensiveOkValishTheChefling",
     "Name":  "Valish",
     "Type":  "Statline",
     "Attributes":  {
@@ -597,7 +592,7 @@
            ]
   },
   {
-    "Id":  "statline_878",
+    "Id":  "StatlineMountOkValishTheChefling",
     "Name":  "Stir Master",
     "Type":  "Statline",
     "Attributes":  {
@@ -618,7 +613,7 @@
            ]
   },
   {
-    "Id":  "statline_879",
+    "Id":  "StatlineChassisOkValishTheChefling",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -639,7 +634,7 @@
            ]
   },
   {
-    "Id":  "statline_880",
+    "Id":  "StatlineGlobalOkTribesmen",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -651,19 +646,19 @@
              }
   },
   {
-    "Id":  "statline_881",
+    "Id":  "StatlineDefensiveOkTribesmen",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_882",
+    "Id":  "StatlineOffensiveOkTribesmen",
     "Name":  "Tribesman",
     "Type":  "Statline",
     "Attributes":  {
@@ -679,8 +674,7 @@
                "Info":  "(1)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rule_tag_light_armour"
@@ -691,7 +685,7 @@
            ]
   },
   {
-    "Id":  "statline_883",
+    "Id":  "StatlineGlobalOkBruisers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -700,28 +694,22 @@
                "Dis":  "8",
                "Hgt":  "3",
                "Rsr":  "-"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-first_strike",
-               "Info":  "(Resolute)"
              }
-           ]
   },
   {
-    "Id":  "statline_884",
+    "Id":  "StatlineDefensiveOkBruisers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_885",
+    "Id":  "StatlineOffensiveOkBruisers",
     "Name":  "Bruiser",
     "Type":  "Statline",
     "Attributes":  {
@@ -737,11 +725,10 @@
                "Info":  "(1)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
+               "Id":  "rulebook-great_weapon"
              },
              {
-               "Id":  "rulebook-great_weapon"
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rule_tag_metal_armour"
@@ -752,7 +739,7 @@
            ]
   },
   {
-    "Id":  "statline_886",
+    "Id":  "StatlineGlobalOkScraplings",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -763,9 +750,6 @@
                "Rsr":  "-"
              },
     "Children":  [
-             {
-               "Id":  "rulebook-courageous"
-             },
              {
                "Id":  "rulebook-exclusive",
                "Info":  "(Scraplord)"
@@ -781,23 +765,26 @@
              },
              {
                "Id":  "rulebook-unruly"
+             },
+             {
+               "Id":  "ok-back_to_work"
              }
            ]
   },
   {
-    "Id":  "statline_887",
+    "Id":  "StatlineDefensiveOkScraplings",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_888",
+    "Id":  "StatlineOffensiveOkScraplings",
     "Name":  "Scrapling",
     "Type":  "Statline",
     "Attributes":  {
@@ -814,7 +801,7 @@
            ]
   },
   {
-    "Id":  "statline_889",
+    "Id":  "StatlineGlobalOkSabretoothTigers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -841,19 +828,19 @@
            ]
   },
   {
-    "Id":  "statline_890",
+    "Id":  "StatlineDefensiveOkSabretoothTigers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "2",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_891",
+    "Id":  "StatlineOffensiveOkSabretoothTigers",
     "Name":  "Sabretooth Tiger",
     "Type":  "Statline",
     "Attributes":  {
@@ -870,7 +857,7 @@
            ]
   },
   {
-    "Id":  "statline_892",
+    "Id":  "StatlineGlobalOkScraplingTrappers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -908,14 +895,14 @@
            ]
   },
   {
-    "Id":  "statline_893",
+    "Id":  "StatlineDefensiveOkScraplingTrappers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -926,7 +913,7 @@
            ]
   },
   {
-    "Id":  "statline_894",
+    "Id":  "StatlineOffensiveOkScraplingTrappers",
     "Name":  "Scrapling Trapper",
     "Type":  "Statline",
     "Attributes":  {
@@ -951,7 +938,7 @@
            ]
   },
   {
-    "Id":  "statline_895",
+    "Id":  "StatlineGlobalOkYetis",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -984,19 +971,19 @@
            ]
   },
   {
-    "Id":  "statline_896",
+    "Id":  "StatlineDefensiveOkYetis",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_897",
+    "Id":  "StatlineOffensiveOkYetis",
     "Name":  "Yeti",
     "Type":  "Statline",
     "Attributes":  {
@@ -1016,7 +1003,7 @@
            ]
   },
   {
-    "Id":  "statline_898",
+    "Id":  "StatlineGlobalOkKinEater",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1027,10 +1014,6 @@
                "Rsr":  "-"
              },
     "Children":  [
-             {
-               "Id":  "rulebook-ambush",
-               "Info":  "(Battlefield Edge)"
-             },
              {
                "Id":  "rulebook-fearless"
              },
@@ -1052,14 +1035,14 @@
            ]
   },
   {
-    "Id":  "statline_899",
+    "Id":  "StatlineDefensiveOkKinEater",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "7+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1070,11 +1053,11 @@
            ]
   },
   {
-    "Id":  "statline_900",
+    "Id":  "StatlineOffensiveOkKinEater",
     "Name":  "Kin-Eater",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "4",
+               "Att":  "5",
                "Off":  "3",
                "Str":  "5",
                "AP":  "2",
@@ -1085,16 +1068,12 @@
                "Id":  "rulebook-hatred"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(D3)"
-             },
-             {
                "Id":  "rule_tag_ogre"
              }
            ]
   },
   {
-    "Id":  "statline_901",
+    "Id":  "StatlineGlobalOkTuskerCavalry",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1111,19 +1090,19 @@
            ]
   },
   {
-    "Id":  "statline_902",
+    "Id":  "StatlineDefensiveOkTuskerCavalry",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_903",
+    "Id":  "StatlineOffensiveOkTuskerCavalry",
     "Name":  "Rider",
     "Type":  "Statline",
     "Attributes":  {
@@ -1143,7 +1122,7 @@
            ]
   },
   {
-    "Id":  "statline_904",
+    "Id":  "StatlineGlobalOkMercenaryVeterans",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1160,19 +1139,19 @@
            ]
   },
   {
-    "Id":  "statline_905",
+    "Id":  "StatlineDefensiveOkMercenaryVeterans",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_906",
+    "Id":  "StatlineOffensiveOkMercenaryVeterans",
     "Name":  "Mercenary Veteran",
     "Type":  "Statline",
     "Attributes":  {
@@ -1188,8 +1167,7 @@
                "Info":  "(1)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rule_tag_metal_armour"
@@ -1200,64 +1178,7 @@
            ]
   },
   {
-    "Id":  "statline_907",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Cha":  "6",
-               "Mob":  "6",
-               "Dis":  "8",
-               "Hgt":  "3",
-               "Rsr":  "-"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-disciplined"
-             }
-           ]
-  },
-  {
-    "Id":  "statline_908",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "HP":  "3",
-               "Def":  "4",
-               "Res":  "4",
-               "Arm":  "2",
-               "Aeg":  "-"
-             }
-  },
-  {
-    "Id":  "statline_909",
-    "Name":  "Mercenary Gunner",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Att":  "3",
-               "Off":  "4",
-               "Str":  "5",
-               "AP":  "2",
-               "Agi":  "2"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-impact_hits",
-               "Info":  "(1)"
-             },
-             {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
-             },
-             {
-               "Id":  "rule_tag_metal_armour"
-             },
-             {
-               "Id":  "rule_tag_ogre"
-             }
-           ]
-  },
-  {
-    "Id":  "statline_910",
+    "Id":  "StatlineGlobalOkBombardiers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1269,19 +1190,19 @@
              }
   },
   {
-    "Id":  "statline_911",
+    "Id":  "StatlineDefensiveOkBombardiers",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_912",
+    "Id":  "StatlineOffensiveOkBombardiers",
     "Name":  "Bombardier",
     "Type":  "Statline",
     "Attributes":  {
@@ -1297,12 +1218,11 @@
                "Info":  "(1)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
-             },
-             {
                "Id":  "ok-hand_cannon",
                "Info":  "(4+)"
+             },
+             {
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rule_tag_light_armour"
@@ -1313,7 +1233,7 @@
            ]
   },
   {
-    "Id":  "statline_913",
+    "Id":  "StatlineGlobalOkThunderCannon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1336,19 +1256,19 @@
            ]
   },
   {
-    "Id":  "statline_914",
+    "Id":  "StatlineDefensiveOkThunderCannon",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_915",
+    "Id":  "StatlineCrewOkThunderCannon",
     "Name":  "Bombardier Crew",
     "Type":  "Statline",
     "Attributes":  {
@@ -1369,7 +1289,7 @@
 
   },
   {
-    "Id":  "statline_916",
+    "Id":  "StatlineOffensiveOkTusker",
     "Name":  "Tusker",
     "Type":  "Statline",
     "Attributes":  {
@@ -1389,7 +1309,7 @@
            ]
   },
   {
-    "Id":  "statline_917",
+    "Id":  "StatlineChassisOkThunderCannon",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -1414,7 +1334,7 @@
            ]
   },
   {
-    "Id":  "statline_918",
+    "Id":  "StatlineGlobalOkScratapult",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1440,19 +1360,19 @@
            ]
   },
   {
-    "Id":  "statline_919",
+    "Id":  "StatlineDefensiveOkScratapult",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_920",
+    "Id":  "StatlineCrewOkScratapult",
     "Name":  "Scrapling Crew (7)",
     "Type":  "Statline",
     "Attributes":  {
@@ -1464,12 +1384,15 @@
              },
     "Children":  [
              {
+               "Id":  "rulebook-light_lance"
+             },
+             {
                "Id":  "rule_tag_scrapling"
              }
            ]
   },
   {
-    "Id":  "statline_921",
+    "Id":  "StatlineChassisOkScratapult",
     "Name":  "Chassis",
     "Type":  "Statline",
     "Attributes":  {
@@ -1494,7 +1417,7 @@
            ]
   },
   {
-    "Id":  "statline_922",
+    "Id":  "StatlineGlobalOkRockAurochs",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1526,14 +1449,14 @@
            ]
   },
   {
-    "Id":  "statline_923",
+    "Id":  "StatlineDefensiveOkRockAurochs",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1543,7 +1466,7 @@
            ]
   },
   {
-    "Id":  "statline_924",
+    "Id":  "StatlineOffensiveOkRockAurochs",
     "Name":  "Tamer",
     "Type":  "Statline",
     "Attributes":  {
@@ -1560,7 +1483,7 @@
            ]
   },
   {
-    "Id":  "statline_925",
+    "Id":  "StatlineMountOkRockAurochs",
     "Name":  "Rock Aurochs",
     "Type":  "Statline",
     "Attributes":  {
@@ -1595,7 +1518,7 @@
            ]
   },
   {
-    "Id":  "statline_926",
+    "Id":  "StatlineGlobalOkFrostMammoth",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1624,19 +1547,19 @@
            ]
   },
   {
-    "Id":  "statline_927",
+    "Id":  "StatlineDefensiveOkFrostMammoth",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_928",
+    "Id":  "StatlineOffensiveOkFrostMammoth",
     "Name":  "Tamer(2)",
     "Type":  "Statline",
     "Attributes":  {
@@ -1653,7 +1576,7 @@
            ]
   },
   {
-    "Id":  "statline_929",
+    "Id":  "StatlineMountOkFrostMammoth",
     "Name":  "Frost Mammoth",
     "Type":  "Statline",
     "Attributes":  {
@@ -1681,7 +1604,7 @@
            ]
   },
   {
-    "Id":  "statline_930",
+    "Id":  "StatlineGlobalOkMercenaryGiant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -1707,19 +1630,19 @@
            ]
   },
   {
-    "Id":  "statline_931",
+    "Id":  "StatlineDefensiveOkMercenaryGiant",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "7",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_932",
+    "Id":  "StatlineOffensiveOkMercenaryGiant",
     "Name":  "Mercenary Giant",
     "Type":  "Statline",
     "Attributes":  {
@@ -1750,19 +1673,19 @@
            ]
   },
   {
-    "Id":  "statline_2931",
+    "Id":  "StatlineDefensiveOkMercenaryGiantBigBrother",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "9",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "statline_2932",
+    "Id":  "StatlineOffensiveOkMercenaryGiantBigBrother",
     "Name":  "Mercenary Giant",
     "Type":  "Statline",
     "Attributes":  {
@@ -1789,6 +1712,65 @@
              },
              {
                "Id":  "rule_tag_light_armour"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineGlobalOkBeastHunters",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Cha":  "6",
+               "Mob":  "6",
+               "Dis":  "8",
+               "Hgt":  "3",
+               "Rsr":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-solitary"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineDefensiveOkBeastHunters",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "HP":  "3",
+               "Def":  "4",
+               "Res":  "4",
+               "Arm":  "5+",
+               "Aeg":  "-"
+             }
+  },
+  {
+    "Id":  "StatlineOffensiveOkBeastHunters",
+    "Name":  "Beast Hunter",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Att":  "3",
+               "Off":  "4",
+               "Str":  "5",
+               "AP":  "2",
+               "Agi":  "2"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-impact_hits",
+               "Info":  "(1)"
+             },
+             {
+               "Id":  "ok-sons_of_the_avalanche"
+             },
+             {
+               "Id":  "rule_tag_light_armour"
+             },
+             {
+               "Id":  "rule_tag_ogre"
              }
            ]
   }
