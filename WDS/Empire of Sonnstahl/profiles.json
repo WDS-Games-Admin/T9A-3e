@@ -37,42 +37,22 @@
     ]
   },
   {
-    "Id": "ProfileEosMarshalPegasus",
-    "Name": "Marshal on Pegasus",
+    "Id": "ProfileEosMarshalRidingPegasus",
+    "Name": "Marshal on Riding Pegasus",
     "Type": "Profile",
     "BaseId": "4",
     "Children": [
       {
-        "Id": "StatlineGlobalEosMarshalPegasus"
+        "Id": "StatlineGlobalEosMarshalRidingPegasus"
       },
       {
-        "Id": "StatlineDefensiveEosMarshalPegasus"
-      },
-      {
-        "Id": "StatlineOffensiveEosMarshal"
-      },
-      {
-        "Id": "StatlineMountEosPegasus"
-      }
-    ]
-  },
-  {
-    "Id": "ProfileEosMarshalGreatGriffon",
-    "Name": "Marshal on Great Griffon",
-    "Type": "Profile",
-    "BaseId": "2",
-    "Children": [
-      {
-        "Id": "StatlineGlobalEosMarshalGreatGriffon"
-      },
-      {
-        "Id": "StatlineDefensiveEosMarshalGreatGriffon"
+        "Id": "StatlineDefensiveEosMarshalRidingPegasus"
       },
       {
         "Id": "StatlineOffensiveEosMarshal"
       },
       {
-        "Id": "StatlineMountEosGreatGriffon"
+        "Id": "StatlineMountEosRidingPegasus"
       }
     ]
   },
@@ -191,22 +171,22 @@
     ]
   },
   {
-    "Id": "ProfileEosBattlefieldWizardPegasus",
-    "Name": "Battlefield Wizard on Pegasus",
+    "Id": "ProfileEosBattlefieldWizardRidingPegasus",
+    "Name": "Battlefield Wizard on Riding Pegasus",
     "Type": "Profile",
     "BaseId": "4",
     "Children": [
       {
-        "Id": "StatlineGlobalEosBattlefieldWizardPegasus"
+        "Id": "StatlineGlobalEosBattlefieldWizardRidingPegasus"
       },
       {
-        "Id": "StatlineDefensiveEosBattlefieldWizardPegasus"
+        "Id": "StatlineDefensiveEosBattlefieldWizardRidingPegasus"
       },
       {
         "Id": "StatlineOffensiveEosBattlefieldWizard"
       },
       {
-        "Id": "StatlineMountEosPegasus"
+        "Id": "StatlineMountEosRidingPegasus"
       }
     ]
   },
@@ -711,6 +691,26 @@
       },
       {
         "Id": "StatlineChassisEosSteamTank"
+      }
+    ]
+  },
+  {
+    "Id": "ProfileEosKnightCommanderGreatGriffon",
+    "Name": "Knight Commander on Great Griffon",
+    "Type": "Profile",
+    "BaseId": "2",
+    "Children": [
+      {
+        "Id": "StatlineGlobalEosKnightCommanderGreatGriffon"
+      },
+      {
+        "Id": "StatlineDefensiveEosKnightCommanderGreatGriffon"
+      },
+      {
+        "Id": "StatlineOffensiveEosKnightCommander"
+      },
+      {
+        "Id": "StatlineMountEosGreatGriffon"
       }
     ]
   }

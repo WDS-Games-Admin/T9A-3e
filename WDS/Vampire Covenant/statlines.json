@@ -12,7 +12,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -40,7 +40,7 @@
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -81,7 +81,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -109,7 +109,7 @@
                "HP":  "3",
                "Def":  "7",
                "Res":  "6",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -153,7 +153,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -184,7 +184,7 @@
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -212,83 +212,6 @@
            ]
   },
   {
-    "Id":  "StatlineGlobalVcVampireCountSpectralSteed",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Cha":  "8",
-               "Mob":  "8",
-               "Dis":  "9",
-               "Hgt":  "2",
-               "Rsr":  "1"
-             },
-    "Children":  [
-             {
-               "Id":  "vc-autonomous"
-             },
-             {
-               "Id":  "vc-awaken",
-               "Info":  "(Zombies)"
-             },
-             {
-               "Id":  "rulebook-fearless"
-             },
-             {
-               "Id":  "rulebook-fly"
-             },
-             {
-               "Id":  "rulebook-ghost_step"
-             },
-             {
-               "Id":  "rulebook-light_troops"
-             },
-             {
-               "Id":  "rulebook-swiftstride"
-             },
-             {
-               "Id":  "rulebook-undead"
-             },
-             {
-               "Id":  "rulebook-unstable"
-             }
-           ]
-  },
-  {
-    "Id":  "StatlineDefensiveVcVampireCountSpectralSteed",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "HP":  "3",
-               "Def":  "7",
-               "Res":  "5",
-               "Arm":  "3",
-               "Aeg":  "-"
-             }
-  },
-  {
-    "Id":  "StatlineMountVcSpectralSteed",
-    "Name":  "Spectral Steed",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Att":  "1",
-               "Off":  "2",
-               "Str":  "3",
-               "AP":  "0",
-               "Agi":  "2"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-magical_attacks"
-             },
-             {
-               "Id":  "rule_tag_mount"
-             },
-             {
-               "Id":  "rule_tag_spirit"
-             }
-           ]
-  },
-  {
     "Id":  "StatlineGlobalVcVampireCountMonstrousRevenant",
     "Name":  "",
     "Type":  "Statline",
@@ -301,7 +224,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -335,10 +258,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -413,7 +336,7 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "Cha":  "4",
+               "Cha":  "0",
                "Mob":  "4",
                "Dis":  "9",
                "Hgt":  "4",
@@ -421,10 +344,10 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -439,9 +362,6 @@
              },
              {
                "Id":  "rulebook-ghost_step"
-             },
-             {
-               "Id":  "rulebook-horror"
              },
              {
                "Id":  "rulebook-light_troops"
@@ -468,8 +388,8 @@
                "HP":  "5",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "2",
-               "Aeg":  "5"
+               "Arm":  "5+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -579,7 +499,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -616,16 +536,20 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "4",
                "Res":  "6",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
              {
                "Id":  "rulebook-distracting",
                "Info":  "(1)"
+             },
+             {
+               "Id":  "rulebook-regeneration",
+               "Info":  "(6+)"
              }
            ]
   },
@@ -679,7 +603,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -716,10 +640,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "4",
                "Res":  "6",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -764,103 +688,6 @@
            ]
   },
   {
-    "Id":  "StatlineGlobalVcVampireCountColossalZombieDragon",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Cha":  "7",
-               "Mob":  "7",
-               "Dis":  "9",
-               "Hgt":  "5",
-               "Rsr":  "1"
-             },
-    "Children":  [
-             {
-               "Id":  "vc-autonomous"
-             },
-             {
-               "Id":  "vc-awaken",
-               "Info":  "(Zombies)"
-             },
-             {
-               "Id":  "rulebook-fearless"
-             },
-             {
-               "Id":  "rulebook-fly"
-             },
-             {
-               "Id":  "vc-meeting_of_minds"
-             },
-             {
-               "Id":  "rulebook-solitary"
-             },
-             {
-               "Id":  "rulebook-swiftstride"
-             },
-             {
-               "Id":  "rulebook-terror"
-             },
-             {
-               "Id":  "rulebook-undead"
-             },
-             {
-               "Id":  "rulebook-unstable"
-             }
-           ]
-  },
-  {
-    "Id":  "StatlineDefensiveVcVampireCountColossalZombieDragon",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "HP":  "8",
-               "Def":  "5",
-               "Res":  "6",
-               "Arm":  "3",
-               "Aeg":  "-"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-distracting",
-               "Info":  "(1)"
-             }
-           ]
-  },
-  {
-    "Id":  "StatlineMountVcVampireCountColossalZombieDragon",
-    "Name":  "Colossal Zombie Dragon",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Att":  "6",
-               "Off":  "5",
-               "Str":  "7",
-               "AP":  "4",
-               "Agi":  "2"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-breath_attack",
-               "Info":  "(Str 3, AP 2)"
-             },
-             {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(D6)"
-             },
-             {
-               "Id":  "rule_tag_beast"
-             },
-             {
-               "Id":  "rule_tag_dragon"
-             },
-             {
-               "Id":  "rule_tag_mount"
-             },
-             {
-               "Id":  "rule_tag_zombie"
-             }
-           ]
-  },
-  {
     "Id":  "StatlineGlobalVcVampireCourtier",
     "Name":  "",
     "Type":  "Statline",
@@ -873,7 +700,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -901,7 +728,7 @@
                "HP":  "3",
                "Def":  "6",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -942,7 +769,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -970,7 +797,7 @@
                "HP":  "3",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -1018,7 +845,7 @@
                "Info":  "(Zombies)"
              },
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
@@ -1045,61 +872,7 @@
                "HP":  "3",
                "Def":  "6",
                "Res":  "4",
-               "Arm":  "4",
-               "Aeg":  "-"
-             }
-  },
-  {
-    "Id":  "StatlineGlobalVcVampireCourtierSpectralSteed",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Cha":  "8",
-               "Mob":  "8",
-               "Dis":  "8",
-               "Hgt":  "2",
-               "Rsr":  "1"
-             },
-    "Children":  [
-             {
-               "Id":  "vc-awaken",
-               "Info":  "(Zombies)"
-             },
-             {
-               "Id":  "vc-autonomous"
-             },
-             {
-               "Id":  "rulebook-fearless"
-             },
-             {
-               "Id":  "rulebook-fly"
-             },
-             {
-               "Id":  "rulebook-ghost_step"
-             },
-             {
-               "Id":  "rulebook-light_troops"
-             },
-             {
-               "Id":  "rulebook-swiftstride"
-             },
-             {
-               "Id":  "rulebook-undead"
-             },
-             {
-               "Id":  "rulebook-unstable"
-             }
-           ]
-  },
-  {
-    "Id":  "StatlineDefensiveVcVampireCourtierSpectralSteed",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "HP":  "3",
-               "Def":  "6",
-               "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -1116,7 +889,7 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
@@ -1150,10 +923,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -1162,7 +935,7 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "Cha":  "4",
+               "Cha":  "0",
                "Mob":  "4",
                "Dis":  "8",
                "Hgt":  "4",
@@ -1170,20 +943,17 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "vc-awaken",
                "Info":  "(Zombies)"
              },
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
-             },
-             {
-               "Id":  "rulebook-horror"
              },
              {
                "Id":  "rulebook-ghost_step"
@@ -1246,7 +1016,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -1311,7 +1081,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -1362,10 +1132,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -1426,7 +1196,7 @@
                "HP":  "4",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1535,7 +1305,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-disciplined"
@@ -1565,7 +1335,7 @@
                "HP":  "3",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1617,7 +1387,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-disciplined"
@@ -1650,7 +1420,7 @@
                "HP":  "3",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1681,9 +1451,6 @@
                "Id":  "rulebook-ghost_step"
              },
              {
-               "Id":  "rulebook-horror"
-             },
-             {
                "Id":  "rulebook-light_troops"
              },
              {
@@ -1702,7 +1469,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1718,7 +1485,7 @@
     "Attributes":  {
                "Att":  "1",
                "Off":  "3",
-               "Str":  "4",
+               "Str":  "3",
                "AP":  "4",
                "Agi":  "3"
              },
@@ -1748,22 +1515,13 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
              },
              {
-               "Id":  "vc-gates_of_the_netherworld"
-             },
-             {
-               "Id":  "rulebook-general"
-             },
-             {
                "Id":  "vc-sangreal"
-             },
-             {
-               "Id":  "vc-the_dead_arise"
              },
              {
                "Id":  "rulebook-undead"
@@ -1781,7 +1539,7 @@
                "HP":  "3",
                "Def":  "6",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1830,14 +1588,11 @@
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "vc-awaken",
                "Info":  "(Skeletons, Zombies)"
-             },
-             {
-               "Id":  "vc-coven_of_skulls"
              },
              {
                "Id":  "vc-ever_growing"
@@ -1849,7 +1604,7 @@
                "Id":  "vc-gates_of_the_netherworld"
              },
              {
-               "Id":  "rulebook-horror"
+               "Id":  "vc-lich"
              },
              {
                "Id":  "rulebook-solitary"
@@ -1873,10 +1628,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "7",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1892,10 +1647,10 @@
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "5",
-               "Off":  "4",
-               "Str":  "4",
-               "AP":  "1",
-               "Agi":  "4"
+               "Off":  "3",
+               "Str":  "5",
+               "AP":  "2",
+               "Agi":  "3"
              },
     "Children":  [
              {
@@ -1947,9 +1702,15 @@
                "HP":  "1",
                "Def":  "1",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-regeneration",
+               "Info":  "(6+)"
              }
+           ]
   },
   {
     "Id":  "StatlineOffensiveVcZombies",
@@ -2002,7 +1763,7 @@
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
@@ -2063,7 +1824,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -2150,7 +1911,7 @@
                "HP":  "5",
                "Def":  "2",
                "Res":  "2",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2237,7 +1998,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -2277,7 +2038,7 @@
                "Cha":  "9",
                "Mob":  "9",
                "Dis":  "5",
-               "Hgt":  "1",
+               "Hgt":  "2",
                "Rsr":  "D6+4"
              },
     "Children":  [
@@ -2324,7 +2085,7 @@
                "HP":  "2",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2388,7 +2149,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2462,7 +2223,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -2543,7 +2304,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2594,7 +2355,7 @@
                "Mob":  "4",
                "Dis":  "7",
                "Hgt":  "4",
-               "Rsr":  "D3"
+               "Rsr":  "1"
              },
     "Children":  [
              {
@@ -2639,7 +2400,7 @@
                "HP":  "4",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2673,22 +2434,19 @@
     "Attributes":  {
                "Cha":  "8",
                "Mob":  "4",
-               "Dis":  "7",
+               "Dis":  "8",
                "Hgt":  "4",
                "Rsr":  "1"
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
              },
              {
                "Id":  "rulebook-ghost_step"
-             },
-             {
-               "Id":  "rulebook-horror"
              },
              {
                "Id":  "rulebook-light_troops"
@@ -2707,6 +2465,9 @@
              },
              {
                "Id":  "rulebook-unstable"
+             },
+             {
+               "Id":  "rulebook-stubborn"
              }
            ]
   },
@@ -2718,8 +2479,8 @@
                "HP":  "5",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
-               "Aeg":  "4"
+               "Arm":  "3+",
+               "Aeg":  "4+"
              },
     "Children":  [
              {
@@ -2757,18 +2518,18 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "Cha":  "4",
+               "Cha":  "0",
                "Mob":  "4",
-               "Dis":  "7",
+               "Dis":  "8",
                "Hgt":  "4",
                "Rsr":  "1"
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-exclusive",
@@ -2779,9 +2540,6 @@
              },
              {
                "Id":  "rulebook-ghost_step"
-             },
-             {
-               "Id":  "rulebook-horror"
              },
              {
                "Id":  "rulebook-light_troops"
@@ -2808,8 +2566,8 @@
                "HP":  "5",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "2",
-               "Aeg":  "5"
+               "Arm":  "5+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2855,16 +2613,13 @@
                "Id":  "vc-ashes_to_ashes"
              },
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
              },
              {
                "Id":  "rulebook-ghost_step"
-             },
-             {
-               "Id":  "rulebook-horror"
              },
              {
                "Id":  "rulebook-light_troops"
@@ -2894,7 +2649,7 @@
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2909,10 +2664,10 @@
     "Name":  "Dark Conductor",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "2",
+               "Att":  "1",
                "Off":  "3",
-               "Str":  "4",
-               "AP":  "4",
+               "Str":  "3",
+               "AP":  "0",
                "Agi":  "2"
              },
     "Children":  [
@@ -2920,11 +2675,7 @@
                "Id":  "vc-aura_of_undeath"
              },
              {
-               "Id":  "rulebook-first_strike",
-               "Info":  "(+1 Str, +1 AP)"
-             },
-             {
-               "Id":  "rule_tag_spirit"
+               "Id":  "rule_tag_human"
              }
            ]
   },
@@ -2981,9 +2732,6 @@
                "Id":  "rulebook-ghost_step"
              },
              {
-               "Id":  "rulebook-horror"
-             },
-             {
                "Id":  "rulebook-light_troops"
              },
              {
@@ -3002,7 +2750,7 @@
                "HP":  "5",
                "Def":  "2",
                "Res":  "2",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3068,9 +2816,6 @@
                "Id":  "rulebook-ghost_step"
              },
              {
-               "Id":  "rulebook-horror"
-             },
-             {
                "Id":  "rulebook-light_troops"
              },
              {
@@ -3089,7 +2834,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3105,21 +2850,20 @@
     "Attributes":  {
                "Att":  "2",
                "Off":  "3",
-               "Str":  "4",
+               "Str":  "3",
                "AP":  "4",
                "Agi":  "2"
              },
     "Children":  [
              {
-               "Id":  "rulebook-first_strike",
-               "Info":  "(+1 Str, +1 AP)"
-             },
-             {
                "Id":  "rulebook-magical_attacks"
              },
              {
                "Id":  "rulebook-sweeping_attack",
-               "Info":  "(1 hit)"
+               "Info":  "(1 hit, Str 5, AP 6)"
+             },
+             {
+               "Id":  "rulebook-great_weapon"
              },
              {
                "Id":  "rule_tag_spirit"
@@ -3152,9 +2896,6 @@
                "Id":  "rulebook-ghost_step"
              },
              {
-               "Id":  "rulebook-horror"
-             },
-             {
                "Id":  "rulebook-light_troops"
              },
              {
@@ -3176,7 +2917,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3192,20 +2933,19 @@
     "Attributes":  {
                "Att":  "2",
                "Off":  "3",
-               "Str":  "4",
+               "Str":  "3",
                "AP":  "4",
                "Agi":  "2"
              },
     "Children":  [
              {
-               "Id":  "rulebook-first_strike",
-               "Info":  "(+1 Str, +1 AP)"
-             },
-             {
                "Id":  "rulebook-flaming_attacks"
              },
              {
                "Id":  "rulebook-magical_attacks"
+             },
+             {
+               "Id":  "rulebook-great_weapon"
              },
              {
                "Id":  "rule_tag_spirit"
@@ -3239,13 +2979,13 @@
     "Attributes":  {
                "Cha":  "8",
                "Mob":  "8",
-               "Dis":  "7",
+               "Dis":  "8",
                "Hgt":  "2",
                "Rsr":  "1"
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
@@ -3269,7 +3009,7 @@
                "HP":  "2",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -3315,7 +3055,7 @@
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "1",
-               "Off":  "3",
+               "Off":  "2",
                "Str":  "3",
                "AP":  "0",
                "Agi":  "2"
@@ -3325,7 +3065,7 @@
                "Id":  "rule_tag_mount"
              },
              {
-               "Id":  "rule_tag_zombie"
+               "Id":  "rule_tag_skeleton"
              }
            ]
   },
@@ -3338,11 +3078,11 @@
                "Mob":  "9",
                "Dis":  "8",
                "Hgt":  "3",
-               "Rsr":  "D3"
+               "Rsr":  "D3+1"
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
@@ -3378,7 +3118,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -3413,13 +3153,13 @@
     "Attributes":  {
                "Cha":  "8",
                "Mob":  "8",
-               "Dis":  "7",
+               "Dis":  "8",
                "Hgt":  "4",
                "Rsr":  "1"
              },
     "Children":  [
              {
-               "Id":  "vc-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fearless"
@@ -3455,13 +3195,13 @@
                "HP":  "5",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
              {
                "Id":  "rulebook-regeneration",
-               "Info":  "(4+)"
+               "Info":  "(5+)"
              }
            ]
   },
@@ -3487,7 +3227,7 @@
              },
              {
                "Id":  "vc-vampiric",
-               "Info":  "(3+)"
+               "Info":  "(Maximised)"
              },
              {
                "Id":  "rule_tag_beast"
@@ -3531,7 +3271,7 @@
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -3608,10 +3348,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "4",
                "Res":  "6",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [

@@ -324,23 +324,6 @@
     ]
   },
   {
-    "Id": "ProfileOkMercenaryGunners",
-    "Name": "Mercenary Gunners",
-    "Type": "Profile",
-    "BaseId": "4",
-    "Children": [
-      {
-        "Id": "StatlineGlobalOkMercenaryGunners"
-      },
-      {
-        "Id": "StatlineDefensiveOkMercenaryGunners"
-      },
-      {
-        "Id": "StatlineOffensiveOkMercenaryGunners"
-      }
-    ]
-  },
-  {
     "Id": "ProfileOkBombardiers",
     "Name": "Bombardiers",
     "Type": "Profile",
@@ -477,6 +460,23 @@
       },
       {
         "Id": "rulebook-big_brother"
+      }
+    ]
+  },
+  {
+    "Id": "ProfileOkBeastHunters",
+    "Name": "Beast Hunters",
+    "Type": "Profile",
+    "BaseId": "4",
+    "Children": [
+      {
+        "Id": "StatlineGlobalOkBeastHunters"
+      },
+      {
+        "Id": "StatlineDefensiveOkBeastHunters"
+      },
+      {
+        "Id": "StatlineOffensiveOkBeastHunters"
       }
     ]
   }

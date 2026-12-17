@@ -19,6 +19,10 @@
              },
              {
                "Id":  "rulebook-wizard_master"
+             },
+             {
+               "Id":  "rulebook-channel",
+               "Info":  "(1)"
              }
            ]
   },
@@ -30,7 +34,7 @@
                "HP":  "4",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -77,6 +81,10 @@
              },
              {
                "Id":  "rulebook-wizard_master"
+             },
+             {
+               "Id":  "rulebook-channel",
+               "Info":  "(1)"
              }
            ]
   },
@@ -88,7 +96,7 @@
                "HP":  "5",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -132,7 +140,7 @@
            ]
   },
   {
-    "Id":  "StatlineGlobalSaCaimanMentor",
+    "Id":  "StatlineGlobalSaCaimanVeteran",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -165,20 +173,20 @@
            ]
   },
   {
-    "Id":  "StatlineDefensiveSaCaimanMentor",
+    "Id":  "StatlineDefensiveSaCaimanVeteran",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
   {
-    "Id":  "StatlineOffensiveSaCaimanMentor",
-    "Name":  "Caiman Mentor",
+    "Id":  "StatlineOffensiveSaCaimanVeteran",
+    "Name":  "Caiman Veteran",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "3",
@@ -200,7 +208,7 @@
            ]
   },
   {
-    "Id":  "StatlineGlobalSaCaimanMentorCombatArtist",
+    "Id":  "StatlineGlobalSaCaimanVeteranCombatArtist",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -212,7 +220,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "sa-communal_bond"
@@ -240,7 +248,7 @@
            ]
   },
   {
-    "Id":  "StatlineGlobalSaCaimanMentorCombatMaster",
+    "Id":  "StatlineGlobalSaCaimanVeteranCombatMaster",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -277,7 +285,7 @@
            ]
   },
   {
-    "Id":  "StatlineGlobalSaCaimanMentorCombatLegend",
+    "Id":  "StatlineGlobalSaCaimanVeteranCombatLegend",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -289,7 +297,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "sa-communal_bond"
@@ -317,8 +325,8 @@
            ]
   },
   {
-    "Id":  "StatlineOffensiveSaCaimanMentorCombatArtist",
-    "Name":  "Caiman Mentor",
+    "Id":  "StatlineOffensiveSaCaimanVeteranCombatArtist",
+    "Name":  "Caiman Veteran",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "3",
@@ -343,8 +351,8 @@
            ]
   },
   {
-    "Id":  "StatlineOffensiveSaCaimanMentorCombatMaster",
-    "Name":  "Caiman Mentor",
+    "Id":  "StatlineOffensiveSaCaimanVeteranCombatMaster",
+    "Name":  "Caiman Veteran",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "3",
@@ -378,8 +386,8 @@
            ]
   },
   {
-    "Id":  "StatlineOffensiveSaCaimanMentorCombatLegend",
-    "Name":  "Caiman Mentor",
+    "Id":  "StatlineOffensiveSaCaimanVeteranCombatLegend",
+    "Name":  "Caiman Veteran",
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "3",
@@ -444,7 +452,7 @@
                "HP":  "3",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -503,7 +511,7 @@
                "HP":  "3",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              }
   },
@@ -567,10 +575,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -582,7 +590,7 @@
                "HP":  "8",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -599,10 +607,6 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-first_strike",
-               "Info":  "(Hatred)"
-             },
-             {
                "Id":  "rulebook-fury"
              },
              {
@@ -612,6 +616,9 @@
              {
                "Id":  "rulebook-stomp_attack",
                "Info":  "(D6)"
+             },
+             {
+               "Id":  "sa-born_predator"
              },
              {
                "Id":  "rule_tag_magnasaur"
@@ -634,7 +641,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "sa-communal_bond"
@@ -656,7 +663,7 @@
                "HP":  "2",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -675,9 +682,12 @@
                "Off":  "4",
                "Str":  "4",
                "AP":  "1",
-               "Agi":  "5"
+               "Agi":  "4"
              },
     "Children":  [
+             {
+               "Id":  "rulebook-poison_attacks"
+             },
              {
                "Id":  "rule_tag_light_armour"
              },
@@ -726,7 +736,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -808,10 +818,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -834,12 +844,11 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-first_strike",
-               "Info":  "(Hatred)"
-             },
-             {
                "Id":  "rulebook-stomp_attack",
                "Info":  "(1)"
+             },
+             {
+               "Id":  "sa-born_predator"
              },
              {
                "Id":  "rule_tag_mount"
@@ -880,10 +889,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -902,6 +911,9 @@
              {
                "Id":  "sa-poisoned_javelin",
                "Info":  "(4+)"
+             },
+             {
+               "Id":  "rulebook-light_lance"
              },
              {
                "Id":  "rule_tag_skink"
@@ -949,6 +961,10 @@
              },
     "Children":  [
              {
+               "Id":  "rulebook-channel",
+               "Info":  "(1)"
+             },
+             {
                "Id":  "sa-communal_bond"
              },
              {
@@ -992,7 +1008,7 @@
                "HP":  "6",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1070,7 +1086,7 @@
                "HP":  "5",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1089,7 +1105,7 @@
                "Off":  "4",
                "Str":  "4",
                "AP":  "1",
-               "Agi":  "5"
+               "Agi":  "4"
              },
     "Children":  [
              {
@@ -1111,11 +1127,11 @@
     "Name":  "Stone",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "3",
+               "Att":  "4",
                "Off":  "5",
                "Str":  "5",
                "AP":  "2",
-               "Agi":  "1"
+               "Agi":  "2"
              },
     "Children":  [
              {
@@ -1158,7 +1174,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1213,7 +1229,7 @@
                "HP":  "1",
                "Def":  "2",
                "Res":  "2",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1235,6 +1251,9 @@
                "Agi":  "3"
              },
     "Children":  [
+             {
+               "Id":  "rulebook-poison_attacks"
+             },
              {
                "Id":  "rule_tag_skink"
              }
@@ -1272,7 +1291,7 @@
                "HP":  "1",
                "Def":  "2",
                "Res":  "2",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1332,7 +1351,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -1389,7 +1408,7 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1446,6 +1465,9 @@
              {
                "Id":  "rulebook-strider",
                "Info":  "(Water Terrain)"
+             },
+             {
+               "Id":  "sa-mystic_step"
              }
            ]
   },
@@ -1457,7 +1479,7 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1532,7 +1554,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -1543,7 +1565,7 @@
     "Attributes":  {
                "Cha":  "7",
                "Mob":  "7",
-               "Dis":  "8",
+               "Dis":  "7",
                "Hgt":  "2",
                "Rsr":  "-"
              },
@@ -1569,9 +1591,9 @@
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
-               "Def":  "4",
+               "Def":  "3",
                "Res":  "4",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              }
   },
@@ -1581,7 +1603,7 @@
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "2",
-               "Off":  "4",
+               "Off":  "3",
                "Str":  "4",
                "AP":  "1",
                "Agi":  "2"
@@ -1650,7 +1672,7 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -1714,7 +1736,7 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              }
   },
@@ -1869,7 +1891,7 @@
                "HP":  "2",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1975,6 +1997,9 @@
              },
              {
                "Id":  "rulebook-unstable"
+             },
+             {
+               "Id":  "rulebook-solitary"
              }
            ]
   },
@@ -1986,7 +2011,7 @@
                "HP":  "5",
                "Def":  "2",
                "Res":  "2",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2063,7 +2088,7 @@
                "HP":  "1",
                "Def":  "2",
                "Res":  "2",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2095,64 +2120,6 @@
              },
              {
                "Id":  "rule_tag_skink"
-             }
-           ]
-  },
-  {
-    "Id":  "StatlineGlobalSaWeaponBeasts",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Cha":  "6",
-               "Mob":  "6",
-               "Dis":  "6",
-               "Hgt":  "3",
-               "Rsr":  "-"
-             },
-    "Children":  [
-             {
-               "Id":  "sa-communal_bond"
-             },
-             {
-               "Id":  "rulebook-light_troops"
-             },
-             {
-               "Id":  "rulebook-swiftstride"
-             },
-             {
-               "Id":  "rulebook-unruly"
-             }
-           ]
-  },
-  {
-    "Id":  "StatlineDefensiveSaWeaponBeasts",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "HP":  "3",
-               "Def":  "3",
-               "Res":  "4",
-               "Arm":  "3",
-               "Aeg":  "-"
-             }
-  },
-  {
-    "Id":  "StatlineOffensiveSaWeaponBeasts",
-    "Name":  "Weapon Beast",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Att":  "3",
-               "Off":  "3",
-               "Str":  "5",
-               "AP":  "2",
-               "Agi":  "3"
-             },
-    "Children":  [
-             {
-               "Id":  "rule_tag_beast"
-             },
-             {
-               "Id":  "rule_tag_magnasaur"
              }
            ]
   },
@@ -2202,7 +2169,7 @@
                "HP":  "2",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2286,6 +2253,10 @@
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-strider",
+               "Info":  "(Water Terrain)"
              }
            ]
   },
@@ -2297,7 +2268,7 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2319,15 +2290,14 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-first_strike",
-               "Info":  "(Hatred)"
-             },
-             {
                "Id":  "rulebook-poison_attacks"
              },
              {
                "Id":  "rulebook-stomp_attack",
-               "Info":  "(D3)"
+               "Info":  "(1)"
+             },
+             {
+               "Id":  "sa-born_predator"
              },
              {
                "Id":  "rule_tag_magnasaur"
@@ -2380,10 +2350,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "6",
+               "HP":  "5",
                "Def":  "2",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -2417,10 +2387,6 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-first_strike",
-               "Info":  "(Hatred)"
-             },
-             {
                "Id":  "rulebook-fury"
              },
              {
@@ -2430,6 +2396,9 @@
              {
                "Id":  "rulebook-stomp_attack",
                "Info":  "(D6)"
+             },
+             {
+               "Id":  "sa-born_predator"
              },
              {
                "Id":  "rule_tag_magnasaur"
@@ -2470,10 +2439,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -2492,6 +2461,9 @@
              {
                "Id":  "sa-poisoned_javelin",
                "Info":  "(4+)"
+             },
+             {
+               "Id":  "rulebook-light_lance"
              },
              {
                "Id":  "rule_tag_skink"
@@ -2535,10 +2507,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "10",
+               "HP":  "9",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -2548,8 +2520,8 @@
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "1",
-               "Off":  "3",
-               "Str":  "4",
+               "Off":  "2",
+               "Str":  "3",
                "AP":  "0",
                "Agi":  "3"
              },
@@ -2557,6 +2529,9 @@
              {
                "Id":  "sa-poisoned_javelin",
                "Info":  "(4+)"
+             },
+             {
+               "Id":  "rulebook-light_lance"
              },
              {
                "Id":  "rule_tag_skink"
@@ -2587,9 +2562,6 @@
              },
              {
                "Id":  "rule_tag_magnasaur"
-             },
-             {
-               "Id":  "rule_tag_titanopod"
              }
            ]
   },
@@ -2609,5 +2581,133 @@
         "Id": "rule_tag_mount"
       }
     ]
+  },
+  {
+    "Id":  "StatlineGlobalSaSpearbacks",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Cha":  "6",
+               "Mob":  "6",
+               "Dis":  "6",
+               "Hgt":  "3",
+               "Rsr":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "sa-communal_bond"
+             },
+             {
+               "Id":  "rulebook-light_troops"
+             },
+             {
+               "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-unruly"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineDefensiveSaSpearbacks",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "HP":  "3",
+               "Def":  "3",
+               "Res":  "4",
+               "Arm":  "4+",
+               "Aeg":  "-"
+             }
+  },
+  {
+    "Id":  "StatlineOffensiveSaSpearbacks",
+    "Name":  "Spearback",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Att":  "2",
+               "Off":  "3",
+               "Str":  "5",
+               "AP":  "2",
+               "Agi":  "3"
+             },
+    "Children":  [
+             {
+               "Id":  "sa-born_predator"
+             },
+             {
+               "Id":  "sa-shoot_spikes"
+             },
+             {
+               "Id":  "rule_tag_beast"
+             },
+             {
+               "Id":  "rule_tag_magnasaur"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineGlobalSaSalamanders",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Cha":  "6",
+               "Mob":  "6",
+               "Dis":  "6",
+               "Hgt":  "3",
+               "Rsr":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "sa-communal_bond"
+             },
+             {
+               "Id":  "rulebook-light_troops"
+             },
+             {
+               "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-unruly"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineDefensiveSaSalamanders",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "HP":  "3",
+               "Def":  "3",
+               "Res":  "4",
+               "Arm":  "4+",
+               "Aeg":  "-"
+             }
+  },
+  {
+    "Id":  "StatlineOffensiveSaSalamanders",
+    "Name":  "Salamander",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Att":  "2",
+               "Off":  "3",
+               "Str":  "5",
+               "AP":  "2",
+               "Agi":  "3"
+             },
+    "Children":  [
+             {
+               "Id":  "sa-born_predator"
+             },
+             {
+               "Id":  "sa-spout_flames"
+             },
+             {
+               "Id":  "rule_tag_beast"
+             },
+             {
+               "Id":  "rule_tag_magnasaur"
+             }
+           ]
   }
 ]

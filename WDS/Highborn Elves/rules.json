@@ -3,13 +3,13 @@
     "Id": "he-amethyst_crystal",
     "Name": "Amethyst Crystal",
     "Type": "Rule",
-    "Description": "Unless the bearer is <u><link=\"rulebook-shaken\">Shaken</link></u>, Dispelling Rolls made by the bearer’s army gain a +1 modifier.\n If the target of an enemy spell is within 18″ of the bearer, that modifier is increased to +2."
+    "Description": "Unless the bearer is <u><link=\"rulebook-shaken\">Shaken</link></u>, Dispelling Rolls made by the bearer's army versus Learned Spells gain a +1 modifier; if the target of an enemy spell is within 18\" of the bearer, that modifier is +2 instead."
   },
   {
-    "Id": "he-ancient_allies",
-    "Name": "Ancient Allies",
+    "Id": "he-arandai_spear",
+    "Name": "Arandai Spear",
     "Type": "Rule",
-    "Description": "Units marked <u><link=\"ancient_allies\">Ancient Allies</link></u> count toward this category.The sum of the 1 per 1500 Army Points (round fractions up)\nFor example, at 4000 Army Points the Army List is restricted to <u><link=\"ancient_allies\">Ancient Allies(3)</link></u>.\nvalues stated in brackets of all models in the army is restricted to ."
+    "Description": "<u><link=\"rulebook-spear\">Spear</link></u>, +1 AP."
   },
   {
     "Id": "he-asfad_scholar",
@@ -21,13 +21,13 @@
     "Id": "he-asfada_headmaster",
     "Name": "Asfada Headmaster",
     "Type": "Rule",
-    "Description": "The Headmaster's knowledge is so vast, he is a <u><link=\"rulebook-wizard_conclave\">Wizard Conclave (8)</link></u> all by himself.\nNote: he has a total of <u><link=\"rulebook-channel\">Channel (3)</link></u>\n\n • <u><link=\"rulebook-altered_sight\">Altered Sight</link></u> (Cosmology)\n • <u><link=\"rulebook-truth_of_time\">Truth of Time</link></u> (Cosmology)\n • <u><link=\"rulebook-weal_and_woe\">Weal and Woe</link></u> (Cosmology)\n • <u><link=\"rulebook-cosmic_scales\">Cosmic Scales</link></u> (Cosmology)\n • <u><link=\"rulebook-foresight\">Foresight</link></u> (Divination)\n • <u><link=\"rulebook-immortals_bane\">Immortal's Bane</link></u> (Divination)\n • <u><link=\"rulebook-the_stars_align\">The Stars Align</link></u> (Divination)\n • <u><link=\"rulebook-augury_of_despair\">Augury of Triumph</link></u> (Divination)\n • <u><link=\"he-favour_of_meladys\">Favour of Meladys</link></u> (Hereditary Spell)"
+    "Description": "Instead of selecting spells, the Asfada Headmaster knows <i>Cosmology: #1, #2, #3, #5</i>, <i>Divination: #1, #2, #3, and #5</i>."
   },
   {
     "Id": "he-banner_of_becalming",
     "Name": "Banner of Becalming",
     "Type": "Rule",
-    "Description": "In each of the opponent's Magic Phases, immediately after Excess Magic, the opponent <b>must</b> discard 1 Magic Dice."
+    "Description": "In each of your opponent's Magic Phases, unless the bearer is <u><link=\"rulebook-shaken\">Shaken</link></u>, immediately after '<u><link=\"rulebook-excess_magic\">Excess Magic</link></u>' (step 4 of the Magic Phase), the opponent must discard 1 Magic Dice."
   },
   {
     "Id": "he-book_of_meladys",
@@ -45,7 +45,7 @@
     "Id": "he-commander_of_the_veil",
     "Name": "Commander of the Veil",
     "Type": "Rule",
-    "Description": "Arcanadh is equipped with the following Magic Items:\n<u><link=\"special-obsidian_rock\">Obsidian Rock</link></u>, <u><link=\"special-potion_of_power_preservation\">Potion of Power Preservation</link></u>, and <u><link=\"special-scroll_of_power\"></link>Scroll of Power</u>.\nThese Magic Items cannot be used by other friendly models."
+    "Description": "Arcanadh is equipped with the following Magic Items:\n<u><link=\"special-obsidian_rock\">Obsidian Rock</link></u>, <u><link=\"special-potion_of_power_preservation\">Potion of Power Preservation</link></u>, and <u><link=\"special-scroll_of_power\">Scroll of Power</link></u>.\nThese Magic Items cannot be taken by other friendly models."
   },
   {
     "Id": "he-daemons_bane",
@@ -81,13 +81,13 @@
     "Id": "he-fae_miasma",
     "Name": "Fae Miasma",
     "Type": "Rule",
-    "Description": "Attack Attribute - Melee, Shooting.\nCan only be used with Longbows and Paired Weapons.\nWhen a unit suffers one or more wounds from attacks with Fae Miasma (before any saves are taken), all models in the unit suffer a -1 to-hit modifier (both for <u><link=\"rulebook-shooting_attacks\">Shooting Attacks</link></u> and <u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u>), with Duration: One Turn."
+    "Description": "Can only be used with Longbows and <u><link=\"rulebook-paired_weapons\">Paired Weapons</link></u>.\nWhen a unit suffers one or more wounds from attacks with <u><link=\"he-fae_miasma\">Fae Miasma</link></u> (before any saves are taken), all models in the unit suffer a -1 to-hit modifier <i>(both for Shooting Attacks and <u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u>)</i>, with Duration: One Turn."
   },
   {
     "Id": "he-favour_of_meladys",
     "Name": "Favour of Meladys",
     "Type": "Rule",
-    "Description": "The target  gains 2 Protection Tokens which are removed when the spell ends. When a friendly unit within 18\" of the target suffers a wound, after <u><link=\"rulebook-armour_saves\">Armour Saves</link></u> have been taken, but before any <u><link=\"rulebook-special_saves\">Special Saves</link></u> are taken, the target may discard a Protection Token and ignore the wound applying the following rules:\n\n• Rank-and-File models of Height 1 ignore up to 2 wounds per token (provided they are suffered simultaneously).\n\n• Characters, and models of Height 4 or 5, can each only ignore a single wound per Phase.\n\n• Wounds from attacks with <u><link=\"rulebook-multiple_wounds\">Multiple Wounds</link></u> are not ignored, they inflict one less wound instead."
+    "Description": "The target gains two Protection Tokens with Duration: One Turn. Whenever a friendly Health Pool within 18\" suffers an unsaved wound, before special saves, the Caster <b>may</b> discard one Protection Token to prevent:\n-   Two HP losses for Rank-and-File models with Height 1.\n-   One HP loss otherwise.\nA given Health Pool cannot benefit more than twice from this effect during each phase.\nCharacters and models with Height 4-5 can only benefit once per phase."
   },
   {
     "Id": "he-fire_phoenix",
@@ -99,7 +99,7 @@
     "Id": "he-fleet_officer",
     "Name": "Fleet Officer",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-resolute\">Resolute</link></u> and <u><link=\"rulebook-strider\">Strider</link></u> (Water Terrain).\nIf the models unit contains a model that already has <link=\"rulebook-resolute\">Resolute</link></u>  from another source, the unit is considered to have two additional <link=\"rulebook-proper_ranks\">Proper Ranks</link></u>  instead of one.\nThe bearer also gains <u><link=\"rulebook-lightning_attacks\">Lightning Attacks</link></u> and, if using a Longbow, <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>."
+    "Description": "The bearer gains <u><link=\"rulebook-strider\">Strider (Water Terrain)</link></u> and <u><link=\"rulebook-lightning_attacks\">Lightning Attacks</link></u>, and any <u><link=\"rulebook-longbow\">Longbow</link></u> they use gain <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>.\nIn addition, while the bearer is joined to a unit of Sea Guard, all Bows carried by the Rank-and-File models in that unit benefit from <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>."
   },
   {
     "Id": "he-frost_phoenix",
@@ -111,7 +111,7 @@
     "Id": "he-gleaming_robe",
     "Name": "Gleaming Robe",
     "Type": "Rule",
-    "Description": "<u><link=\"rulebook-aegis\">Aegis (3+)</link></u>.\nArmour is <b>set</b> to 1 and can <b>never</b> be improved beyond this.\nIf the wearer <u><link=\"rulebook-miscast\">Miscasts</link></u> and suffers <u><link=\"rulebook-miscast_table\">Witchfire</link></u>, the number of hits is halved (rounding fractions up) for the wearer and its unit."
+    "Description": "<u><link=\"rulebook-aegis\">Aegis (3+)</link></u>.\nThe wearer's Armour Equipment is <b>set</b> to 6+ and can <b>never</b> be improved beyond this.\nIf the wearer Miscasts and suffers <b>Witchfire</b>, the number of hits are halved (rounding fractions up) for the wearer and its unit."
   },
   {
     "Id": "he-grandmaster_of_the_sword",
@@ -123,7 +123,7 @@
     "Id": "he-high_warden_of_the_flame",
     "Name": "High Warden of the Flame",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-aegis\">Aegis (4+)</link></u>, <u><link=\"rulebook-fearless\">Fearless</link></u> and <u><link=\"he-sword_sworn\">Stubborn</link></u>."
+    "Description": "The bearer gains <u><link=\"rulebook-aegis\">Aegis (4+)</link></u> and <u><link=\"rulebook-fearless\">Fearless</link></u>.\nIn addition, while the bearer is joined to a unit of Flame Wardens, it benefits from <u><link=\"rulebook-stubborn\">Stubborn</link></u>."
   },
   {
     "Id": "he-lions_fur",
@@ -135,7 +135,7 @@
     "Id": "he-master_of_canreig_tower",
     "Name": "Master of Canreig Tower",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"he-master_of_spellcrafting\">Master of Spellcrafting</link></u> and <u><link=\"rulebook-wizard_conclave\">Wizard Conclave (3)</link></u>.\n\nThe model has these spells available: \n\n• <u><link=\"rulebook-altered_sight\">Altered Sight</link></u> (Cosmology),\n• <u><link=\"rulebook-mind_fog\">Mind Fog</link></u> (Witchcraft),\n• <u><link=\"he-favour_of_meladys\">Favour of Meladys</link></u> (Hereditary Spell),\n• <u><link=\"rulebook-fountain_of_youth\">Fountain of Youth</link></u> (Druidism),\n• <u><link=\"rulebook-living_steel\">Living Steel</link></u> (Alchemy),\n• <u><link=\"rulebook-predators_instinct\">Predator's Instinct</link></u> (Shamanism),\n• <u><link=\"rulebook-whispers_of_the_veil\">Whispers of the Veil</link></u> (Evocation)."
+    "Description": "The bearer gains <u><link=\"he-master_of_spellcrafting\">Master of Spellcrafting</link></u> and <u><link=\"rulebook-wizard_conclave\">Wizard Conclave (3)</link></u>.\nThe unit selects its spells from the following:\n-   <u><link=\"rulebook-living_steel\">Living Steel</link></u> (Alchemy)\n-   <u><link=\"rulebook-altered_sight\">Altered Sight</link></u> (Cosmology)\n-   <u><link=\"rulebook-fountain_of_youth\">Fountain of Youth</link></u> (Druidism)\n-   <u><link=\"rulebook-whispers_of_the_veil\">Whispers of the Veil</link></u> (Evocation)\n-   <u><link=\"rulebook-predators_instinct\">Predator's Instinct</link></u> (Shamanism)\n-   <u><link=\"rulebook-mind_fog\">Mind Fog</link></u> (Witchcraft)\n-   <u><link=\"he-favour_of_meladys\">Favour of Meladys</link></u> (Hereditary Spell)"
   },
   {
     "Id": "he-master_of_spellcrafting",
@@ -171,13 +171,13 @@
     "Id": "he-order_of_the_fiery_heart",
     "Name": "Order of the Fiery Heart",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, <i>Metal Armour</i>, and the model part's Arm is <b>set</b> to 2.\nThe model replaces its available Paths of Magic with 'Alchemy' and 'Pyromancy', and ignores the 'Missile', 'Damage' spell Types for Learned Spells when targeting units that are Engaged in Combat with itself."
+    "Description": "The model gains <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, <i>Metal Armour</i>, and the model part's Arm is <b>set</b> to 5+.\nThe model replaces its available Paths of Magic with 'Alchemy' and 'Pyromancy', and ignores the 'Missile', 'Damage' spell Types for Learned Spells when targeting units that are Engaged in Combat with itself."
   },
   {
     "Id": "he-protection_of_dorac",
     "Name": "Protection of Dorac",
     "Type": "Rule",
-    "Description": "+3 Arm, +3 Def, and <u><link=\"rulebook-attached\">Attached</link></u>.\nThe model’s Armour can <b>never</b> be improved beyond 5."
+    "Description": "+3 Arm, +3 Def, and <u><link=\"rulebook-assigned\">Assigned</link></u>.\nThe model’s Armour can <b>never</b> be improved beyond 5."
   },
   {
     "Id": "he-queens_cavalier",
@@ -189,7 +189,7 @@
     "Id": "he-queens_companion",
     "Name": "Queen's Companion",
     "Type": "Rule",
-    "Description": "The model's Longbow Shots are <b>set</b> to 3, and the model's unit gains <u><link=\"rulebook-accurate\">Accurate</link></u>."
+    "Description": "<u><link=\"he-moonlight_arrows\">Moonlight Arrows</link></u>. The bearer's <u><link=\"rulebook-longbow\">Longbow</link></u> Shots are <b>set</b> to 3.\nIn addition, while the bearer is joined to a unit of Queen's Guard, all Longbows carried by the Rank-and-File models in that unit benefit from <u><link=\"rulebook-accurate\">Accurate</link></u>."
   },
   {
     "Id": "he-rebirth",
@@ -213,7 +213,7 @@
     "Id": "he-scourge_of_fleets",
     "Name": "Scourge of Fleets",
     "Type": "Rule",
-    "Description": "Balûruth gains <u><link=\"rulebook-grind_attack\">Grind Attacks</link></u> (D6 hits, Str 4, AP 1, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>)."
+    "Description": "Balûruth gains <u><link=\"rulebook-grind_attack\">Grind Attack (D6, Str 4, AP 1, Flaming Attacks)</link></u>."
   },
   {
     "Id": "he-scroll_of_the_pearl_throne",
@@ -237,7 +237,7 @@
     "Id": "he-sliver_of_the_blazing_dawn",
     "Name": "Sliver of the Blazing Dawn",
     "Type": "Rule",
-    "Description": "+1 Str and +2 AP.\nEach successful to-hit roll with this weapon causes two hits instead of one additional hit (usually this means it causes two hits in stead of one). This additional hit is allocated towards the same target."
+    "Description": "+1 Str, +1 AP.\nEach successful to-hit roll with this weapon causes one additional hit <i>(usually this means it causes two hits instead of one)</i>. This additional hit is allocated versus the same target."
   },
   {
     "Id": "he-star_metal_alloy",
@@ -255,7 +255,7 @@
     "Id": "he-the_lance_of_tears",
     "Name": "The Lance of Tears",
     "Type": "Rule",
-    "Description": "Lance.\nThe model gains <u><link=\"rulebook-afflict\">Afflict (-1 Dis)</link></u>, Dhaenala gains +1 Att, <u><link=\"rulebook-fury\">Fury</link></u> and <u><link=\"rulebook-hatred\">Hatred</link></u>.\nIn addition, she loses 1 Attack at the end of every Game Turn in which she was NOT Engaged in Combat, with Duration: Permanent."
+    "Description": "Lance. The model gains <u><link=\"rulebook-afflict\">Afflict (-1 Dis)</link></u>, Dhaenala gains +1 Att and <u><link=\"rulebook-fury\">Fury</link></u> and <u><link=\"rulebook-hatred\">Hatred</link></u>.\nIn addition, she loses 1 Attack at the end of every Game Round in which she was NOT Engaged in Combat. Duration: Permanent – Lingering."
   },
   {
     "Id": "he-valiant",

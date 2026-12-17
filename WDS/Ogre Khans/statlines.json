@@ -27,7 +27,7 @@
                "HP":  "5",
                "Def":  "6",
                "Res":  "6",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -48,8 +48,7 @@
                "Info":  "(D3)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rule_tag_metal_armour"
@@ -84,7 +83,7 @@
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -105,8 +104,7 @@
                "Info":  "(D3)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rule_tag_metal_armour"
@@ -141,7 +139,7 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
@@ -162,8 +160,7 @@
                "Info":  "(D3)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rule_tag_light_armour"
@@ -186,14 +183,15 @@
              },
     "Children":  [
              {
-               "Id":  "ok-animal_master"
-             },
-             {
                "Id":  "rulebook-exclusive",
                "Info":  "(Yetis)"
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-commanding_presence",
+               "Info":  "(12”, Sabretooth Tigers)"
              }
            ]
   },
@@ -205,7 +203,7 @@
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -250,9 +248,6 @@
              },
     "Children":  [
              {
-               "Id":  "ok-animal_master"
-             },
-             {
                "Id":  "rulebook-exclusive",
                "Info":  "(Sabretooth Tigers)"
              },
@@ -274,6 +269,9 @@
              },
     "Children":  [
              {
+               "Id":  "ok-sons_of_the_avalanche"
+             },
+             {
                "Id":  "rule_tag_light_armour"
              },
              {
@@ -294,13 +292,14 @@
              },
     "Children":  [
              {
-               "Id":  "ok-animal_master"
-             },
-             {
                "Id":  "rulebook-solitary"
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-commanding_presence",
+               "Info":  "(12”, Sabretooth Tigers)"
              }
            ]
   },
@@ -312,7 +311,7 @@
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -357,9 +356,6 @@
              },
     "Children":  [
              {
-               "Id":  "ok-animal_master"
-             },
-             {
                "Id":  "rulebook-fearless"
              },
              {
@@ -376,6 +372,10 @@
              },
              {
                "Id":  "rulebook-unruly"
+             },
+             {
+               "Id":  "rulebook-commanding_presence",
+               "Info":  "(12”, Sabretooth Tigers)"
              }
            ]
   },
@@ -384,10 +384,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -420,10 +420,6 @@
                "Info":  "(3D3)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(D6)"
-             },
-             {
                "Id":  "rule_tag_beast"
              },
              {
@@ -439,7 +435,7 @@
                "Cha":  "6",
                "Mob":  "6",
                "Dis":  "9",
-               "Hgt":  "1",
+               "Hgt":  "3",
                "Rsr":  "-"
              },
     "Children":  [
@@ -473,8 +469,8 @@
     "Attributes":  {
                "HP":  "5",
                "Def":  "6",
-               "Res":  "5",
-               "Arm":  "4",
+               "Res":  "6",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -500,8 +496,7 @@
                "Info":  "(D3 hits)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1 hit)"
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rulebook-weapon_master"
@@ -551,7 +546,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "ok-erus_secret_recipes"
@@ -563,7 +558,7 @@
                "Id":  "ok-gone_but_not_forgotten"
              },
              {
-               "Id":  "war_platform"
+               "Id":  "rulebook-war_platform"
              }
            ]
   },
@@ -575,7 +570,7 @@
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -658,7 +653,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
@@ -679,8 +674,7 @@
                "Info":  "(1)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rule_tag_light_armour"
@@ -700,13 +694,7 @@
                "Dis":  "8",
                "Hgt":  "3",
                "Rsr":  "-"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-first_strike",
-               "Info":  "(Resolute)"
              }
-           ]
   },
   {
     "Id":  "StatlineDefensiveOkBruisers",
@@ -716,7 +704,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -737,11 +725,10 @@
                "Info":  "(1)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
+               "Id":  "rulebook-great_weapon"
              },
              {
-               "Id":  "rulebook-great_weapon"
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rule_tag_metal_armour"
@@ -764,9 +751,6 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-courageous"
-             },
-             {
                "Id":  "rulebook-exclusive",
                "Info":  "(Scraplord)"
              },
@@ -781,6 +765,9 @@
              },
              {
                "Id":  "rulebook-unruly"
+             },
+             {
+               "Id":  "ok-back_to_work"
              }
            ]
   },
@@ -792,7 +779,7 @@
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -848,7 +835,7 @@
                "HP":  "2",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -915,7 +902,7 @@
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -991,7 +978,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -1028,10 +1015,6 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-ambush",
-               "Info":  "(Battlefield Edge)"
-             },
-             {
                "Id":  "rulebook-fearless"
              },
              {
@@ -1059,7 +1042,7 @@
                "HP":  "4",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1074,7 +1057,7 @@
     "Name":  "Kin-Eater",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "4",
+               "Att":  "5",
                "Off":  "3",
                "Str":  "5",
                "AP":  "2",
@@ -1083,10 +1066,6 @@
     "Children":  [
              {
                "Id":  "rulebook-hatred"
-             },
-             {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(D3)"
              },
              {
                "Id":  "rule_tag_ogre"
@@ -1118,7 +1097,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -1167,7 +1146,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -1188,65 +1167,7 @@
                "Info":  "(1)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
-             },
-             {
-               "Id":  "rule_tag_metal_armour"
-             },
-             {
-               "Id":  "rule_tag_ogre"
-             }
-           ]
-  },
-  {
-    "Id":  "StatlineGlobalOkMercenaryGunners",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Cha":  "6",
-               "Mob":  "6",
-               "Dis":  "8",
-               "Hgt":  "3",
-               "Rsr":  "-"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-disciplined"
-             }
-           ]
-  },
-  {
-    "Id":  "StatlineDefensiveOkMercenaryGunners",
-    "Name":  "",
-    "Type":  "Statline",
-    "Attributes":  {
-               "HP":  "3",
-               "Def":  "4",
-               "Res":  "4",
-               "Arm":  "2",
-               "Aeg":  "-"
-             }
-  },
-  {
-    "Id":  "StatlineOffensiveOkMercenaryGunners",
-    "Name":  "Mercenary Gunner",
-    "Type":  "Statline",
-    "Attributes":  {
-               "Att":  "3",
-               "Off":  "4",
-               "Str":  "5",
-               "AP":  "2",
-               "Agi":  "2"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-impact_hits",
-               "Info":  "(1)"
-             },
-             {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rule_tag_metal_armour"
@@ -1276,7 +1197,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
@@ -1297,12 +1218,11 @@
                "Info":  "(1)"
              },
              {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
-             },
-             {
                "Id":  "ok-hand_cannon",
                "Info":  "(4+)"
+             },
+             {
+               "Id":  "ok-sons_of_the_avalanche"
              },
              {
                "Id":  "rule_tag_light_armour"
@@ -1343,7 +1263,7 @@
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -1447,7 +1367,7 @@
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -1463,6 +1383,9 @@
                "Agi":  "3"
              },
     "Children":  [
+             {
+               "Id":  "rulebook-light_lance"
+             },
              {
                "Id":  "rule_tag_scrapling"
              }
@@ -1530,10 +1453,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1628,10 +1551,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "3",
                "Res":  "6",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -1711,10 +1634,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "7",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
@@ -1757,7 +1680,7 @@
                "HP":  "9",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
@@ -1786,6 +1709,65 @@
              },
              {
                "Id":  "rule_tag_giant"
+             },
+             {
+               "Id":  "rule_tag_light_armour"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineGlobalOkBeastHunters",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Cha":  "6",
+               "Mob":  "6",
+               "Dis":  "8",
+               "Hgt":  "3",
+               "Rsr":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-solitary"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineDefensiveOkBeastHunters",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "HP":  "3",
+               "Def":  "4",
+               "Res":  "4",
+               "Arm":  "5+",
+               "Aeg":  "-"
+             }
+  },
+  {
+    "Id":  "StatlineOffensiveOkBeastHunters",
+    "Name":  "Beast Hunter",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Att":  "3",
+               "Off":  "4",
+               "Str":  "5",
+               "AP":  "2",
+               "Agi":  "2"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-impact_hits",
+               "Info":  "(1)"
+             },
+             {
+               "Id":  "ok-sons_of_the_avalanche"
+             },
+             {
+               "Id":  "rule_tag_ogre"
              },
              {
                "Id":  "rule_tag_light_armour"
