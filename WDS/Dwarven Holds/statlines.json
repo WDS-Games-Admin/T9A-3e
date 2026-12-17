@@ -31,7 +31,7 @@
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -82,6 +82,9 @@
              },
              {
                "Id":  "rulebook-disciplined"
+             },
+             {
+               "Id":  "rulebook-light_troops"
              }
            ]
   },
@@ -93,14 +96,9 @@
                "HP":  "4",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-shield"
              }
-           ]
   },
   {
     "Id":  "StatlineMountDhShieldBearers",
@@ -143,17 +141,16 @@
                "Info":  "(1)"
              },
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-disciplined"
              },
              {
-               "Id":  "rulebook-exclusive",
-               "Info":  "(Height 1)"
+               "Id":  "rulebook-war_platform"
              },
              {
-               "Id":  "rulebook-war_platform"
+               "Id":  "dh-rune_of_high_vengeance"
              }
            ]
   },
@@ -165,7 +162,7 @@
                "HP":  "6",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -223,7 +220,7 @@
                "HP":  "3",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -270,6 +267,9 @@
     "Children":  [
              {
                "Id":  "rulebook-disciplined"
+             },
+             {
+               "Id":  "rulebook-light_troops"
              }
            ]
   },
@@ -281,14 +281,9 @@
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
-             },
-    "Children":  [
-             {
-               "Id":  "rulebook-shield"
              }
-           ]
   },
   {
     "Id":  "StatlineGlobalDhRunicSmith",
@@ -326,7 +321,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -391,7 +386,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -464,8 +459,8 @@
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "0",
-               "Aeg":  "6"
+               "Arm":  "-",
+               "Aeg":  "6+"
              },
     "Children":  [
              {
@@ -538,8 +533,8 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "5",
-               "Aeg":  "5"
+               "Arm":  "2+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -569,6 +564,9 @@
              },
              {
                "Id":  "rule_tag_dwarf"
+             },
+             {
+               "Id":  "rule_tag_metal_armour"
              }
            ]
   },
@@ -613,7 +611,7 @@
                "Info":  "(Battlefield Edge)"
              },
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-captain"
@@ -638,7 +636,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -648,6 +646,9 @@
              },
              {
                "Id":  "rulebook-shield"
+             },
+             {
+               "Id":  "dh-shield_wall"
              },
              {
                "Id":  "dh-the_aleward_crew"
@@ -704,7 +705,7 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -728,6 +729,9 @@
              {
                "Id":  "rulebook-devastating_charge",
                "Info":  "(+1 Str, +1 AP)"
+             },
+             {
+               "Id":  "dh-hold"
              },
              {
                "Id":  "rule_tag_dwarf"
@@ -766,12 +770,12 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
              {
-               "Id":  "rulebook-shield"
+               "Id":  "dh-shield_wall"
              }
            ]
   },
@@ -819,7 +823,7 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -881,7 +885,7 @@
                "HP":  "1",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -941,9 +945,6 @@
              },
              {
                "Id":  "rulebook-disciplined"
-             },
-             {
-               "Id":  "rulebook-resolute"
              }
            ]
   },
@@ -955,7 +956,7 @@
                "HP":  "1",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -965,6 +966,9 @@
              },
              {
                "Id":  "rulebook-shield"
+             },
+             {
+               "Id":  "dh-shield_sworn"
              }
            ]
   },
@@ -1026,8 +1030,8 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "6"
+               "Arm":  "-",
+               "Aeg":  "6+"
              },
     "Children":  [
              {
@@ -1113,8 +1117,8 @@
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "6"
+               "Arm":  "-",
+               "Aeg":  "6+"
              },
     "Children":  [
              {
@@ -1189,7 +1193,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -1250,7 +1254,7 @@
                "HP":  "5",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -1290,16 +1294,16 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-devastating_charge",
-               "Info":  "(+10 Agi)"
-             },
-             {
                "Id":  "rulebook-grind_attack",
                "Info":  "(3D3)"
              },
              {
                "Id":  "dh-forge_repeater",
                "Info":  "(4+)"
+             },
+             {
+               "Id":  "rulebook-impact_hits",
+               "Info":  "(3D3)"
              },
              {
                "Id":  "rule_tag_construct"
@@ -1332,7 +1336,7 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1410,8 +1414,8 @@
                "HP":  "5",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "3",
-               "Aeg":  "5"
+               "Arm":  "4+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -1481,7 +1485,7 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1542,7 +1546,7 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1614,7 +1618,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -1693,7 +1697,7 @@
                "HP":  "5",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },

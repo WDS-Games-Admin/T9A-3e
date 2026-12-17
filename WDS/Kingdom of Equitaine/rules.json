@@ -39,7 +39,7 @@
     "Id": "koe-black_knights_tonic",
     "Name": "Black Knight's Tonic",
     "Type": "Rule",
-    "Description": "One use only. Duration: One Phase.\nThe first time the bearer’s model suffers an unsaved wound from an attack with <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (X)</link></u>, the model gains <u><link=\"rulebook-immune\">Immune</link></u> (<u><link=\"rulebook-multiple_wounds\">Multiple Wounds</link></u>)."
+    "Description": "One use only. Duration: Instant.\nCan be activated when the model loses its last HP: ignore all simultaneous wounds, and the model's HP is <b>set</b> to 1."
   },
   {
     "Id": "koe-borrowed_steed",
@@ -51,7 +51,7 @@
     "Id": "koe-braziers",
     "Name": "Braziers",
     "Type": "Rule",
-    "Description": "In each <u><link=\"rulebook-shooting_phase\">Shooting Phase</link></u>, before selecting its target, a unit containing Braziers <b>may</b> choose to gain <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u> (Shooting), with Duration: One Phase."
+    "Description": "<b>May</b> be activated in the <u><link=\"rulebook-shooting_phase\">Shooting Phase</link></u>, before selecting the model's target: all model parts with <u><link=\"koe-braziers\">Braziers</link></u> in the unit gain <u><link=\"rulebook-flaming_attacks\">Flaming Attacks (Shooting)</link></u>, with Duration: End of Phase."
   },
   {
     "Id": "koe-breath_of_the_lady",
@@ -69,7 +69,7 @@
     "Id": "koe-castellans_crest",
     "Name": "Castellan's Crest",
     "Type": "Rule",
-    "Description": "One use only. May be activated immediately after failing a Charge Range roll with the bearer or the bearer’s unit in the Charge Phase: the bearer or the bearer’s unit <b>must</b> reroll its failed Charge Range roll. Other Characters Charging out of the bearer’s unit are not affected."
+    "Description": "One use only. Duration: Instant.\n<b>May</b> be activated immediately after failing a Charge Range roll with the bearer or the bearer's unit in the <u><link=\"rulebook-charge_phase\">Charge Phase</link></u>: the bearer or its unit <b>must</b> re-roll its failed Charge Range roll.\nOther Characters Charging out of the bearer's unit are not affected."
   },
   {
     "Id": "koe-castle_guard",
@@ -81,7 +81,7 @@
     "Id": "koe-champion_of_the_green_knight",
     "Name": "Champion of the Green Knight",
     "Type": "Rule",
-    "Description": "The 'Fey Rider' model part gains a <u><link=\"bastard_sword\">Bastard Sword</link></u>.\n\nPlace a Forest* underneath the model until the model is removed as a casualty. This Forest always extends up to the edges of the model’s Unit Boundary (and no further), even if the unit moves or changes its formation.\n* You may place a marker next to the unit instead."
+    "Description": "The 'Fey Rider' model part gains a <u><link=\"koe-bastard_sword\">Bastard Sword</link></u>.\nPlace a Forest* underneath the model until the model is removed as a casualty.\nThis Forest always extends up to the edges of the model's Unit Boundary <i>(and no further)</i>, even if the unit moves or changes its formation.\n* You can place a 'Forest' marker next to the unit instead."
   },
   {
     "Id": "koe-chosen_of_the_snow_childe",
@@ -111,7 +111,7 @@
     "Id": "koe-courtier_of_the_dawn",
     "Name": "Courtier of the Dawn",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-fly\">Fly</link></u> and <u><link=\"rulebook-wizard_conclave\">Wizard Conclave (1)</link></u>.\nThe unit selects its spells from the following:\n\n• <u><link=\"rulebook-predators_instinct\">Predator's Instinct</link></u> (Shamanism)."
+    "Description": "The model gains <u><link=\"rulebook-fly\">Fly</link></u> and <u><link=\"rulebook-wizard_conclave\">Wizard Conclave (1)</link></u>.\nAll friendly model parts with <i>Human</i> or <i>Fey</i> that are Engaged in the same Combined Combat as a Charging Courtier of the Dawn benefit from <u><link=\"rulebook-zeal\">Zeal</link></u>, with Duration: Round of Combat.\nThe unit selects its spells from the following:\n-   <u><link=\"rulebook-predators_instinct\">Predator's Instinct</link></u> (Shamanism)\n-   <u><link=\"koe-breath_of_the_lady\">Breath of the Lady</link></u> (Hereditary Spell)"
   },
   {
     "Id": "koe-courtier_of_the_dusk",
@@ -147,7 +147,7 @@
     "Id": "koe-fae_breasplate",
     "Name": "Fae Breasplate",
     "Type": "Rule",
-    "Description": "+1 Arm and <u><link=\"rulebook-distracting\">Distracting (1)</link></u>."
+    "Description": "+1 Arm and <u><link=\"rulebook-distracting\">Distracting</link></u>."
   },
   {
     "Id": "koe-faith",
@@ -165,7 +165,7 @@
     "Id": "koe-flickering_lights",
     "Name": "Flickering Lights",
     "Type": "Rule",
-    "Description": "Friendly units entirely with Height 1 and within 3\" of the model are considered to be in <u><link=\"rulebook-cover\">Soft Cover</link></u>."
+    "Description": "The Shooting Attacks of enemy units within 12\" of one or more units containing <u><link=\"koe-flickering_lights\">Flickering Lights</link></u> suffer a -1 to-hit penalty."
   },
   {
     "Id": "koe-forbearance",
@@ -183,31 +183,31 @@
     "Id": "koe-fortress_of_faith",
     "Name": "Fortress of Faith",
     "Type": "Rule",
-    "Description": "The wearer gains <i>Holy Vows</i>, and all <u><link=\"rulebook-armour_saves\">Armour Save</link></u> rolls of a natural '1' made by the wearer must be rerolled."
+    "Description": "The wearer gains <i>Holy Vows</i>, and all Armour Save rolls of 1 made by the wearer <b>must</b> be re-rolled."
   },
   {
     "Id": "koe-generosity",
     "Name": "Generosity",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-attached\">Attached</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Rank-and-File)</link></u>.\nRank-and-File models with <u><link=\"koe-nobility\">Nobility</link></u> in the unit that the bearer is deployed in gain a <u><link=\"koe-bastard _sword\">Bastard Sword</link></u> and <u><link=\"rulebook-weapon_master\">Weapon Master</link></u>, with Duration: Permanent."
+    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u> and <u><link=\"rulebook-exclusive\">Exclusive (Rank-and-File)</link></u>.\nIn addition, if Deployed in a unit whose Rank-and-File models have <u><link=\"koe-nobility\">Nobility</link></u>, then all Rank-and-File model parts without <i>Mount</i> in that unit gain a <u><link=\"koe-bastard_sword\">Bastard Sword</link></u> and <u><link=\"rulebook-weapon_master\">Weapon Master</link></u>, with Duration: Permanent – Lingering."
   },
   {
     "Id": "koe-honour",
     "Name": "Honour",
     "Type": "Rule",
-    "Description": "The model's part gains <u><link=\"rulebook-devastating_charge\">Devastating Charge (+2 Att)</link></u>, and its unit's Charge Range rolls are <b>Maximised</b>."
+    "Description": "The model part gains <u><link=\"rulebook-devastating_charge\">Devastating Charge (+2 Att)</link></u>, and its unit's Charge Range rolls gain <b>Maximised</b>."
   },
   {
     "Id": "koe-hooded_men",
     "Name": "Hooded Men",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u> and <u><link=\"rulebook-skirmisher\">Skirmisher</link></u>."
+    "Description": "The model gains <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u>, <u><link=\"rulebook-skirmisher\">Skirmisher</link></u>, and <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>, as well as a <u><link=\"rulebook-longbow\">Longbow (3+)</link></u>."
   },
   {
     "Id": "koe-infuriating_wit",
     "Name": "Infuriating Wit",
     "Type": "Rule",
-    "Description": "<b>Maximised</b> (Charge Range rolls) towards any unit containing Hernaut."
+    "Description": "Enemy units benefit from <b>Maximised (Charge Range rolls)</b> towards any unit containing Hernaut."
   },
   {
     "Id": "koe-justice",
@@ -231,7 +231,7 @@
     "Id": "koe-ladys_favour",
     "Name": "Lady's Favour",
     "Type": "Rule",
-    "Description": "One use only. May be activated when the bearer's unit is chosen as the target of an Orison.\nThe bearer's unit gains the effects of all Orisons (i.e. Dis <b>set</b> to 9, +2 Off,  <u><link=\"rulebook-aegis\">Aegis (5+)</link></u>, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, ignore <u><link=\"rulebook-parry\">Parry</link></u>), with Duration: One turn."
+    "Description": "One use only. Duration: One Turn.\n<b>May</b> be activated when the bearer's unit is chosen as the target of an Orison: the bearer's unit gains the effects of all Orisons <i>(i.e Dis <b>set</b> to 9, +2 Off, <u><link=\"rulebook-aegis\">Aegis (5+)</link></u> and <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, and ignore <u><link=\"rulebook-parry\">Parry</link></u></i>)."
   },
   {
     "Id": "koe-lance_formation",
@@ -243,13 +243,7 @@
     "Id": "koe-leprechaun_companion",
     "Name": "Leprechaun Companion",
     "Type": "Rule",
-    "Description": "Each <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attack</link></u> allocated against Hernaut that fails its to-hit roll is instead allocated to the attacking model’s Health Pool with <u><link=\"rulebook-automatic_hits\">Automatic Hits</link></u>."
-  },
-  {
-    "Id": "koe-lords_arms",
-    "Name": "Lord's Arms",
-    "Type": "Rule",
-    "Description": "The restriction on the maximum number of Proper Ranks  from Lance Formation is increased to three for the bearer's unit."
+    "Description": "Each Standard Melee Attack allocated against Hernaut that fails its to-hit roll is instead allocated versus the attacking model's Health Pool with <u><link=\"rulebook-automatic_hits\">Automatic Hits</link></u>."
   },
   {
     "Id": "koe-minstrel",
@@ -279,7 +273,7 @@
     "Id": "koe-ordo_minister",
     "Name": "Ordo Minister",
     "Type": "Rule",
-    "Description": "Anytime during a friendly Magic Phase, before ‘Casting and Dispelling Spells’ (Magic Phase, step 5), each unit containing Ordo Minister <b>may</b> gain one of the following effects:\n\n• <u><link=\"rulebook-raise\">Raise</link></u> 1 HP on a Rank-and-File Health Pool in the unit.\n• Discard 1 Blessing Token and <u><link=\"rulebook-raise\">Raise</link></u> 1 HP on any model in the unit."
+    "Description": "Anytime during a friendly <u><link=\"rulebook-magic_phase\">Magic Phase</link></u>, before 'Casting and Dispelling Spells' (step 5 of the Magic Phase), each unit containing an <u><link=\"koe-ordo_minister\">Ordo Minister</link></u> <b>may</b> gain one of the following effects:\n-   The unit's Rank-and-File Health Pool <b>Raises</b> 1 HP.\n-   Discard 1 Blessing Token: any model in the unit <b>Recovers</b> 1 HP."
   },
   {
     "Id": "koe-ordo_wardens",
@@ -291,7 +285,7 @@
     "Id": "koe-oriflamme",
     "Name": "Oriflamme",
     "Type": "Rule",
-    "Description": "The bearer's unit gains <u><link=\"rulebook-afflict\">Afflict (-1 Dis)</link></u> and <u><link=\"rulebook-horror\">Horror</link></u>."
+    "Description": "<u><link=\"rulebook-afflict\">Afflict (cannot benefit from Courageous)</link></u>."
   },
   {
     "Id": "koe-orison_of_discipline",
@@ -315,13 +309,13 @@
     "Id": "koe-orisons",
     "Name": "Orisons",
     "Type": "Rule",
-    "Description": "During Pre-game Selections, a Kingdom of Equitaine army creates a pool of Blessing Tokens: one Blessing Token for each unit in your Army List with Holy Vows. There can never be more than 6 tokens in the pool. Blessing Tokens can be used in each Magic Phase, at any time before ‘Casting and Dispelling Spells’ (Magic Phase, step 5): discard a Token, choose a friendly unit anywhere on the battlefield, and grant one of the following Model Rules. All those effects have Duration: One Turn.\n\n• <u><link=\"koe-orison_of_discipline\">Orison of Discipline</link></u>: Discipline is <b>set</b> to 9.\n• <u><link=\"koe-orison_of_shielding\">Orison of Shielding</link></u>: <u><link=\"rulebook-aegis\">Aegis (5+)</link></u>.\n• <u><link=\"koe-orison_of_striking\">Orison of Striking</link></u>: +2 Off, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, and ignore <u><link=\"rulebook-parry\">Parry</link></u>. Model parts with Mount are not affected.\n\nNo model can be affected by more than one of the above effects simultaneously unless specifically stated.\nApplying an Orison to a model cancels any Orisons previously applied to it, unless specifically stated that it can be affected by them simultaneously."
+    "Description": "During <u><link=\"rulebook-pregame_selections\">Pre-game Selections</link></u>, a Kingdom of Equitaine army creates a pool of Blessing Tokens: one for each unit in your Army List with <i>Holy Vows</i>. There can <b>never</b> be more than 6 tokens in the pool. Blessing Tokens can be used in each <u><link=\"rulebook-magic_phase\">Magic Phase</link></u>, at any time before 'Casting and Dispelling Spells' (step 5 of the Magic Phase): discard a Token, choose a friendly unit anywhere on the battlefield, and grant one of the following Model Rules, with Duration: One Game Round.\n-   <b>Orison of Discipline:</b> Discipline <b>set</b> to 9.\n-   <b>Orison of Shielding:</b> <u><link=\"rulebook-aegis\">Aegis (5+)</link></u>.\n-   <b>Orison of Striking:</b> +2 Off, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, and ignore <u><link=\"rulebook-parry\">Parry</link></u>. Model parts with <i>Mount</i> are not affected.\nNo model can be affected by more than one of the above effects simultaneously unless specifically stated.\nApplying an Orison to a model cancels any Orisons previously applied to it, unless specifically stated that it can be affected by them simultaneously."
   },
   {
     "Id": "koe-our_brave_king",
     "Name": "Our Brave King",
     "Type": "Rule",
-    "Description": "Combats containing a friendly unit where the Rank-and-File models contains Common folk within 12\" of King Henry the Young gain a bonus to <u><link=\"rulebook-static_combat_score\">Static Combat Resolution</link></u> equal to the number of unsaved wounds inflicted by King Henry the Young in the current Melee Phase. This does not apply to combats King Henry is a part of."
+    "Description": "Combats containing a friendly unit where the Rank-and-File models contains Commonfolk within 12\" of King Henry the Young gain a bonus to Static Combat Resolution equal to the number of unsaved wounds inflicted by King Henry the Young in the current <u><link=\"rulebook-melee_phase\">Melee Phase</link></u>.\nThis does not apply to Combats King Henry is a part of."
   },
   {
     "Id": "koe-percivals_panoply",
@@ -357,7 +351,7 @@
     "Id": "koe-sacred_chalice",
     "Name": "Sacred Chalice",
     "Type": "Rule",
-    "Description": "The bearer gains <u><link=\"rulebook-magic_resistance\">Magic Resistance (1)</link></u>.\nIn addition, each time the bearer’s unit is the target of an enemy Spell, the bearer gains <u><link=\"rulebook-channel\">Channel (1)</link></u> until the end of following Magic Phase."
+    "Description": "The bearer gains <u><link=\"rulebook-magic_resistance\">Magic Resistance (1)</link></u>.\nIn addition, each time the bearer's unit is the target of an enemy spell, the bearer gains <u><link=\"rulebook-channel\">Channel (1)</link></u> until the end of the following <u><link=\"rulebook-magic_phase\">Magic Phase</link></u>."
   },
   {
     "Id": "koe-sacred_relic",
@@ -396,10 +390,16 @@
     "Description": "Unit profiles in this Army Book contain an additional Characteristic: 'Aegis (Aeg)'. This gives the unit rule <u><link=\"rulebook-aegis\">Aegis (X+)</link></u>, where X is the Aeg value.\nLack of an Aeg value does not prevent a unit from being affected by Aegis modifiers."
   },
   {
+    "Id": "koe-the_fated_hour",
+    "Name": "The Fated Hour",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-ambush\">Ambush (Forest and Water Terrain)</link></u>, and all Ambush rolls made for the model's unit are <b>Maximised</b>."
+  },
+  {
     "Id": "koe-the_quest",
     "Name": "The Quest",
     "Type": "Rule",
-    "Description": "During Pre-game Selections, an army containing <u>The Quest</u> selects a unit entry from the opponent’s Army Book, which cannot be a Character mount (but can be a Character Entry).\nAll instances of the selected Unit Entry in the opponent's Army List are marked with a Quest Marker.\nModel parts with The Quest benefit from <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u> (against units containing a Quest Marker) and <u><link=\"rulebook-zeal\">Zeal</link></u> (against units containing a Quest Marker)."
+    "Description": "During <u><link=\"rulebook-pregame_selections\">Pre-game Selections</link></u>, an army containing <b>The Quest</b> selects a unit entry from the opponent's Army Book, which cannot be a Character mount <i>(but can be a Character Entry)</i>: all instances of the selected Unit Entry in the opponent's Army List are marked with a Quest Marker.\nModel parts with <b>The Quest</b> benefit from <u><link=\"rulebook-lethal_strike\">Lethal Strike (versus units containing a Quest Marker)</link></u> and <u><link=\"rulebook-zeal\">Zeal (versus units containing a Quest Marker)</link></u>."
   },
   {
     "Id": "koe-traits_of_a_hero",
@@ -417,7 +417,7 @@
     "Id": "koe-tristans_resolve",
     "Name": "Tristan's Resolve",
     "Type": "Rule",
-    "Description": "+1 Att and +1 AP.\nAfter a successful to-hit roll, the attacker <b>may</b> discard one of the hits with this weapon and choose an <u><link=\"rulebook-weapon_enchantments\">Enchanted Weapon</link></u> carried by the model the Attack was allocated against: at the end of the Agility Step, all <u><link=\"rulebook-weapon_enchantments\">Weapon Enchantments</link></u> on it are ignored and the weapon ceases to be an <u><link=\"rulebook-weapon_enchantments\">Enchanted Weapon</link></u>, with Duration: Permanent."
+    "Description": "+1 Att, +1 AP.\nAfter a successful to-hit roll, the bearer <b>may</b> discard one of the hits made with this weapon and choose an Enchanted Weapon carried by the model the attack was allocated versus: at the end of the Agility Step, all <u><link=\"rulebook-weapon_enchantments\">Weapon Enchantments</link></u> on it are ignored and the weapon ceases to be an Enchanted Weapon, with Duration: Permanent – Lingering."
   },
   {
     "Id": "koe-uthers_mettle",
@@ -429,12 +429,12 @@
     "Id": "koe-valour",
     "Name": "Valour",
     "Type": "Rule",
-    "Description": "The bearer gains <u><link=\"rulebook-fearless\">Fearless</link></u> and its <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attacks</link></u> gain <u><link=\"rulebook-multiple_wounds\">Multiple Wounds</link></u> (2, towards Res 5 or more)."
+    "Description": "The bearer gains <u><link=\"rulebook-fearless\">Fearless</link></u> and <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2, versus Res 5 or more)</link></u>."
   },
   {
     "Id": "koe-warden_of_the_hooded_man",
     "Name": "Warden of the Hooded Man",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-terror\">Terror</link></u>.\nThe 'Fey Rider' model part gains a <u><link=\"rulebook-lance\">Lance</link></u> and its <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attacks</link></u> gain <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2, towards Height 4-5)</link></u>."
+    "Description": "The model gains <u><link=\"rulebook-terror\">Terror</link></u>.\nThe 'Fey Rider' model part gains a <u><link=\"rulebook-lance\">Lance</link></u>, and its Standard <u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u> gain <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2, versus Height 4-5)</link></u>."
   }
 ]

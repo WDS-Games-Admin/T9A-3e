@@ -35,6 +35,16 @@
     ]
   },
   {
+    "Id": "OptionRhGeneral",
+    "Name": "General",
+    "Type": 1,
+    "ItemsToAdd": [
+      {
+        "Id": "rulebook-general"
+      }
+    ]
+  },
+  {
     "Id": "OptionRhBow",
     "Name": "Bow",
     "Type": 1,
@@ -853,12 +863,12 @@
                       ]
   },
   {
-      "Id":  "option_card_astral_union_hereditary_spells",
-      "Name":  "Astral Union",
+      "Id":  "option_card_life_finds_a_way_hereditary_spells",
+      "Name":  "Life Finds a Way",
       "Type":  7,
       "ExtraItems":  [
                           {
-                              "Id":  "astral union/hereditary spells",
+                              "Id":  "life finds a way/hereditary spells",
                               "Type":  "Card"
                           }
                       ]
@@ -930,12 +940,12 @@
                       ]
   },
   {
-      "Id":  "option_card_duty_is_eternal_hereditary_spells",
-      "Name":  "Duty is Eternal",
+      "Id":  "option_card_scouring_sands_hereditary_spells",
+      "Name":  "Scouring Sands",
       "Type":  7,
       "ExtraItems":  [
                           {
-                              "Id":  "duty is eternal/hereditary spells",
+                              "Id":  "scouring sands/hereditary spells",
                               "Type":  "Card"
                           }
                       ]
@@ -1434,6 +1444,21 @@
                       ]
   },
   {
+      "Id":  "option_card_scroll_of_shapeshifting_potions_&_scrolls",
+      "Name":  "Scroll of Shapeshifting",
+      "Type":  7,
+      "ExtraItems":  [
+                          {
+                              "Id":  "scroll of shapeshifting/potions & scrolls",
+                              "Type":  "Card"
+                          },
+                          {
+                              "Id":  "special-scroll_of_shapeshifting",
+                              "Type":  "Rule"
+                          }
+                      ]
+  },
+  {
       "Id":  "option_card_scroll_of_draining_potions_&_scrolls",
       "Name":  "Scroll of Draining",
       "Type":  7,
@@ -1464,16 +1489,16 @@
                       ]
   },
   {
-      "Id":  "option_card_scroll_of_the_free_mind_potions_&_scrolls",
-      "Name":  "Scroll of the Free Mind",
+      "Id":  "option_card_scroll_of_a_flexible_mind_potions_&_scrolls",
+      "Name":  "Scroll of a Flexible Mind",
       "Type":  7,
       "ExtraItems":  [
                           {
-                              "Id":  "scroll of the free mind/potions & scrolls",
+                              "Id":  "scroll of a flexible mind/potions & scrolls",
                               "Type":  "Card"
                           },
                           {
-                              "Id":  "special-essence_of_a_free_mind",
+                              "Id":  "special-scroll_of_a_flexible_mind",
                               "Type":  "Rule"
                           }
                       ]
