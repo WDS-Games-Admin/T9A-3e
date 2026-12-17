@@ -39,7 +39,7 @@
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -106,7 +106,7 @@
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -149,7 +149,7 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-disciplined"
@@ -186,7 +186,7 @@
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -250,7 +250,7 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-disciplined"
@@ -326,9 +326,6 @@
                "Id":  "rulebook-solitary"
              },
              {
-               "Id":  "rulebook-stubborn"
-             },
-             {
                "Id":  "rulebook-swiftstride"
              },
              {
@@ -350,10 +347,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "6",
-               "Def":  "4",
-               "Res":  "8",
-               "Arm":  "4",
+               "HP":  "7",
+               "Def":  "5",
+               "Res":  "6",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -371,7 +368,7 @@
     "Name":  "Sha Guardian",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "5",
+               "Att":  "4",
                "Off":  "4",
                "Str":  "5",
                "AP":  "2",
@@ -384,6 +381,9 @@
              {
                "Id":  "rulebook-stomp_attack",
                "Info":  "(D6)"
+             },
+             {
+               "Id":  "rulebook-lethal_strike"
              },
              {
                "Id":  "rule_tag_mount"
@@ -427,7 +427,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -491,7 +491,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -534,7 +534,7 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-exclusive",
@@ -565,7 +565,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -629,7 +629,7 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "rulebook-fly"
@@ -714,7 +714,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -773,11 +773,8 @@
                "Id":  "rulebook-solitary"
              },
              {
-               "Id":  "rulebook-stubborn"
-             },
-             {
                "Id":  "rulebook-terror"
-             },             
+             },
              {
                "Id":  "rulebook-swiftstride"
              },
@@ -826,7 +823,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -884,7 +881,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
@@ -952,8 +949,8 @@
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "2",
-               "Aeg":  "5"
+               "Arm":  "5+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -975,14 +972,10 @@
              },
     "Children":  [
              {
-               "Id":  "ud-aspis_arrows"
-             },
-             {
                "Id":  "rulebook-lethal_strike"
              },
              {
-               "Id":  "rulebook-bow",
-               "Info":  "(4+)"
+               "Id":  "rulebook-halberd"
              },
              {
                "Id":  "rule_tag_mount"
@@ -1000,7 +993,7 @@
     "Name":  "Bound Spirits",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "2",
+               "Att":  "12",
                "Off":  "2",
                "Str":  "2",
                "AP":  "0",
@@ -1018,18 +1011,14 @@
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "4",
-               "Mob":  "7",
-               "Dis":  "1",
+               "Mob":  "4",
+               "Dis":  "7",
                "Hgt":  "3",
                "Rsr":  "1"
              },
     "Children":  [
              {
                "Id":  "ud-assailed_sanity"
-             },
-             {
-               "Id":  "rulebook-channel",
-               "Info":  "(3)"
              },
              {
                "Id":  "ud-death_is_only_the_beginning"
@@ -1048,9 +1037,6 @@
                "Id":  "rulebook-ghost_step"
              },
              {
-               "Id":  "rulebook-horror"
-             },
-             {
                "Id":  "rulebook-light_troops"
              },
              {
@@ -1063,9 +1049,6 @@
                "Id":  "ud-the_pyramidion"
              },
              {
-               "Id":  "ud-tormented_souls"
-             },
-             {
                "Id":  "rulebook-undead"
              },
              {
@@ -1073,6 +1056,9 @@
              },
              {
                "Id":  "rulebook-war_platform"
+             },
+             {
+               "Id":  "rulebook-wizard_master"
              }
            ]
   },
@@ -1084,7 +1070,7 @@
                "HP":  "5",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1156,6 +1142,9 @@
              },
     "Children":  [
              {
+               "Id":  "ud-curse_of_the_pharaoh"
+             },
+             {
                "Id":  "rulebook-disciplined"
              },
              {
@@ -1189,7 +1178,7 @@
                "HP":  "6",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1305,7 +1294,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
@@ -1363,7 +1352,7 @@
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
@@ -1430,7 +1419,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1502,7 +1491,7 @@
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -1522,10 +1511,6 @@
                "Id":  "ud-aspis_arrows"
              },
              {
-               "Id":  "rulebook-bow",
-               "Info":  "(4+)"
-             },
-             {
                "Id":  "rule_tag_skeleton"
              }
            ]
@@ -1543,16 +1528,13 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "ud-dust_to_dust"
              },
              {
                "Id":  "rulebook-fearless"
-             },
-             {
-               "Id":  "rulebook-light_troops"
              },
              {
                "Id":  "rulebook-swiftstride"
@@ -1573,7 +1555,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -1659,7 +1641,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
@@ -1726,7 +1708,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -1817,7 +1799,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -1872,7 +1854,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -1905,7 +1887,7 @@
                "Cha":  "9",
                "Mob":  "9",
                "Dis":  "4",
-               "Hgt":  "1",
+               "Hgt":  "2",
                "Rsr":  "3"
              },
     "Children":  [
@@ -1938,6 +1920,9 @@
              },
              {
                "Id":  "rulebook-unstable"
+             },
+             {
+               "Id":  "rulebook-autonomous"
              }
            ]
   },
@@ -1946,10 +1931,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "2",
+               "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1971,6 +1956,10 @@
                "Agi":  "3"
              },
     "Children":  [
+             {
+               "Id":  "rulebook-sweeping_attack",
+               "Info":  "(1)"
+             },
              {
                "Id":  "rule_tag_beast"
              }
@@ -2029,7 +2018,7 @@
                "HP":  "5",
                "Def":  "2",
                "Res":  "2",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2080,7 +2069,7 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "ud-ensouled_statue"
@@ -2107,7 +2096,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -2140,7 +2129,7 @@
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "0",
-               "Mob":  "0",
+               "Mob":  "4",
                "Dis":  "7",
                "Hgt":  "2",
                "Rsr":  "1"
@@ -2170,6 +2159,9 @@
              {
                "Id":  "rulebook-wizard_conclave",
                "Info":  "(2)"
+             },
+             {
+               "Id":  "rulebook-stubborn"
              }
            ]
   },
@@ -2181,8 +2173,8 @@
                "HP":  "5",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "2",
-               "Aeg":  "5"
+               "Arm":  "5+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2257,7 +2249,7 @@
                "HP":  "5",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -2325,10 +2317,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "6",
+               "HP":  "5",
                "Def":  "4",
                "Res":  "8",
-               "Arm":  "4",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -2372,7 +2364,11 @@
              },
              {
                "Id":  "rulebook-stomp_attack",
-               "Info":  "(D6, Maximised)"
+               "Info":  "(D6)"
+             },
+             {
+               "Id":  "rulebook-breath_attack",
+               "Info":  "(Str 4, AP 1, Flaming Attacks)"
              },
              {
                "Id":  "rule_tag_beast"
@@ -2398,7 +2394,7 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "ud-ensouled_statue"
@@ -2431,10 +2427,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "6",
+               "HP":  "5",
                "Def":  "4",
                "Res":  "8",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -2452,7 +2448,7 @@
     "Children":  [
              {
                "Id":  "rulebook-multiple_wounds",
-               "Info":  "(D3, towards Height 4-5 or towards Characters)"
+               "Info":  "(D3, towards Height 4-5)"
              },
              {
                "Id":  "rulebook-poison_attacks"
@@ -2485,7 +2481,7 @@
              },
     "Children":  [
              {
-               "Id":  "ud-autonomous"
+               "Id":  "rulebook-autonomous"
              },
              {
                "Id":  "ud-ensouled_statue"
@@ -2519,7 +2515,7 @@
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -2566,9 +2562,6 @@
                "Id":  "rulebook-fearless"
              },
              {
-               "Id":  "rulebook-light_troops"
-             },
-             {
                "Id":  "rulebook-solitary"
              },
              {
@@ -2579,6 +2572,9 @@
              },
              {
                "Id":  "rulebook-unstable"
+             },
+             {
+               "Id":  "ud-beacon_of_eternity"
              }
            ]
   },
@@ -2590,7 +2586,7 @@
                "HP":  "5",
                "Def":  "4",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -2666,7 +2662,7 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -2675,7 +2671,7 @@
     "Name":  "Sand Scorpion",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "4",
+               "Att":  "5",
                "Off":  "4",
                "Str":  "5",
                "AP":  "2",
@@ -2687,10 +2683,6 @@
              },
              {
                "Id":  "rulebook-poison_attacks"
-             },
-             {
-               "Id":  "rulebook-stomp_attack",
-               "Info":  "(1)"
              },
              {
                "Id":  "rule_tag_beast"
@@ -2720,5 +2712,85 @@
         "Id": "rule_tag_construct"
       }
     ]
+  },
+  {
+    "Id":  "StatlineGlobalUdPharaohAmuut",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Cha":  "7",
+               "Mob":  "7",
+               "Dis":  "9",
+               "Hgt":  "4",
+               "Rsr":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-undead"
+             },
+             {
+               "Id":  "rulebook-unstable"
+             },
+             {
+               "Id":  "ud-undying_will"
+             },
+             {
+               "Id":  "rulebook-fearless"
+             },
+             {
+               "Id":  "rulebook-disciplined"
+             },
+             {
+               "Id":  "ud-ensouled_statue"
+             },
+             {
+               "Id":  "rulebook-swiftstride"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineDefensiveUdPharaohAmuut",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "HP":  "4",
+               "Def":  "6",
+               "Res":  "5",
+               "Arm":  "4+",
+               "Aeg":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-weakness",
+               "Info":  "(Flaming Attacks)"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineMountUdPharaohAmuut",
+    "Name":  "Amuut",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Att":  "3",
+               "Off":  "3",
+               "Str":  "5",
+               "AP":  "2",
+               "Agi":  "3"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-poison_attacks"
+             },
+             {
+               "Id":  "rulebook-stomp_attack",
+               "Info":  "(1)"
+             },
+             {
+               "Id":  "rule_tag_statue"
+             },
+             {
+               "Id":  "rule_tag_mount"
+             }
+           ]
   }
 ]

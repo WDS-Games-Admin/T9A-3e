@@ -1,15 +1,15 @@
 [
   {
-    "Id": "ok-animal_master",
-    "Name": "Animal Master",
-    "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-commanding_presence\">Commanding Presence</link></u> (12\", Sabretooth Tigers)."
-  },
-  {
     "Id": "ok-aurochs_resilience",
     "Name": "Aurochs Resilience",
     "Type": "Rule",
     "Description": "+1 Res, <u><link=\"ok-mountain_hide\">Mountain Hide</link></u>. The model automatically fails all <u><link=\"rulebook-special_saves\">Special Saves</link></u>."
+  },
+  {
+    "Id": "ok-back_to_work",
+    "Name": "Back to Work!",
+    "Type": "Rule",
+    "Description": "When within 6\" of a friendly model with <i>Ogre</i>, the unit benefits from <u><link=\"rulebook-courageous\">Courageous</link></u>."
   },
   {
     "Id": "ok-banner_of_the_gyengget",
@@ -21,13 +21,7 @@
     "Id": "ok-been_there_done_that",
     "Name": "Been There, Done That.",
     "Type": "Rule",
-    "Description": "Every friendly unit of Mercenary Veterans and Mercenary Gunners gains <u><link=\"rulebook-bodyguard\">Bodyguard (Ganzorig)</link></u>.\nIn addition, when joined to one of these units, Ganzorig benefits from any Extraordinary Model Rule upgrades the unit has."
-  },
-  {
-    "Id": "ok-big_names",
-    "Name": "Big Names",
-    "Type": "Rule",
-    "Description": "Each Character can take a single <u>Big Name</u>. Big Names follow the general rules of Magic Items."
+    "Description": "Every friendly unit of Mercenary Veterans gains <u><link=\"rulebook-bodyguard\">Bodyguard (Ganzorig)</link></u>.\nWhen Ganzorig is joined to a unit of Mercenary Veterans he benefits from any Extraordinary <u><link=\"rulebook-model_rule\">Model Rule</link></u> upgrades the unit might have."
   },
   {
     "Id": "ok-bluehoove_goat_stew",
@@ -57,7 +51,7 @@
     "Id": "ok-erus_secret_recipes",
     "Name": "Eru's Secret Recipes",
     "Type": "Rule",
-    "Description": "At the start of each Friendly turn, pick one of the following to affect the Chefling's Unit.\nDuration: One Turn.\n\n • <u><link=\"ok-bluehoove_goat_stew\">Bluehoove Goat Stew</link></u>: +2 Mob, <u><link=\"rulebook-strider\">Strider</link></u>.\n • <u><link=\"ok-trollbear_goulash\">Trollbear Goulash</link></u>: <u><link=\"rulebook-regeneration\">Regeneration (6+)</link></u>, <u><link=\"rulebook-recover\">Recover</link></u> a single HP on a model in Valish's unit.\n • <u><link=\"ok-stonecold_soup\">Stonecold Soup</link></u>: <u><link=\"rulebook-channel\">Channel (1)</link></u>, <u><link=\"rulebook-courageous\">Courageous</link></u>. and <u><link=\"rulebook-disciplined\">Disciplined</link></u>."
+    "Description": "At the start of each friendly Player Turn, select one of the following to affect the Chefling's unit. Duration: One Game Round - Lingering.\n-   <b>Bluehoove Goat Stew</b>: +2 Mob, <u><link=\"rulebook-strider\">Strider</link></u>\n-   <b>Trollbear Goulash</b>: <u><link=\"rulebook-regeneration\">Regeneration (6+)</link></u>, <b>Recover</b> a single HP on a Rank-and-File model in the Chefling's unit.\n-   <b>Stonecold Soup</b>: <u><link=\"rulebook-disciplined\">Disciplined</link></u>, <u><link=\"rulebook-courageous\">Courageous</link></u>, and <u><link=\"rulebook-channel\">Channel (1)</link></u>"
   },
   {
     "Id": "ok-firebrand",
@@ -69,19 +63,19 @@
     "Id": "ok-freezing_aura",
     "Name": "Freezing Aura",
     "Type": "Rule",
-    "Description": "Enemy units within 12\" of one or more Frost Mammoths suffer -3 Agi, to a minimum of 1."
+    "Description": "Enemy units within 12\" of one or more models with <u><link=\"ok-freezing_aura\">Freezing Aura</link></u> suffer -3 Agi (to a minimum of 1)."
   },
   {
     "Id": "ok-get_the_job_done",
     "Name": "Get the Job Done!",
     "Type": "Rule",
-    "Description": "One use only. During ’Calculate Final Combat Score’ (Round of Combat, Step 4.B), Ganzorig may <u><link=\"rulebook-recover\">Recover</link></u> up to 2 Health Points and adds +2 Combat Resolution to his side."
+    "Description": "One use only. During 'Calculate Final Combat Score' (step 4.B of the Round of Combat sequence) Ganzorig <b>may</b> <b>Recover</b> up to 2 Health Points and adds +2 Combat Resolution to his side."
   },
   {
     "Id": "ok-ghost_pepper",
     "Name": "Ghost Pepper",
     "Type": "Rule",
-    "Description": "During each friendly Shooting Phase, select a single model part in the Chefling’s unit: it gains <u><link=\"rulebook-breath_attack\">Breath Attack (Str 3, AP 0)</link></u>. Duration: One Phase."
+    "Description": "During each friendly <u><link=\"rulebook-shooting_phase\">Shooting Phase</link></u>, select a single model part in the Chefling's unit: it gains <u><link=\"rulebook-breath_attack\">Breath Attack (Str 3, AP 0)</link></u>. Duration: End of Phase."
   },
   {
     "Id": "ok-giant_see_giant_do",
@@ -93,19 +87,19 @@
     "Id": "ok-godspeaker",
     "Name": "Godspeaker",
     "Type": "Rule",
-    "Description": "<u><link=\"rulebook-attached\">Attached</link></u>, <u><link=\"rulebook-fearless\">Fearless</link></u>.\nThe model's unit gains <u><link=\"rulebook-unstable\">Unstable</link></u> (the model may join units without Unstable during Deployment despite being Unstable)."
+    "Description": "<u><link=\"rulebook-assigned\">Assigned</link></u>, <u><link=\"rulebook-fearless\">Fearless</link></u>.\nThe model's unit gains <u><link=\"rulebook-unstable\">Unstable</link></u> (the model may join units without Unstable during Deployment despite being Unstable)."
   },
   {
     "Id": "ok-gone_but_not_forgotten",
     "Name": "Gone but not Forgotten",
     "Type": "Rule",
-    "Description": "If Valish is removed as a casualty, all friendly model parts with <i>Ogre</i> gain <u><link=\"rulebook-hatred\">Hatred</link></u> (against the unit that caused Valish to be removed as a casualty*). Duration: Permanent. * This includes all models joined to it."
+    "Description": "If Valish is removed as a casualty, all friendly model parts with <i>Ogre</i> gain <u><link=\"rulebook-hatred\">Hatred (versus the unit including models later joined to it, that caused Valish to be removed as a casualty.)</link></u>. Duration: Permanent – Lingering."
   },
   {
     "Id": "ok-gut_roarer",
     "Name": "Gut Roarer",
     "Type": "Rule",
-    "Description": "<u><link=\"rulebook-channel\">Channel (1)</link></u>, <u><link=\"rulebook-horror\">Horror</link></u>."
+    "Description": "<b><u><link=\"rulebook-channel\">Channel</link></u> (1)</b>"
   },
   {
     "Id": "ok-hand_cannon",
@@ -123,7 +117,7 @@
     "Id": "ok-heartripper",
     "Name": "Heart-Ripper",
     "Type": "Rule",
-    "Description": "+1 AP, <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u> and <b>always</b> hits at least on 3+."
+    "Description": "+1 AP, <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>; <b>always</b> hits on at least 3+."
   },
   {
     "Id": "ok-hoardmaster",
@@ -135,7 +129,7 @@
     "Id": "ok-hunting_spear",
     "Name": "Hunting Spear",
     "Type": "Rule",
-    "Description": "Aim X+, Range 12\", Shots 1, Str User+1, AP User+1, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3, towards Height 5)</link></u>"
+    "Description": "<b>Hunting Spear</b>: Aim X, Range 12\", Shots 1, Str User +1, AP User +1, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (D3, versus Height 5)</link></u>"
   },
   {
     "Id": "ok-iron_fist",
@@ -171,7 +165,7 @@
     "Id": "ok-mammothhide_cloak",
     "Name": "Mammoth-Hide Cloak",
     "Type": "Rule",
-    "Description": "+1 Arm. Attacks against the wearer can <b>never</b> have Str above 5."
+    "Description": "+1 Arm.\nAttacks against the wearer can <b>never</b> have a higher Str than the wearer's Res."
   },
   {
     "Id": "ok-mountain_hide",
@@ -195,7 +189,7 @@
     "Id": "ok-rampagers_chain",
     "Name": "Rampager's Chain",
     "Type": "Rule",
-    "Description": "The bearer gains <u><link=\"rulebook-stomp_attack\">Stomp Attack (D3+1)</link></u>, and all models in the bearer's unit must reroll failed to-wound rolls with <u><link=\"rulebook-stomp_attack\">Stomp Attack</link></u>."
+    "Description": "The bearer gains <u><link=\"rulebook-stomp_attack\">Stomp Attack (D3)</link></u>, and <b>must</b> re-roll failed to-wound rolls with its <u><link=\"rulebook-stomp_attack\">Stomp Attack</link></u>."
   },
   {
     "Id": "ok-ritual_bloodletter",
@@ -207,7 +201,7 @@
     "Id": "ok-rottenjaw",
     "Name": "Rottenjaw",
     "Type": "Rule",
-    "Description": "<u><link=\"rulebook-immune\">Immune</link></u> (<u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>) and <u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>.\nFriendly Kin-Eater units <b>may</b> reroll failed <u><link=\"rulebook-ambush\">Ambush</link></u> rolls while the model is on the Battlefield."
+    "Description": "<u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u> and <u><link=\"rulebook-immune\">Immune (Poison Attacks)</link></u>.\nFriendly Kin-Eater units <b>may</b> re-roll failed <u><link=\"rulebook-ambush\">Ambush</link></u> rolls while the bearer is on the Battlefield."
   },
   {
     "Id": "ok-scraplord",
@@ -226,6 +220,12 @@
     "Name": "Skull of Qenghet",
     "Type": "Rule",
     "Description": "The bearer's unit gains <u><link=\"rulebook-terror\">Terror</link></u>."
+  },
+  {
+    "Id": "ok-sons_of_the_avalanche",
+    "Name": "Sons of the Avalanche",
+    "Type": "Rule",
+    "Description": "If the model is in the second rank of its unit and not in contact with any enemy model, treat it as being in the first rank directly in front of it for the purpose of <u><link=\"rulebook-impact_hits\">Impact Hits</link></u> <i>(in other words this means models make <b>Impact Hits</b> attacks from the second rank)</i>."
   },
   {
     "Id": "ok-spinesplitter",
@@ -261,19 +261,19 @@
     "Id": "ok-trolleater",
     "Name": "Trolleater",
     "Type": "Rule",
-    "Description": "<u><link=\"rulebook-multiple_wounds\">Multiple Wounds</link></u> (2, towards Height 3) and <u><link=\"rulebook-regeneration\">Regeneration (5+)</link></u>."
+    "Description": "<u><link=\"rulebook-regeneration\">Regeneration (5+)</link></u> and <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2, versus Height 3)</link></u>."
   },
   {
     "Id": "ok-vipers_curse",
     "Name": "Viper's Curse",
     "Type": "Rule",
-    "Description": "<u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u> (Melee & Shooting).\nShots <b>set</b> to 4, Str 4, AP 2 and <b>always</b> hits on 4+.\nIt cannot benefit from <u><link=\"rulebook-area_attack\">Area Attack</link></u>, <u><link=\"rulebook-direct_hit\">Direct Hit</link></u>."
+    "Description": "<b><u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u> (Melee & Shooting)</b>.\nShots 4, <b>always</b> hits on 4+, Str 4, AP 2; cannot benefit from <u><link=\"rulebook-area_attack\">Area Attack</link></u> or <u><link=\"rulebook-direct_hit\">Direct Hit</link></u>."
   },
   {
     "Id": "ok-wildheart",
     "Name": "Wildheart",
     "Type": "Rule",
-    "Description": "The minimum amount of Army Points that must be spent on 'Core' units is reduced to Min. 20%, and Mammoth Hunters become Common.\nThe Army List may not include the following units: Great Khans, Khans, Bruisers, Bombardiers, Mercenary Veterans, Mercenary Gunners with Brace of Ogre Pistols, or Thunder Cannons."
+    "Description": "The minimum amount of Army Points that must be spent on 'Core' units is reduced to Min. 20, and Mammoth Hunters become Common.\nThe Army List may not include any of the following units: Great Khans, Khans, Bruisers, Bombardiers, Mercenary Veterans, or Thunder Cannons."
   },
   {
     "Id": "ok-wrestlers_belt",

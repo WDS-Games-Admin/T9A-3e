@@ -9,7 +9,7 @@
     "Id": "sa-ancient_plaque",
     "Name": "Ancient Plaque",
     "Type": "Rule",
-    "Description": "The first time in each Magic Phase that the bearer fails a Casting Roll for a Learned Spell, it <b>may</b> reroll all Magic Dice for this Casting Roll, provided no other friendly Wizard has made a Casting Roll during this phase."
+    "Description": "The first time in each <u><link=\"rulebook-magic_phase\">Magic Phase</link></u> that the bearer fails a Casting Roll for a Learned Spell cast with three or more Magic Dice, the bearer <b>may</b> re-roll all those Magic Dice."
   },
   {
     "Id": "sa-apex_predator",
@@ -18,22 +18,28 @@
     "Description": "The model gains Devastating Charge(+2\" Adv) for Charges against units consisting entirely of models with Towering Presence."
   },
   {
-    "Id": "sa-astral_union",
-    "Name": "Astral Union",
-    "Type": "Rule",
-    "Description": "The target gains Regeneration(6+) and Regeneration(+1, max. 3+)."
-  },
-  {
     "Id": "sa-balance_of_nature",
     "Name": "Balance of Nature",
     "Type": "Rule",
-    "Description": "<u><link=\"rulebook-wizard_conclave\">Wizard Conclave (3)</link></u>. Instead of the usual Spell Selection (including Spell Swapping), Shade and Stone must select one spell from Druidism Apprentice and Adept spells, one spell from Shamanism Apprentice and Adept spells, and must always select the Hereditary Spell."
+    "Description": "<u><link=\"rulebook-wizard_conclave\">Wizard Conclave (3)</link></u>. When selecting spells Shade and Stone must select one spell from <i>Druidism</i> Apprentice and Adept spells, one spell from <i>Shamanism</i> Apprentice and Adept spells, and must always select the Hereditary Spell."
+  },
+  {
+    "Id": "sa-bloom_mastery",
+    "Name": "Bloom Mastery",
+    "Type": "Rule",
+    "Description": "When casting <i>Life Finds a Way</i> (Hereditary Spell) as a Learned Spell, the bearer <b>may</b> select a second different target, following the same targeting restrictions."
   },
   {
     "Id": "sa-blowpipe",
     "Name": "Blowpipe",
     "Type": "Rule",
     "Description": "Aim X+, Range 12\", Shots 2, Str 2, AP 0, <u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>"
+  },
+  {
+    "Id": "sa-born_predator",
+    "Name": "Born Predator",
+    "Type": "Rule",
+    "Description": "The bearer's <u><link=\"rulebook-standard_melee_attacks\">Standard Melee Attacks</link></u> gain <u><link=\"rulebook-hatred\">Hatred</link></u> versus units that contain a Health Pool that has fewer HP than its starting value."
   },
   {
     "Id": "sa-cantrips",
@@ -51,7 +57,7 @@
     "Id": "sa-carved_wisdom",
     "Name": "Carved Wisdom",
     "Type": "Rule",
-    "Description": "Select one of the following spells as a <u><link=\"rulebook-bound_spell\">Bound Spell</link></u>, each can only be selected once.\nIt may not be changed during Pre-Game Selections.\n\n• <u><link=\"rulebook-silver_spike\"></link>Silver Spike</u> (Alchemy) (4+),\n• <u><link=\"rulebook-fates_judgement\">Fate's Judgement</link></u> (Divination) (4+),\n• <u><link=\"rulebook-the_devouring_dark\">The Devouring Dark</link></u> (Occultism) (4+),\n• <u><link=\"rulebook-swarm_of_insects\">Swarm of Insects</link></u> (Shamanism) (5+)."
+    "Description": "The bearer selects one of the following <u><link=\"rulebook-bound_spells\">Bound Spells</link></u>:"
   },
   {
     "Id": "sa-chameleon",
@@ -63,37 +69,37 @@
     "Id": "sa-closely_guarded",
     "Name": "Closely Guarded",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-attached\">Attached</link></u>, <u><link=\"rulebook-exclusive\">Exclusive</link></u> (Caiman Elders, Tegu Guards, Tegu Warriors), <u><link=\"rulebook-stand_behind\">Stand Behind</link></u>, <u><link=\"rulebook-strider\">Strider</link></u>, and <u><link=\"rulebook-war_platform\">War Platform</link></u>."
+    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Caiman Elders, Tegu Guards, Tegu Warriors)</link></u>, <u><link=\"rulebook-stand_behind\">Stand Behind</link></u>, <u><link=\"rulebook-strider\">Strider</link></u>, and <b>War10000 Platform</b>. Enemy models Engaged with the front of the Anurarch Archmage's unit cannot allocate attacks versus that model as long as there are 5 or more Rank-and-File models in the unit."
   },
   {
     "Id": "sa-combat_artist",
     "Name": "Combat Artist",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-attached\">Attached</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Skink Warriors)</link></u>, and and its base size is changed to 40×40mm.\nThe ‘Caiman Mentor’ model part gains <u><link=\"sa-tooth_and_claw\">Tooth and Claw</link></u>."
+    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Skink Warriors)</link></u>, and and its base size is changed to 40×40mm.\nThe ‘Caiman Mentor’ model part gains <u><link=\"sa-tooth_and_claw\">Tooth and Claw</link></u>."
   },
   {
     "Id": "sa-combat_legend",
     "Name": "Combat Legend",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-exclusive\">Exclusive (Caiman Elders)</link></u>.\nThe 'Caiman Mentor' model part gains <u><link=\"rulebook-weapon_master\">Weapon Master</link></u>, and <u><link=\"rulebook-great_weapon\">Great Weapon</link></u>, <u><link=\"rulebook-halberd\">Halberd</link></u>, and <u><link=\"sa-tooth_and_claw\">Tooth and Claw</link></u>.\nWhile the 'Caiman Mentor' model part is using a <u><link=\"rulebook-melee_weapons\">Melee Weapon</link></u> without a <u><link=\"rulebook-weapon_enchantments\">Weapon Enchantment</link></u>, add the following rules to the weapon, depending on the weapon used:\n\n• <u><link=\"rulebook-great_weapon\">Great Weapon</link></u>:+2 Att, +1 to-wound.\n• <u><link=\"rulebook-halberd\">Halberd</link></u>:+2 Att, Distracting (1).\n• <u><link=\"sa-tooth_and_claw\">Tooth and Claw</link></u>:+3 Att."
+    "Description": "The 'Caiman Mentor' model part gains <u><link=\"rulebook-solitary\">Solitary</link></u>, +1 Att, as well as Great Weapon and a Halberd.\nWhile the 'Caiman Mentor' model part is using a Melee Weapon without a Weapon Enchantment, add the following rules to the weapon, depending on the weapon used:\n-   <u><link=\"rulebook-great_weapon\">Great Weapon</link></u>: +1 to wound.\n-   <u><link=\"rulebook-halberd\">Halberd</link></u>: <u><link=\"rulebook-distracting\">Distracting</link></u>.\n-   <u><link=\"sa-tooth_and_claw\">Tooth and Claw</link></u>: +1 Att."
   },
   {
     "Id": "sa-combat_master",
     "Name": "Combat Master",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-attached\">Attached</link></u> and <u><link=\"rulebook-exclusive\">Exclusive (Tegu Warriors)</link></u>.\nThe 'Caiman Mentor' model part gains <u><link=\"rulebook-weapon_master\">Weapon Master</link></u>, and <u><link=\"rulebook-great_weapon\">Great Weapon</link></u>, <u><link=\"rulebook-halberd\">Halberd</link></u>, and <u><link=\"sa-tooth_and_claw\">Tooth and Claw</link></u>."
+    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u> and <u><link=\"rulebook-exclusive\">Exclusive (Tegu Warriors)</link></u>.\nThe 'Caiman Mentor' model part gains <u><link=\"rulebook-weapon_master\">Weapon Master</link></u>, and <u><link=\"rulebook-great_weapon\">Great Weapon</link></u>, <u><link=\"rulebook-halberd\">Halberd</link></u>, and <u><link=\"sa-tooth_and_claw\">Tooth and Claw</link></u>."
   },
   {
     "Id": "sa-communal_bond",
     "Name": "Communal Bond",
     "Type": "Rule",
-    "Description": "<u><link=\"rulebook-courage_tests\">Courage</link></u> and <u><link=\"rulebook-command_test\">Command Tests</link></u> taken by the model's unit are <b>Minimised</b>, and <b>may</b> use the Discipline from other units within 8\", following the rules below:\n\n1. Choose a single model in the unit to take the test for the whole unit, as usual.\n\n2. Determine the model with the highest Discipline value in any other friendly non-Shaken unit within 8\".\n\n3. <b>Set</b> the Discipline value of the model chosen in step 1 to the value determined in step 2."
+    "Description": "Courage and Command Tests taken by the model's unit are <b>Minimised</b>, and <b>may</b> use the Dis from other units within 8\", following the rules below:\n1.   Choose a single model in the unit to take the test for the whole unit, as usual.\n2.   Determine the model with the highest Dis value in any other friendly, non-<u><link=\"rulebook-shaken\">Shaken</link></u> unit within 8\".\n3.   <b>set</b> the Dis value of the model chosen in step 1 above to the value determined in step 2."
   },
   {
     "Id": "sa-corrosive_spitter",
     "Name": "Corrosive Spitter",
     "Type": "Rule",
-    "Description": "One use only. Choose one of the effects below to apply, with Duration: End of Turn.\nAll models in the unit must choose and activate the same effect simultaneously: \n\n• May be activated during Combat Choices:\nThe model gains <u><link=\"rulebook-grind_attack\">Grind Attack</link></u> (1, Str 2, AP 3, <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>); if it is in the second rank and not in contact with any enemy model, the model can make its Grind Attack across models in the first rank directly in front of it.\n\n• May be activated in the Shooting Phase:\nThe model gains the following Shooting Weapon:\n\nAim 1+, Range 6\", Shots 2, Str 2, AP 3, <u><link=\"rulebook-accurate\">Accurate</link></u>, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>"
+    "Description": "One use only. Select one of the effects below to apply, with Duration: End of Turn.\nAll models in the unit must select and activate the same effect simultaneously.\n-   <b>May</b> be activated during Combat Choices.\nThe model gains <u><link=\"rulebook-grind_attack\">Grind Attack (1, Str 2, AP 3, Unmodifiable)</link></u>. If it is in the second rank and not in contact with any enemy model, it can make its <u><link=\"rulebook-grind_attack\">Grind Attack</link></u> across models in the first rank directly in front of it.\n-   <b>May</b> be activated in the <u><link=\"rulebook-shooting_phase\">Shooting Phase</link></u>. The model gains the following Shooting Weapon:\n<b>Corrosive Spit</b>: Aim 1+, Range 6\", Shots 2, Str 2, AP 3, <u><link=\"rulebook-accurate\">Accurate</link></u>, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>"
   },
   {
     "Id": "sa-enclave_wizard",
@@ -123,7 +129,7 @@
     "Id": "sa-forbidden_mastery",
     "Name": "Forbidden Mastery",
     "Type": "Rule",
-    "Description": "Select either Occultism or Pyromancy: the model knows one additional spell from the selected Path, which <b>must</b> be selected from the Apprentice Spell and Adept Spells (#1-#4)."
+    "Description": "During <u><link=\"rulebook-pregame_selections\">Pre-game Selections</link></u>, select any Apprentice Spell: the bearer knows this spell.\n<i>Remember a model cannot cast the same Learned Spell more than once each Magic Phase.</i>"
   },
   {
     "Id": "sa-glory_of_the_dawn_age",
@@ -153,7 +159,7 @@
     "Id": "sa-guiding_mastery",
     "Name": "Guiding Mastery",
     "Type": "Rule",
-    "Description": "At the start of each friendly Player Turn, the model <b>may</b> choose a friendly unit entirely with <i>Magnasaur</i> with in 12\": the unit must reroll failed Charge Range rolls and loses <u><link=\"rulebook-frenzy\">Frenzy</link></u> (if it has it), with Duration: One Turn."
+    "Description": "At the start of each friendly Player Turn, the bearer <b>may</b> select a friendly unit entirely with <i>Magnasaur</i> within 12\": the unit <b>must</b> re-roll failed Charge Range rolls and loses <u><link=\"rulebook-unruly\">Unruly</link></u>, with Duration: One Turn."
   },
   {
     "Id": "sa-harmony_of_the_sun",
@@ -162,16 +168,10 @@
     "Description": "All other friendly models in units within 8\" of Shade and Stone benefit from <u><link=\"rulebook-regeneration\">Regeneration (+1, max. 4+)</link></u>."
   },
   {
-    "Id": "sa-howdah_devices",
-    "Name": "Howdah Devices",
-    "Type": "Rule",
-    "Description": "All models in a unit must choose thes same Howdah Device.\n\n• <u><link=\"sa-lodestone_shield\">Lodestone Shield</link></u>\n• <u><link=\"sa-magnetic_great_bow\">Magnetic Great Bow</link></u>\n• <u><link=\"sa-monolith_of_vitalism\">Monolith of Vitalism</link></u>\n• <u><link=\"sa-carved_wisdom\">Carved Wisdom</link></u>\n• <u><link=\"sa-suncatcher_crystal\">Suncatcher Crystal</link></u>"
-  },
-  {
     "Id": "sa-hunt_leader",
     "Name": "Hunt Leader",
     "Type": "Rule",
-    "Description": "The model becomes an <u><link=\"rulebook-attachable_models\">Attachable Model</link></u> and gains <u><link=\"rulebook-exclusive\"></link>Exclusive (Raptor Pack, Raptor Riders)</u>.\nWhile the model is joined to a unit of Raptor Packs or Raptor Riders, the model gains <u><link=\"sa-pack_hunter\">Pack Hunter</link></u>. Model parts with Magnasaur in the model's unit gain <u><link=\"rulebook-fury\">Fury</link></u>.\nNo more than a single model with Hunt Leader can ever be joined to the same unit."
+    "Description": "The model becomes an Attachable Model, gains <u><link=\"rulebook-exclusive\">Exclusive (Raptor Pack without Carnosaur, Raptor Riders without Carnosaur)</link></u>, and loses <u><link=\"rulebook-solitary\">Solitary</link></u>.\nWhile the model is joined to a unit of Raptor Pack or Raptor Riders, it gains <u><link=\"sa-pack_hunter\">Pack Hunter</link></u>.\nModel parts with <i>Magnasaur</i> in the model's unit benefit from <u><link=\"rulebook-fury\">Fury</link></u>."
   },
   {
     "Id": "sa-imbued_jade",
@@ -180,28 +180,28 @@
     "Description": "<u><link=\"rulebook-channel\">Channel (+1)</link></u> and <u><link=\"rulebook-regeneration\">Regeneration (5+)</link></u>."
   },
   {
-    "Id": "sa-invasive_mastery",
-    "Name": "Invasive Mastery",
-    "Type": "Rule",
-    "Description": "Once per friendly Magic Phase, the model may choose a Learned Spell that was successfully cast by an enemy Wizard in the previous Magic Phase: the model knows the chosen spell, with Duration: One Phase. Hereditary Spells cannot be chosen."
-  },
-  {
     "Id": "sa-koru_stone",
     "Name": "Koru Stone",
     "Type": "Rule",
     "Description": "The bearer's unit gains <u><link=\"rulebook-beacon_of_courage\">Beacon of Courage (12\")</link></u>."
   },
   {
+    "Id": "sa-life_finds_a_way",
+    "Name": "Life Finds a Way",
+    "Type": "Rule",
+    "Description": "The target gains <u><link=\"rulebook-regeneration\">Regeneration (6+)</link></u> and <u><link=\"rulebook-regeneration\">Regeneration (+1, max. 3+)</link></u>."
+  },
+  {
     "Id": "sa-like_the_tyrants_of_old",
     "Name": "Like the Tyrants of Old",
     "Type": "Rule",
-    "Description": "Anurarch Destined is both <u><link=\"rulebook-general\">General</link></u> and <u><link=\"rulebook-battle_standard_bearer\">Battle Standard Bearer</link></u>.\nIn addition, an Army List containing Anurarch Destined cannot include any other Character, neither the <u><link=\"sa-monolith_of_vitalism\">Monolith of Vitalism</link></u> nor a <u><link=\"sa-koru_stone\">Koru Stone</link></u>."
+    "Description": "Anurarch Destined is both <b>General</b> and <u><link=\"rulebook-battle_standard_bearer\">Battle Standard Bearer</link></u>.\nIn addition, an Army List containing Anurarch Destined cannot include any other Character nor include the <i>Monolith of Vitalism</i> nor a <i>Koru Stone</i>."
   },
   {
     "Id": "sa-lodestone",
     "Name": "Lodestone",
     "Type": "Rule",
-    "Description": "<u><link=\"rulebook-hard_target\">Hard Target (1)</link></u> and <u><link=\"rulebook-immune\">Immune</link></u> (<u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>)."
+    "Description": "When allocated versus a Health Pool with <i>Metal Armour</i>, the attack gains +1 to hit."
   },
   {
     "Id": "sa-lodestone_shield",
@@ -213,13 +213,13 @@
     "Id": "sa-maddening_mastery",
     "Name": "Maddening Mastery",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-horror\">Horror</link></u> and <u><link=\"rulebook-musician\">Musician</link></u>."
+    "Description": "The model gains Horror and <u><link=\"rulebook-musician\">Musician</link></u>."
   },
   {
     "Id": "sa-magnetic_great_bow",
     "Name": "Magnetic Great Bow",
     "Type": "Rule",
-    "Description": "Aim 4+, Range 18\", Shots 3, Str 6, AP 3, +1 to hit against <i>Metal Armour</i>, <u><link=\"rulebook-accurate\">Accurate</link></u>, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>"
+    "Description": "<b>Magnetic Great Bow</b>: Aim 4+, Range 18\", Shots 3, Str 6, AP 3, <u><link=\"rulebook-accurate\">Accurate</link></u>, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>, and <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>, +1 to hit versus <i>Metal Armour</i>"
   },
   {
     "Id": "sa-magnetic_short_bow",
@@ -252,10 +252,22 @@
     "Description": "The model gains <u><link=\"rulebook-beacon_of_courage\">Beacon of Courage (12\")</link></u>."
   },
   {
+    "Id": "sa-mystic_step",
+    "Name": "Mystic Step",
+    "Type": "Rule",
+    "Description": "During your Magic Phase, just before 'Casting and Dispelling Spells' (step 5 of the Magic Phase), for each of your units containing <b>Mystic Step</b>, you can discard a single Magic Dice to have that unit immediately perform a <u><link=\"rulebook-magical_move\">Magical Move (3\" Mob)</link></u>.\n<i>Remember that a unit can only perform a single Magical Move per phase.</i>"
+  },
+  {
     "Id": "sa-mystifying_mastery",
     "Name": "Mystifying Mastery",
     "Type": "Rule",
-    "Description": "Your first failed Dispell Roll during each enemy Magic Phase <b>must</b> be rerolled."
+    "Description": "Your first failed Dispelling Roll during each enemy <u><link=\"rulebook-magic_phase\">Magic Phase</link></u> <b>must</b> be re-rolled."
+  },
+  {
+    "Id": "sa-no_gods_no_kings",
+    "Name": "No Gods, No Kings",
+    "Type": "Rule",
+    "Description": "Saurian Ancient armies are not required to have a General."
   },
   {
     "Id": "sa-obelisk_of_collaboration",
@@ -267,13 +279,19 @@
     "Id": "sa-pack_hunter",
     "Name": "Pack Hunter",
     "Type": "Rule",
-    "Description": "Units entirely with <u>Pack Hunter</u> <b>must</b> reroll failed Charge Range rolls if either or both of the following apply:\n\n• Its Charge is part of a <u><link=\"rulebook-combined_charge\">Combined Charge</link></u>.\n\n• Its Charge is Declared towards a unit that is already <u><link=\"rulebook-engaged_in_combat\">Engaged in Combat</link></u>."
+    "Description": "Units entirely with <u><link=\"sa-pack_hunter\">Pack Hunter</link></u> <b>must</b> re-roll failed Charge Range rolls if either or both of the following apply:\n-   Its Charge is part of a Combined Charge.\n-   Its Charge is Declared towards a unit that is already Engaged in Combat."
   },
   {
     "Id": "sa-path_of_destruction",
     "Name": "Path of Destruction",
     "Type": "Rule",
     "Description": "This model part can allocate <u><link=\"rulebook-stomp_attack\">Stomp Attack</link></u> onto models of Height 4 or less (instead of 1 or 0).\nIf the model part's <b>Stomp Attack</b> is allocated onto a unit entirely with Height (3-4), the total number of hits is halved (rounding fractions up)."
+  },
+  {
+    "Id": "sa-perspective_mastery",
+    "Name": "Perspective Mastery",
+    "Type": "Rule",
+    "Description": "When casting a spell, at the start of the 'Determine Caster and target' step (step 1 of the Casting Spells sequence), the bearer can select a friendly Wizard or model with <i><u><link=\"sa-carved_wisdom\">Carved Wisdom</link></u></i> within 18\". For this spell casting, the selected model is considered the Caster for the purpose of Spell Type restrictions <i>(e.g. Range, Missile, Damage)</i>. In case of a Miscast, the Anurarch Archmage will suffer its effect as usual."
   },
   {
     "Id": "sa-poisoned_javelin",
@@ -306,16 +324,34 @@
     "Description": "Range 12\", Shots 4, Str 5, AP 2, Quick to Fire."
   },
   {
+    "Id": "sa-skink_mentor",
+    "Name": "Skink Mentor",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Skink Warriors, Caiman Warriors)</link></u>, and <b>War10000 Platform</b>, a <u><link=\"rulebook-halberd\">Halberd</link></u> and its base size is changed to 40x40 mm."
+  },
+  {
     "Id": "sa-spearback",
     "Name": "Spearback",
     "Type": "Rule",
     "Description": "The 'Weapon Beast' model part gains <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u>) and the following Shooting Weapon:\n\nShoot Spikes:\n\nAim 3+, Range 12\", Shots 4, Str 5, AP 2, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>, <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>."
   },
   {
+    "Id": "sa-spout_flames",
+    "Name": "Spout Flames",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-breath_attack\">Breath Attack (Str 4, AP 0, Flaming Attacks)</link></u>.\nThis <u><link=\"rulebook-breath_attack\">Breath Attack</link></u> does not have 'One use only'."
+  },
+  {
     "Id": "sa-stampede_resonator_crystal",
     "Name": "Stampede Resonator Crystal",
     "Type": "Rule",
     "Description": "One use only. Duration: End of Turn.\nMay be activated at the start of any <u><link=\"rulebook-charge_phase\">Charge Phase</link></u>.\nSelect a single friendly unit containing models with Height 4-5 within 18\": all model parts with Height 4-5 in the selected unit lose <u><link=\"rulebook-stomp_attack\"></link>Stomp Attack</u> and gain <u><link=\"rulebook-impact_hits\">Impact Hits (X hits)</link></u>, where 'X' is equal to the amount of hits from its <b>Stomp Attack</b> (if a model part already had Impact Hits, increase the number of hits by its amount of <b>Stomp</b> Attack instead)."
+  },
+  {
+    "Id": "sa-stampede_resonator_totem",
+    "Name": "Stampede Resonator Totem",
+    "Type": "Rule",
+    "Description": "The bearer's unit gains <b><u><link=\"rulebook-resistance\">Resistance</link></u> (<u><link=\"rulebook-stomp_attack\">Stomp Attack</link></u>)</b>.\nOn the other hand, every <u><link=\"rulebook-stomp_attack\">Stomp Attack</link></u> made by any friendly unit within 12\" of the bearer's unit benefits from <u><link=\"rulebook-zeal\">Zeal</link></u>."
   },
   {
     "Id": "sa-starfall_lodestone",
@@ -333,13 +369,19 @@
     "Id": "sa-suncatcher_crystal",
     "Name": "Suncatcher Crystal",
     "Type": "Rule",
-    "Description": "The model gains an additional model part: Att 2, Off 3, Str 6, AP 3, Agi 2, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>, <i>Construct</i>"
+    "Description": "The model part gains <b><u><link=\"rulebook-grind_attack\">Grind Attack</link></u> (2D3 hits, Str 5, AP 0, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u> and <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>)</b>."
   },
   {
     "Id": "sa-te_aupouri_smokestone",
     "Name": "Te Aupouri Smokestone",
     "Type": "Rule",
     "Description": "One use only. Duration: End of Turn.\nMay be activated when a friendly unit fails a Break Test (after any rerolls): enemy units within 18\" of the bearer have their Charge Range, Pursuit Distance, and Overrun Distance rolls <b>Minimised</b>."
+  },
+  {
+    "Id": "sa-tegu_mentor",
+    "Name": "Tegu Mentor",
+    "Type": "Rule",
+    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Tegu Warriors, Caiman Elders)</link></u>, and <b>War10000 Platform</b>, as well as a <u><link=\"rulebook-great_weapon\">Great Weapon</link></u>."
   },
   {
     "Id": "sa-tooth_and_claw",
@@ -351,7 +393,7 @@
     "Id": "sa-utterly_ruthless",
     "Name": "Utterly Ruthless",
     "Type": "Rule",
-    "Description": "The first time each turn Anurarch Destined performs The Sacrifice and inflicts Health Point losses with it, she <u><link=\"rulebook-recover\">Recovers</link></u> 1 HP."
+    "Description": "The first time each Player Turn Anurarch Destined performs <i>The Sacrifice</i> and inflicts Health Point losses with it, she <b>Recovers</b> 1 HP."
   },
   {
     "Id": "sa-veil_mastery",
@@ -363,13 +405,13 @@
     "Id": "sa-venomous_fortress",
     "Name": "Venomous Fortress",
     "Type": "Rule",
-    "Description": "The model's base size is changed to 60×100 mm, and it gains 6 additional Skink Riders.\nThe rule <u><link=\"rulebook-exclusive\">Exclusive (Tegu Warriors)</link></u> is replaced with <u><link=\"rulebook-exclusive\">Exclusive (Skink Warriors, Skink Hunters)</link></u>.\nModel parts with <i>Skink</i> in the bearer’s unit benefit from <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u>), <u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>."
+    "Description": "The model's base size is changed to 60×100 mm, it gains 6 additional Skink Riders, <b>War10000 Platform</b> and <u><link=\"rulebook-exclusive\">Exclusive (Skink Warriors, Skink Hunters)</link></u> and it loses <u><link=\"rulebook-stubborn\">Stubborn</link></u>.\nModel parts with <i>Skink</i> in the bearer's unit benefit from <u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>."
   },
   {
     "Id": "sa-violence_of_the_storm",
     "Name": "Violence of the Storm",
     "Type": "Rule",
-    "Description": "The Conjuring Shade model part is <b>always</b> considered affected by <u><link=\"rulebook-awaken_the_beast\">Awaken the Beast</link></u> (Shamanism)."
+    "Description": "The Conjuring Shade model part is <b>always</b> considered affected by <u><link=\"rulebook-awaken_the_beast\">Awaken the Beast</link></u>Shamanism."
   },
   {
     "Id": "sa-vital_essence",

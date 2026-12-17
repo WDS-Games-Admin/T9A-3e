@@ -33,8 +33,8 @@
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "4"
+               "Arm":  "-",
+               "Aeg":  "4+"
              },
     "Children":  [
              {
@@ -109,8 +109,8 @@
                "HP":  "3",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "4"
+               "Arm":  "-",
+               "Aeg":  "4+"
              },
     "Children":  [
              {
@@ -173,8 +173,8 @@
                "HP":  "4",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "4"
+               "Arm":  "-",
+               "Aeg":  "4+"
              },
     "Children":  [
              {
@@ -203,7 +203,18 @@
                "Info":  "(1)"
              },
              {
+               "Id":  "rulebook-impact_hits",
+               "Info":  "(2)"
+             },
+             {
+               "Id":  "rulebook-devastating_charge",
+               "Info":  "(+1 Str, +1 AP)"
+             },
+             {
                "Id":  "rule_tag_mount"
+             },
+             {
+               "Id":  "rule_tag_daemon"
              }
            ]
   },
@@ -250,8 +261,8 @@
                "HP":  "4",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "1",
-               "Aeg":  "4"
+               "Arm":  "6+",
+               "Aeg":  "4+"
              },
     "Children":  [
              {
@@ -272,7 +283,7 @@
                "Att":  "2",
                "Off":  "3",
                "Str":  "5",
-               "AP":   "2",
+               "AP":  "2",
                "Agi":  "3"
              },
     "Children":  [
@@ -284,6 +295,9 @@
              },
              {
                "Id":  "rule_tag_mount"
+             },
+             {
+               "Id":  "rule_tag_daemon"
              }
            ]
   },
@@ -325,8 +339,8 @@
                "HP":  "5",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "1",
-               "Aeg":  "4"
+               "Arm":  "6+",
+               "Aeg":  "4+"
              },
     "Children":  [
              {
@@ -352,6 +366,9 @@
              },
              {
                "Id":  "rule_tag_mount"
+             },
+             {
+               "Id":  "rule_tag_daemon"
              }
            ]
   },
@@ -392,8 +409,8 @@
                "HP":  "4",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "0",
-               "Aeg":  "4"
+               "Arm":  "-",
+               "Aeg":  "4+"
              },
     "Children":  [
              {
@@ -494,11 +511,11 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "10",
+               "HP":  "9",
                "Def":  "5",
                "Res":  "6",
-               "Arm":  "0",
-               "Aeg":  "0"
+               "Arm":  "-",
+               "Aeg":  "-"
              },
     "Children":  [
              {
@@ -580,18 +597,14 @@
     "Attributes":  {
                "HP":  "7",
                "Def":  "7",
-               "Res":  "6",
-               "Arm":  "3",
-               "Aeg":  "5"
+               "Res":  "7",
+               "Arm":  "4+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
                "Id":  "rulebook-aegis",
                "Info":  "(5+)"
-             },
-             {
-               "Id":  "rulebook-resistance",
-               "Info":  "(against Melee Attacks from models engaged in the Front Facing)"
              }
            ]
   },
@@ -662,8 +675,8 @@
                "HP":  "7",
                "Def":  "7",
                "Res":  "6",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -748,8 +761,8 @@
                "HP":  "4",
                "Def":  "9",
                "Res":  "5",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -832,16 +845,20 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "6",
+               "HP":  "5",
                "Def":  "9",
                "Res":  "5",
-               "Arm":  "0",
-               "Aeg":  "4"
+               "Arm":  "-",
+               "Aeg":  "4+"
              },
     "Children":  [
              {
                "Id":  "rulebook-aegis",
                "Info":  "(4+)"
+             },
+             {
+               "Id":  "rulebook-hard_target",
+               "Info":  "(1)"
              }
            ]
   },
@@ -933,8 +950,8 @@
                "HP":  "5",
                "Def":  "5",
                "Res":  "6",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -1043,8 +1060,8 @@
                "HP":  "5",
                "Def":  "5",
                "Res":  "6",
-               "Arm":  "1",
-               "Aeg":  "5"
+               "Arm":  "6+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -1106,8 +1123,8 @@
                "HP":  "7",
                "Def":  "5",
                "Res":  "6",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -1156,8 +1173,8 @@
                "HP":  "7",
                "Def":  "4",
                "Res":  "6",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -1224,9 +1241,6 @@
                "Id":  "dl-growing_despair"
              },
              {
-               "Id":  "rulebook-horror"
-             },
-             {
                "Id":  "rulebook-solitary"
              },
              {
@@ -1252,8 +1266,8 @@
                "HP":  "7",
                "Def":  "4",
                "Res":  "6",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -1288,7 +1302,7 @@
                "Id":  "rulebook-psychic_attacks"
              },
              {
-               "Id":  "rulebook-stomp_attacks_attack",
+               "Id":  "rulebook-stomp_attack",
                "Info":  "(D6 hits)"
              },
              {
@@ -1340,27 +1354,8 @@
                "Info":  "(Divination)"
              },
              {
-               "Id":  "rulebook-aegis",
-               "Info":  "(4+, against Magical Attacks ; 5+)"
-             },
-             {
                "Id":  "dl-bronze_backbone",
                "Info":  "(Dominant)"
-             },
-             {
-               "Id":  "rulebook-lethal_strike",
-               "Info":  "(against Characters)"
-             },
-             {
-               "Id":  "rulebook-magical_attacks"
-             },
-             {
-               "Id":  "rulebook-multiple_wounds",
-               "Info":  "(2, against Characters)"
-             },
-             {
-               "Id":  "rulebook-zeal",
-               "Info":  "(Dragons)"
              }
            ]
   },
@@ -1371,14 +1366,14 @@
     "Attributes":  {
                "HP":  "4",
                "Def":  "9",
-               "Res":  "2",
-               "Arm":  "0",
-               "Aeg":  "4"
+               "Res":  "5",
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
                "Id":  "rulebook-aegis",
-               "Info":  "(4+, against Magical Attacks ; 5+)"
+               "Info":  "(5+)"
              }
            ]
   },
@@ -1387,8 +1382,8 @@
     "Name":  "Tergon Khan",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "3D3+3",
-               "Off":  "3D3+3",
+               "Att":  "D3+3",
+               "Off":  "D6+4",
                "Str":  "6",
                "AP":  "3",
                "Agi":  "6"
@@ -1486,13 +1481,13 @@
                "HP":  "4",
                "Def":  "9",
                "Res":  "5",
-               "Arm":  "0",
-               "Aeg":  "4"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
                "Id":  "rulebook-aegis",
-               "Info":  "(4+, against Magical Attacks ; 5+)"
+               "Info":  "(5+)"
              }
            ]
   },
@@ -1549,13 +1544,13 @@
                "HP":  "4",
                "Def":  "9",
                "Res":  "5",
-               "Arm":  "0",
-               "Aeg":  "4"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
                "Id":  "rulebook-aegis",
-               "Info":  "(4+, against Magical Attacks ; 5+)"
+               "Info":  "(5+)"
              }
            ]
   },
@@ -1585,6 +1580,9 @@
              {
                "Id":  "rulebook-stomp_attack",
                "Info":  "(1 hit)"
+             },
+             {
+               "Id":  "rule_tag_daemon"
              },
              {
                "Id":  "rule_tag_mount"
@@ -1622,8 +1620,8 @@
                "HP":  "1",
                "Def":  "2",
                "Res":  "3",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -1687,8 +1685,8 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -1752,8 +1750,8 @@
                "HP":  "1",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -1813,8 +1811,8 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -1886,8 +1884,8 @@
                "HP":  "1",
                "Def":  "2",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -1943,9 +1941,6 @@
                "Id":  "rulebook-fearless"
              },
              {
-               "Id":  "rulebook-horror"
-             },
-             {
                "Id":  "rulebook-supernal"
              },
              {
@@ -1961,8 +1956,8 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2031,8 +2026,8 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2077,8 +2072,8 @@
                "HP":  "6",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2170,8 +2165,8 @@
                "HP":  "8",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2319,8 +2314,8 @@
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2445,8 +2440,8 @@
                "HP":  "5",
                "Def":  "2",
                "Res":  "2",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2528,8 +2523,8 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2599,8 +2594,8 @@
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2681,8 +2676,8 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2744,6 +2739,9 @@
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-fly"
              }
            ]
   },
@@ -2755,8 +2753,8 @@
                "HP":  "5",
                "Def":  "*",
                "Res":  "5",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2806,7 +2804,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-exclusive",
@@ -2834,8 +2832,8 @@
                "HP":  "5",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "3",
-               "Aeg":  "5"
+               "Arm":  "4+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2905,8 +2903,8 @@
                "HP":  "9",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "3",
-               "Aeg":  "5"
+               "Arm":  "4+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2974,8 +2972,8 @@
                "HP":  "4",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -3086,8 +3084,8 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -3164,8 +3162,8 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -3235,8 +3233,8 @@
                "HP":  "4",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "0"
+               "Arm":  "-",
+               "Aeg":  "-"
              },
     "Children":  [
              {

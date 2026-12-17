@@ -5,8 +5,8 @@
     "Type": 0
   },
   {
-    "Id": "OptionEosPegasus",
-    "Name": "Pegasus",
+    "Id": "OptionEosRidingPegasus",
+    "Name": "Riding Pegasus",
     "Type": 0
   },
   {
@@ -72,32 +72,32 @@
     ]
   },
   {
-    "Id": "OptionEosVolleyGun",
-    "Name": "Volley Gun",
+    "Id": "OptionEosImperialVolleyGun",
+    "Name": "Imperial Volley Gun",
     "Type": 1,
     "ItemsToAdd": [
       {
-        "Id": "eos-volley_gun"
+        "Id": "eos-imperial_volley_gun"
       }
     ]
   },
   {
-    "Id": "OptionEosMortar",
-    "Name": "Mortar",
+    "Id": "OptionEosImperialMortar",
+    "Name": "Imperial Mortar",
     "Type": 1,
     "ItemsToAdd": [
       {
-        "Id": "eos-mortar"
+        "Id": "eos-imperial_mortar"
       }
     ]
   },
   {
-    "Id": "OptionEosCannon",
-    "Name": "Cannon",
+    "Id": "OptionEosImperialCannon",
+    "Name": "Imperial Cannon",
     "Type": 1,
     "ItemsToAdd": [
       {
-        "Id": "eos-cannon"
+        "Id": "eos-imperial_cannon"
       }
     ]
   },
@@ -188,6 +188,26 @@
       {
         "Id": "eos-master_artificer",
         "Type": "Rule"
+      }
+    ]
+  },
+  {
+    "Id": "OptionEosSolitary",
+    "Name": "Solitary",
+    "Type": 1,
+    "ItemsToAdd": [
+      {
+        "Id": "rulebook-solitary"
+      }
+    ]
+  },
+  {
+    "Id": "OptionEosAssigned",
+    "Name": "Assigned",
+    "Type": 1,
+    "ItemsToAdd": [
+      {
+        "Id": "rulebook-assigned"
       }
     ]
   }

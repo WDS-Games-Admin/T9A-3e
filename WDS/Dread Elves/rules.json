@@ -3,7 +3,7 @@
     "Id": "de-a_watery_grave",
     "Name": "A Watery Grave",
     "Type": "Rule",
-    "Description": "Tethaen is always considered to have rolled a 3+ when rolling for whether he arrives using <u><link=\"rulebook-ambush\">Ambush</link></u>.\nIn addition, at the beginning of \"Post Combat\" (Round of Combat, Step 6), if Tethaen won the Round of Combat and an enemy Character in that Combat was removed as a casualty, Tethaen <b>may</b> then be placed in Ambush."
+    "Description": "Tethaen is always considered to have rolled a 3+ when rolling for whether he arrives using Ambush.\nIn addition, at the start of 'Post Combat' (Round of Combat, Step 6), if Tethaen won the Round of Combat and an enemy Character in that Combat was removed as a casualty, then Tethaen <b>may</b> be placed in Ambush."
   },
   {
     "Id": "de-academy_commander",
@@ -15,25 +15,25 @@
     "Id": "de-aembeghen_s_blades",
     "Name": "Aembeghen's Blades",
     "Type": "Rule",
-    "Description": "Paired Weapons.\nIf there are any Enemy Characters in Contact with the wielders Unit, The Black Rose gains +2 Att.\nIn addition, any Melee Attacks the Black Rose allocates against a Character gain +2 Str, +4 AP."
+    "Description": "<u><link=\"rulebook-paired_weapons\">Paired Weapons</link></u>. If there are any enemy Characters in contact with the wielder's unit, the Black Rose gains +2 Att.\nIn addition, any <u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u> the Black Rose allocates against a Character gain +2 Str, +4 AP."
   },
   {
     "Id": "de-altar_of_nabh",
     "Name": "Altar of Nabh",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-attached\">Attached</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Height 1)</link></u>, <u><link=\"rulebook-frenzy\">Frenzy</link></u>, <u><link=\"rulebook-fury\">Fury</link></u>, <u><link=\"rulebook-unruly\">Unruly</link></u>, and <u><link=\"rulebook-war_platform\">War Platform</link></u>.\nModel parts with <i>Elf</i> in friendly units within 12\" of the <u>Altar of Nabh</u> gain <u><link=\"rulebook-fury\">Fury</link></u>."
+    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Height 1)</link></u>, <u><link=\"rulebook-frenzy\">Frenzy</link></u>, <u><link=\"rulebook-fury\">Fury</link></u>, <b>War10000 Platform</b>, and <u><link=\"rulebook-unruly\">Unruly</link></u>.\nModel parts with <i>Elf</i> in friendly units within 12\" of the <u><link=\"de-altar_of_nabh\">Altar of Nabh</link></u> benefits from <u><link=\"rulebook-fury\">Fury</link></u>."
   },
   {
     "Id": "de-altar_of_tila",
     "Name": "Altar of Tila",
     "Type": "Rule",
-    "Description": "The model’s Charge Speed and Mobility are <b>always</b> 0\".\nIn addition, it gains <u><link=\"rulebook-channel\">Channel (2)</link></u>, <u><link=\"rulebook-emplacement\">Emplacement</link></u>, <u><link=\"rulebook-fearless\">Fearless</link></u>, <u><link=\"rulebook-solitary\">Solitary</link></u>, <u><link=\"rulebook-stubborn\">Stubborn</link></u>, and <u><link=\"rulebook-unstable\">Unstable</link></u>.\nWhen another friendly unit within 18\" of the model suffers one or more HP slosses from an enemy attack, the <u>Altar of Tila</u> may cause 3 hits with Str 4, AP 2, and <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u> onto the enemy unit that caused those losses. This effect can only be used once per phase."
+    "Description": "The model's Cha and Mob are <b>always</b> 0\".\nIn addition, it gains <u><link=\"rulebook-channel\">Channel (2)</link></u>, <u><link=\"rulebook-emplacement\">Emplacement</link></u>, <u><link=\"rulebook-solitary\">Solitary</link></u>, <u><link=\"rulebook-fearless\">Fearless</link></u>, <u><link=\"rulebook-stubborn\">Stubborn</link></u>, and <u><link=\"rulebook-unstable\">Unstable</link></u>.\nWhen another friendly unit within 18\" of the model suffers one or more HP losses from an enemy attack, the <u><link=\"de-altar_of_tila\">Altar of Tila</link></u> <b>may</b> cause three hits with Str 4, AP 2 and <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u> onto the enemy unit that caused those losses.\nThis effect can only be used once per phase."
   },
   {
     "Id": "de-altar_of_yema",
     "Name": "Altar of Yema",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-attached\">Attached</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Height 1)</link></u>, <u><link=\"rulebook-war_platform\">War Platform</link></u>, and a single 'Attendant' model part gains <u><link=\"de-petrifying_stare\">Petrifying Stare</link></u>.\nWhenever a friendly unit within 12\" of the <u>Altar of Yema</u> initiates any kind of move (<i>see “Definition and Terminology” chapter in the Reference Handbook</i>), the unit gains +1 Mobility and <u><link=\"rulebook-devastating_charge\">Devastating Charge</link></u> (<u><link=\"rulebook-strider\">Strider</link></u>), with Duration: End of Turn."
+    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u>, <b>War10000 Platform</b>, and <u><link=\"rulebook-exclusive\">Exclusive (Height 1)</link></u>, and a single 'Attendant' model part gains <u><link=\"de-petrifying_stare\">Petrifying Stare (2)</link></u>.\nWhenever a friendly unit within 12\" of the <u><link=\"de-altar_of_yema\">Altar of Yema</link></u> initiates any kind of move <i>(see the 'Definition and Terminology' chapter in the Reference Handbook)</i>, the unit gains +1 Mob and <u><link=\"rulebook-devastating_charge\">Devastating Charge (Strider)</link></u>, with Duration: End of Turn."
   },
   {
     "Id": "de-artistry_of_death",
@@ -45,7 +45,7 @@
     "Id": "de-banner_of_urlain",
     "Name": "Banner of Urlain",
     "Type": "Rule",
-    "Description": "<u><link=\"rulebook-exclusive\">Exclusive (Captain, Silent Assassin)</link></u>.\nThe unit’s maximum size is changed to 15 models for units entirely with Height 1, and to 6 models for units entirely with Height 2.\nRank-and-File model parts with <i>Elf</i> in the bearer’s unit gain <u><link=\"rulebook-devastating_charge\">Devastating Charge (+1 Att)</link></u>."
+    "Description": "<u><link=\"rulebook-exclusive\">Exclusive (Captain, Silent Assassin)</link></u>. The unit's maximum size is changed to 14 models for units entirely with Height 1, and to 7 models for units entirely with Height 2.\nRank-and-File model parts with <i>Elf</i> in the bearer's unit gain <u><link=\"rulebook-devastating_charge\">Devastating Charge (+1 Att)</link></u>."
   },
   {
     "Id": "de-barbed_nets",
@@ -57,7 +57,7 @@
     "Id": "de-beastmaster",
     "Name": "Beastmaster",
     "Type": "Rule",
-    "Description": "The model part gains <i>Slaver</i>.\nApply the following effects to units within range of this model’s <u><link=\"rulebook-commanding_presence\">Commanding Presence</link></u> (<i>friend or foe</i>):\n\n• Friendly units containing <i>Beast</i>: <u><link=\"rulebook-courage_tests\">Courage Tests</link></u> gain <b>Minimised</b>.\n• Friendly units: rolls for the number of hits from <u><link=\"rulebook-stomp_attack\">Stomp Attacks</link></u> gain <b>Maximised</b>.\n• Enemy units: rolls for the number of hits from <u><link=\"rulebook-stomp_attack\">Stomp Attacks</link></u> gain <b>Minimised</b>."
+    "Description": "The model part gains <i>Slaver</i>.\nApply the following effects to units within range of this model's <u><link=\"rulebook-commanding_presence\">Commanding Presence</link></u> <i>(friend or foe)</i>:\n-   Friendly units containing <i>Beast</i>: <u><link=\"rulebook-courage_tests\">Courage Tests</link></u> gain <b>Minimised</b>.\n-   Friendly units: rolls for the number of hits from <u><link=\"rulebook-stomp_attack\">Stomp Attack</link></u> gain <b>Maximised</b>.\n-   Enemy units: rolls for the number of hits from <u><link=\"rulebook-stomp_attack\">Stomp Attack</link></u> gain <b>Minimised</b>."
   },
   {
     "Id": "de-beastmasters_vial",
@@ -69,13 +69,13 @@
     "Id": "de-blessed_by_harag",
     "Name": "Blessed by Harag",
     "Type": "Rule",
-    "Description": "<u><link=\"rulebook-aegis\">Aegis</link></u> (5+), <u><link=\"rulebook-resistance\">Resistance</link></u> (against <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>)."
+    "Description": "<i>Tethaen's rags and strange hat never stop dripping, even when out of the water.</i>\n<u><link=\"rulebook-aegis\">Aegis (5+)</link></u> and <u><link=\"rulebook-resistance\">Resistance (against Flaming Attacks)</link></u>."
   },
   {
     "Id": "de-caedhrens_pennon",
     "Name": "Caedhren's Pennon",
     "Type": "Rule",
-    "Description": "While the bearer’s unit is part of a Combined Charge, that unit, as well as all other units that are Charging the same target, must reroll failed Charge Range rolls, and gain <u><link=\"rulebook-devastating_charge\">Devastating Charge</link></u>(<u><link=\"rulebook-hard_target\">Hard Target (1)</link></u>)."
+    "Description": "While the bearer's unit is part of a Combined Charge, that unit, as well as all other units that are Charging the same target, <b>must</b> re-roll failed Charge Range rolls, and benefit from <u><link=\"rulebook-devastating_charge\">Devastating Charge (Hard Target (1))</link></u>."
   },
   {
     "Id": "de-ceinrans_scales",
@@ -87,13 +87,19 @@
     "Id": "de-coastal_predator",
     "Name": "Coastal Predator",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u> while in contact with a <u><link=\"rulebook-water_terrain\">Water Terrain</link></u> Feature."
+    "Description": "The unit benefits from <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u> while in contact with <u><link=\"rulebook-water_terrain\">Water Terrain</link></u>."
   },
   {
     "Id": "de-colossal_kraken",
     "Name": "Colossal Kraken",
     "Type": "Rule",
     "Description": "The model’s base size is changed to 100×150 mm, the number of its HP is <b>set</b> to 8, and it gains 2 additional Lashmasters."
+  },
+  {
+    "Id": "de-curse_of_the_phantom_queen",
+    "Name": "Curse of the Phantom Queen",
+    "Type": "Rule",
+    "Description": "Attacks made by the target suffer -1 AP.\nAttacks made against the target gain +1 AP.\nAttacks from spells are not affected."
   },
   {
     "Id": "de-daeb_bolt_thrower",
@@ -105,7 +111,7 @@
     "Id": "de-daeb_warfare",
     "Name": "Daeb Warfare",
     "Type": "Rule",
-    "Description": "When a unit containing <u>Daeb Warfare</u> is part of a <u><link=\"rulebook-combined_charges\">Combined Charge</link></u>, its Charge Range rolls gain <b>Maximised</b>.\nWhen multiple units containing <u>Daeb Warfare</u> are Engaged in the same <u><link=\"rulebook-combined_combats\">Combined Combat</link></u>, each of these unit gains <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-resolute\">Resolute</link></u>)."
+    "Description": "When a unit containing <u><link=\"de-daeb_warfare\">Daeb Warfare</link></u> is part of a Combined Charge, its Charge Range rolls gain <b>Maximised</b>.\nWhen multiple units containing <u><link=\"de-daeb_warfare\">Daeb Warfare</link></u> are Engaged in the same Combined Combat, each of these units gains <u><link=\"rulebook-first_strike\">First Strike (Add +1 to their side's Combat Score)</link></u>."
   },
   {
     "Id": "de-dance_of_caedhren",
@@ -129,13 +135,19 @@
     "Id": "de-dance_of_the_rose",
     "Name": "Dance of the Rose",
     "Type": "Rule",
-    "Description": "During Combat Choices, The Black Rose must choose one of the following Dances, with Duration: Round of Combat. The Black Rose cannot select a specific Dance again until either or both of the following has occurred:\n\n• She is not <u><link=\"rulebook-engaged_in_combat\">Engaged in Combat</link></u>.\n• She has selected all Dances.\n• She can only select <u><link=\"de-dance_of_caedhren\">Dance of Caedhren</link></u>, and it is not possible to do the <u><link=\"rulebook-make_way\">Make Way</link></u>.\n\nDances:\n\n• <link=\"de-dance_of_caedhren\">Dance of Caedhren</link></u>: The Black Rose can use <u><link=\"rulebook-make_way\">Make Way</link></u>, even when in contact with enemy models, provided she moves into contact with an enemy Character in her Unit's front facing.\n\n• <link=\"de-dance_of_cenyrn\">Dance of Cenyrn</link></u>: Nominate one enemy Character model in contact with The Black Rose. The Black Rose and the selected Character <b>always</b> have 0 Attacks, and no attacks nor hits can be assigned to either. At Agility Step 0, The Black Rose rolls D3 with <b>Maximized</b> and the selected Character rolls D3. If either model rolls lower, it loses the difference number of Health Points equal to the difference between the two rolls.\n\n• <link=\"de-dance_of_nabh\">Dance of Nabh</link></u>: The Black Rose gains <u><link=\"rulebook-hatred\">Hatred (against Characters)</link></u>, <u><link=\"rulebook-zeal\">Zeal (against Characters)</link></u>.\nAttacks against The Black Rose gain +1 To Hit."
+    "Description": "During Combat Choices, the Black Rose <b>must</b> select one of the following Dances, with Duration: Round of Combat. The Black Rose cannot select a specific Dance again until one or more of the following has occurred:\n-   She is not Engaged in Combat.\n-   She has selected all Dances.\n-   She can only select <b>Dance of Caedhren</b>, and it is not possible to do the <b>Make Way</b>.\nDances:\n-   <b>Dance of Caedhren:</b> the Black Rose can use <b>Make Way</b>, even if she is already in contact with an enemy model, provided she moves into contact with an enemy Character in her unit's Front Facing.\n-   <b>Dance of Ceinran:</b> Nominate one enemy Character model in contact with the Black Rose. The Black Rose and the selected Character <b>always</b> have 0 Attacks, and no attacks nor hits can be assigned to either. At Agility Step 0, the Black Rose rolls 1D3, <b>Maximized</b>, and the selected Character rolls 1D3. If either model rolls lower, it loses a number of Health Points equal to the difference between the two rolls.\n-   <b>Dance of Nabh:</b>\nThe Black Rose gains <u><link=\"rulebook-hatred\">Hatred (versus Characters)</link></u> and <u><link=\"rulebook-zeal\">Zeal (versus Characters)</link></u>.\nAttacks against the Black Rose gain +1 to hit."
   },
   {
     "Id": "de-dancers_of_yema",
     "Name": "Dancers of Yema",
     "Type": "Rule",
     "Description": "The model gains <u><link=\"rulebook-aegis\">Aegis (5+, against Melee Attacks)</link></u>, <u><link=\"rulebook-elven_finesse\">Elven Finesse</link></u>, <u><link=\"rulebook-first_strike\">First Strike (+1 Att)</link></u>, and <u><link=\"rulebook-weapon_master\">Weapon Master</link></u>.\nIt also gains Great Weapon, Halberd, and Shield."
+  },
+  {
+    "Id": "de-decorated_corsair",
+    "Name": "Decorated Corsair",
+    "Type": "Rule",
+    "Description": "The bearer gains +1 Att."
   },
   {
     "Id": "de-extraordinary_specimen",
@@ -147,13 +159,13 @@
     "Id": "de-eye_of_the_gorgon",
     "Name": "Eye of the Gorgon",
     "Type": "Rule",
-    "Description": "The bearer’s unit gains <b>Horror</b>.\nDuring Combat Choices, select one Rank-and-File model part, or a model part on the bearer’s model, in the Front Rank of the bearer’s unit: that model part gains <u><link=\"de-petrifying_stare\">Petrifying Stare</link></u>."
+    "Description": "During Combat Choices, select one Rank-and-File model part, or a model part on the bearer's model, in the Front Rank of the bearer's unit: that model part gains <u><link=\"de-petrifying_stare\">Petrifying Stare (4)</link></u>, with Duration: Round of Combat."
   },
   {
     "Id": "de-grim_harpoon",
     "Name": "Grim Harpoon",
     "Type": "Rule",
-    "Description": "Counts as a Great Weapon in Melee. +1 Att.\nAny unit that suffers one or more hits from this weapon loses <u><link=\"rulebook-swiftstride\">Swiftstride</link></u>, and cannot regain it in any way, until the start of the Active Player’s next Turn.\n\nShooting Weapon.\nAim 3+, Range 18\", Shots 1, Str 6, AP 3, <u><link=\"rulebook-accurate\">Accurate</link></u>, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>"
+    "Description": "Counts as a <u><link=\"rulebook-great_weapon\">Great Weapon</link></u> in Melee. +1 Att.\nAny unit that suffers one or more ranged hits from this weapon loses <u><link=\"rulebook-swiftstride\">Swiftstride</link></u>, and cannot regain it in any way, until the start of the Active Player's next Turn."
   },
   {
     "Id": "de-harpoon_launcher",
@@ -166,6 +178,12 @@
     "Name": "Height of Hubris",
     "Type": "Rule",
     "Description": "<u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u>, <u><link=\"rulebook-multiple_wounds\">Multiple Wounds (2)</link></u>)."
+  },
+  {
+    "Id": "de-hunters_mark",
+    "Name": "Hunter's Mark",
+    "Type": "Rule",
+    "Description": "<u><link=\"rulebook-afflict\">Afflict (Weakness (Beast or Mount))</link></u>"
   },
   {
     "Id": "de-irresistible_will",
@@ -201,13 +219,13 @@
     "Id": "de-moithirs_mirror",
     "Name": "Moithir's Mirror",
     "Type": "Rule",
-    "Description": "The bearer gains <u><link=\"rulebook-aegis\">Aegis (5+, against Melee Attacks)</link></u>.\nIf one or more Melee Attacks are allocated against the bearer, it gains <u><link=\"rulebook-grind_attack\">Grind Attack</link></u>(3 hits, Str 4, AP 2, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u>, <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>), with duration: Round of Combat.\nThis <u><link=\"rulebook-grind_attack\">Grind Attack</link></u> is <b>always</b> resolved with Agi 0.\nNote that Attacks made at Agi step 0 can trigger this effect."
+    "Description": "The bearer gains <u><link=\"rulebook-aegis\">Aegis (5+, against Melee Attacks)</link></u>. If one or more <u><link=\"rulebook-melee_attacks\">Melee Attacks</link></u> are allocated against the bearer, it gains <u><link=\"rulebook-grind_attack\">Grind Attack (3, Str 4, AP 2, Magical Attacks and Unmodifiable)</link></u>, with Duration: Round of Combat.\nThis <u><link=\"rulebook-grind_attack\">Grind Attack</link></u> is <b>always</b> resolved with Agi 0.\n<i>(Note that attacks made at Agility Step 0 can trigger this effect.)</i>"
   },
   {
     "Id": "de-petrifying_stare",
     "Name": "Petrifying Stare",
     "Type": "Rule",
-    "Description": "Special Attack.\nAt the model part's Agility Step, each enemy unit in contact with the model suffers 2 hits that are <b>set</b> to-wound on 5+, and the hits <b>always</b> have AP 10, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u> and <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>."
+    "Description": "At the model part's Agility Step, each enemy unit in contact with it suffers X hits that are <b>set</b> to-wound on 5+, and <b>always</b> have AP 10, <u><link=\"rulebook-magical_attacks\">Magical Attacks</link></u> and <u><link=\"rulebook-unmodifiable\">Unmodifiable</link></u>."
   },
   {
     "Id": "de-pride_of_gar_daecos",
@@ -231,7 +249,7 @@
     "Id": "de-ring_of_the_obsidian_thrones",
     "Name": "Ring of the Obsidian Thrones",
     "Type": "Rule",
-    "Description": "Unless the wearer is <u><link=\"rulebook-shaken\">Shaken</link></u>, Break Tests and Panic Tests taken by friendly units within 6\" of the wearer gain <b>Minimised</b>."
+    "Description": "Unless the wearer is <u><link=\"rulebook-shaken\">Shaken</link></u>, <u><link=\"rulebook-courage_tests\">Courage Tests</link></u> taken by friendly units within 6\" of the wearer benefit from <b>Minimised</b>."
   },
   {
     "Id": "de-ruthless_efficiency",
@@ -261,24 +279,24 @@
     "Id": "de-the_obsidian_thorns",
     "Name": "The Obsidian Thorns",
     "Type": "Rule",
-    "Description": "The Black Rose gains <u><link=\"rulebook-exclusive\">Exclusive (Obsidian Guard)</link></u>, <u><link=\"rulebook-magic_resistance\">Magic Resistance (1)</link></u> and all models in her unit gain +1 Charge Speed.\nIn addition, Enemy Units are not allowed to choose the Flee! Charge Reaction to Charges declared on them by the Black Rose's unit, unless they are <u><link=\"rulebook-shaken\">Shaken</link></u>.\nNote: This has no influence on Charge Reactions from other Units."
+    "Description": "The Black Rose gains <u><link=\"rulebook-exclusive\">Exclusive (Obsidian Guard)</link></u> and <u><link=\"rulebook-magic_resistance\">Magic Resistance (1)</link></u> and all models in her unit benefits from+1 Charge Speed.\nIn addition, enemy units are not allowed to choose the Flee! Charge Reaction to Charges declared on them by the Black Rose's unit, unless they are <b>Shaken</b>.\n<i>Note: this has no influence on Charge Reactions from other units.</i>"
   },
   {
     "Id": "de-transcendence",
     "Name": "Transcendence",
     "Type": "Rule",
-    "Description": "For each HP loss the wielder inflicts with this weapon on enemy models, it gains +1 Str and +1 AP, up to a maximum of +2 each, with Duration: Permanent."
+    "Description": "For each HP loss the wielder inflicts with this weapon on enemy models, it gains +1 Str and +1 AP, up to a maximum of +2 each, with Duration: Permanent. Delete after 3.1"
   },
   {
     "Id": "de-under_the_cover_of_mists",
     "Name": "Under the Cover of Mists",
     "Type": "Rule",
-    "Description": "Enemy units within 8\" of one or more Mist Leviathans suffer -1 to hit with Shooting Attacks.\nIn addition, during the first Game Turn, all models in friendly units containing Height 1 within 8\" of one or more Mist Leviathans gain <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u>."
+    "Description": "Enemy units within 8\" of one or more Mist Leviathans suffer -1 to hit with Shooting Attacks.\nIn addition, during the first Game Round, all models in friendly units containing Height 1 within 8\" of one or more Mist Leviathans gain <u><link=\"rulebook-hard_target\">Hard Target (1)</link></u>."
   },
   {
     "Id": "de-warlock_acolytes",
     "Name": "Warlock Acolytes",
     "Type": "Rule",
-    "Description": "The unit gains <u><link=\"de-irresistible_will\">Irresistible Will</link></u> and <u><link=\"rulebook-wizard_conclave\">Wizard Conclave (2)</link></u>.\nThe 'Dread Acolyte' model parts gains <i>Warlock</i>.\nThe unit selects its spells from:\n\n• <u><link=\"rulebook-ice_and_fire\">Ice and Fire</link></u> (Cosmology)\n• <u><link=\"rulebook-whispers_of_the_veil\">Whispers of the Veil</link></u> (Evocation)\n• <u><link=\"rulebook-illusory_paths\">Illusory Paths</link></u> (Witchcraft)\n• <u><link=\"rulebook-curse_of_the_phantom_queen\">Curse of the Phantom Queen</link></u> (Hereditary Spell)"
+    "Description": "The unit gains <u><link=\"rulebook-wizard_conclave\">Wizard Conclave (2)</link></u> and <u><link=\"de-irresistible_will\">Irresistible Will</link></u>.\nThe 'Dread Acolyte' model part gains <i>Warlock</i>.\nThe unit selects its spells from:\n-   <u><link=\"rulebook-ice_and_fire\">Ice and Fire</link></u> (Cosmology)\n-   <u><link=\"rulebook-whispers_of_the_veil\">Whispers of the Veil</link></u> (Evocation)\n-   <u><link=\"rulebook-illusory_paths\">Illusory Paths</link></u> (Witchcraft)\n-   Curse of the Phantom Queen (Hereditary Spell)"
   }
 ]

@@ -5,14 +5,9 @@
         "NewUnitId":  "EosMarshalHorse"
     },
     {
-        "OptionId":  "OptionEosPegasus",
+        "OptionId":  "OptionEosRidingPegasus",
         "UnitId":  "EosMarshal",
-        "NewUnitId":  "EosMarshalPegasus"
-    },
-    {
-        "OptionId":  "OptionEosGreatGriffon",
-        "UnitId":  "EosMarshal",
-        "NewUnitId":  "EosMarshalGreatGriffon"
+        "NewUnitId":  "EosMarshalRidingPegasus"
     },
     {
         "OptionId":  "OptionEosCommandingDragon",
@@ -30,14 +25,19 @@
         "NewUnitId":  "EosKnightCommanderYoungGriffon"
     },
     {
+        "OptionId":  "OptionEosGreatGriffon",
+        "UnitId":  "EosKnightCommander",
+        "NewUnitId":  "EosKnightCommanderGreatGriffon"
+    },
+    {
         "OptionId":  "OptionEosHorse",
         "UnitId":  "EosBattlefieldWizard",
         "NewUnitId":  "EosBattlefieldWizardHorse"
     },
     {
-        "OptionId":  "OptionEosPegasus",
+        "OptionId":  "OptionEosRidingPegasus",
         "UnitId":  "EosBattlefieldWizard",
-        "NewUnitId":  "EosBattlefieldWizardPegasus"
+        "NewUnitId":  "EosBattlefieldWizardRidingPegasus"
     },
     {
         "OptionId":  "OptionEosGreatGriffon",
@@ -171,15 +171,15 @@
         "UnitId":  "EosBlackpowderArtillery"
     },
     {
-        "OptionId":  "OptionEosVolleyGun",
+        "OptionId":  "OptionEosImperialVolleyGun",
         "UnitId":  "EosBlackpowderArtillery"
     },
     {
-        "OptionId":  "OptionEosMortar",
+        "OptionId":  "OptionEosImperialMortar",
         "UnitId":  "EosBlackpowderArtillery"
     },
     {
-        "OptionId":  "OptionEosCannon",
+        "OptionId":  "OptionEosImperialCannon",
         "UnitId":  "EosBlackpowderArtillery"
     },
     {
@@ -275,18 +275,6 @@
         "UnitId":  "EosKnightCommander"
     },
     {
-        "OptionId":  "OptionEosCavalryPick",
-        "UnitId":  "EosKnightlyOrders"
-    },
-    {
-        "OptionId":  "OptionRhLance",
-        "UnitId":  "EosKnightlyOrders"
-    },
-    {
-        "OptionId":  "OptionRhShield",
-        "UnitId":  "EosKnightlyOrders"
-    },
-    {
         "OptionId":  "OptionRhHalberd",
         "UnitId":  "EosKnightsOfTheSunGriffon"
     },
@@ -335,11 +323,23 @@
         "UnitId":  "EosPrelate"
     },
     {
+        "OptionId":  "OptionEosSolitary",
+        "UnitId":  "EosPrelate"
+    },
+    {
+        "OptionId":  "OptionEosAssigned",
+        "UnitId":  "EosPrelate"
+    },
+    {
         "OptionId":  "OptionEosRepeaterGun",
         "UnitId":  "EosReiters"
     },
     {
         "OptionId":  "OptionEosBraceOfPistolsAndFireOnImpact",
+        "UnitId":  "EosReiters"
+    },
+    {
+        "OptionId":  "OptionRhStandardBearer",
         "UnitId":  "EosReiters"
     },
     {
@@ -388,59 +388,31 @@
     },
     {
         "OptionId":  "OptionRhBattleStandardBearer",
-        "UnitId":  "EosMarshalPegasus"
+        "UnitId":  "EosMarshalRidingPegasus"
     },
     {
         "OptionId":  "OptionRhGreatWeapon",
-        "UnitId":  "EosMarshalPegasus"
+        "UnitId":  "EosMarshalRidingPegasus"
     },
     {
         "OptionId":  "OptionRhHalberd",
-        "UnitId":  "EosMarshalPegasus"
+        "UnitId":  "EosMarshalRidingPegasus"
     },
     {
         "OptionId":  "OptionRhLance",
-        "UnitId":  "EosMarshalPegasus"
+        "UnitId":  "EosMarshalRidingPegasus"
     },
     {
         "OptionId":  "OptionRhPairedWeapons",
-        "UnitId":  "EosMarshalPegasus"
+        "UnitId":  "EosMarshalRidingPegasus"
     },
     {
         "OptionId":  "OptionRhPistol",
-        "UnitId":  "EosMarshalPegasus"
+        "UnitId":  "EosMarshalRidingPegasus"
     },
     {
         "OptionId":  "OptionRhShield",
-        "UnitId":  "EosMarshalPegasus"
-    },
-    {
-        "OptionId":  "OptionRhBattleStandardBearer",
-        "UnitId":  "EosMarshalGreatGriffon"
-    },
-    {
-        "OptionId":  "OptionRhGreatWeapon",
-        "UnitId":  "EosMarshalGreatGriffon"
-    },
-    {
-        "OptionId":  "OptionRhHalberd",
-        "UnitId":  "EosMarshalGreatGriffon"
-    },
-    {
-        "OptionId":  "OptionRhLance",
-        "UnitId":  "EosMarshalGreatGriffon"
-    },
-    {
-        "OptionId":  "OptionRhPairedWeapons",
-        "UnitId":  "EosMarshalGreatGriffon"
-    },
-    {
-        "OptionId":  "OptionRhPistol",
-        "UnitId":  "EosMarshalGreatGriffon"
-    },
-    {
-        "OptionId":  "OptionRhShield",
-        "UnitId":  "EosMarshalGreatGriffon"
+        "UnitId":  "EosMarshalRidingPegasus"
     },
     {
         "OptionId":  "OptionRhBattleStandardBearer",
@@ -480,11 +452,7 @@
     },
     {
         "OptionId":  "OptionEosImperialAuthority",
-        "UnitId":  "EosMarshalPegasus"
-    },
-    {
-        "OptionId":  "OptionEosImperialAuthority",
-        "UnitId":  "EosMarshalGreatGriffon"
+        "UnitId":  "EosMarshalRidingPegasus"
     },
     {
         "OptionId":  "OptionEosImperialAuthority",
@@ -531,6 +499,26 @@
         "UnitId":  "EosKnightCommanderYoungGriffon"
     },
     {
+        "OptionId":  "OptionEosCavalryPick",
+        "UnitId":  "EosKnightCommanderGreatGriffon"
+    },
+    {
+        "OptionId":  "OptionRhGreatWeapon",
+        "UnitId":  "EosKnightCommanderGreatGriffon"
+    },
+    {
+        "OptionId":  "OptionRhHalberd",
+        "UnitId":  "EosKnightCommanderGreatGriffon"
+    },
+    {
+        "OptionId":  "OptionRhLance",
+        "UnitId":  "EosKnightCommanderGreatGriffon"
+    },
+    {
+        "OptionId":  "OptionRhShield",
+        "UnitId":  "EosKnightCommanderGreatGriffon"
+    },
+    {
         "OptionId":  "OptionRhGreatWeapon",
         "UnitId":  "EosPrelateHorse"
     },
@@ -543,6 +531,14 @@
         "UnitId":  "EosPrelateHorse"
     },
     {
+        "OptionId":  "OptionEosSolitary",
+        "UnitId":  "EosPrelateHorse"
+    },
+    {
+        "OptionId":  "OptionEosAssigned",
+        "UnitId":  "EosPrelateHorse"
+    },
+    {
         "OptionId":  "OptionRhGreatWeapon",
         "UnitId":  "EosPrelateAltarOfBattle"
     },
@@ -552,6 +548,14 @@
     },
     {
         "OptionId":  "OptionRhShield",
+        "UnitId":  "EosPrelateAltarOfBattle"
+    },
+    {
+        "OptionId":  "OptionEosSolitary",
+        "UnitId":  "EosPrelateAltarOfBattle"
+    },
+    {
+        "OptionId":  "OptionEosAssigned",
         "UnitId":  "EosPrelateAltarOfBattle"
     },
     {
@@ -597,5 +601,9 @@
     {
         "OptionId":  "OptionRhShield",
         "UnitId":  "EosInquisitorHorse"
+    },
+    {
+        "OptionId":  "OptionRhGeneral",
+        "UnitId":  "EosHeinrichFalkenbach"
     }
 ]

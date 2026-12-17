@@ -15,9 +15,6 @@
                "Id":  "rulebook-disciplined"
              },
              {
-               "Id":  "rulebook-light_troops"
-             },
-             {
                "Id":  "bh-pack_tactics"
              },
              {
@@ -34,7 +31,7 @@
                "HP":  "3",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -103,7 +100,7 @@
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -193,7 +190,7 @@
                "HP":  "5",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -250,7 +247,7 @@
                "HP":  "3",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -316,7 +313,7 @@
                "HP":  "4",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              }
   },
@@ -355,7 +352,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -421,7 +418,7 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -438,9 +435,6 @@
              },
     "Children":  [
              {
-               "Id":  "bh-drunkard"
-             },
-             {
                "Id":  "bh-looted_booze"
              },
              {
@@ -449,6 +443,12 @@
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-light_troops"
+             },
+             {
+               "Id":  "rulebook-vanguard"
              }
            ]
   },
@@ -460,7 +460,7 @@
                "HP":  "3",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -528,7 +528,7 @@
                "HP":  "5",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -600,7 +600,7 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -679,7 +679,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -744,6 +744,12 @@
              },
              {
                "Id":  "rulebook-stubborn"
+             },
+             {
+               "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-unruly"
              }
            ]
   },
@@ -755,7 +761,7 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -823,7 +829,7 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -876,7 +882,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              },
     "Children":  [
@@ -947,7 +953,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -991,10 +997,6 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-ambush",
-               "Info":  "(Battlefield Edge)"
-             },
-             {
                "Id":  "rulebook-insignificant"
              },
              {
@@ -1023,7 +1025,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -1075,9 +1077,9 @@
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "1",
-               "Def":  "4",
+               "Def":  "5",
                "Res":  "4",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -1087,7 +1089,7 @@
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "1",
-               "Off":  "4",
+               "Off":  "5",
                "Str":  "4",
                "AP":  "1",
                "Agi":  "3"
@@ -1139,7 +1141,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
@@ -1186,9 +1188,6 @@
              },
     "Children":  [
              {
-               "Id":  "bh-drunkard"
-             },
-             {
                "Id":  "rulebook-strider",
                "Info":  "(Forest)"
              },
@@ -1205,7 +1204,7 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1254,9 +1253,6 @@
                "Info":  "(Raiding Chariots)"
              },
              {
-               "Id":  "rulebook-light_troops"
-             },
-             {
                "Id":  "rulebook-strider",
                "Info":  "(Forest)"
              },
@@ -1271,9 +1267,9 @@
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "4",
-               "Def":  "4",
+               "Def":  "5",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -1283,7 +1279,7 @@
     "Type":  "Statline",
     "Attributes":  {
                "Att":  "1",
-               "Off":  "4",
+               "Off":  "5",
                "Str":  "4",
                "AP":  "1",
                "Agi":  "3"
@@ -1348,6 +1344,9 @@
              },
              {
                "Id":  "rulebook-unruly"
+             },
+             {
+               "Id":  "rulebook-insignificant"
              }
            ]
   },
@@ -1359,7 +1358,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -1420,9 +1419,9 @@
     "Type":  "Statline",
     "Attributes":  {
                "HP":  "5",
-               "Def":  "4",
+               "Def":  "5",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -1478,7 +1477,7 @@
                "HP":  "5",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -1533,6 +1532,9 @@
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-hit_and_run"
              }
            ]
   },
@@ -1544,7 +1546,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -1610,8 +1612,8 @@
                "HP":  "6",
                "Def":  "2",
                "Res":  "5",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -1694,8 +1696,8 @@
     "Attributes":  {
                "HP":  "6",
                "Def":  "3",
-               "Res":  "7",
-               "Arm":  "2",
+               "Res":  "6",
+               "Arm":  "5+",
                "Aeg":  "-"
              }
   },
@@ -1786,7 +1788,7 @@
                "HP":  "5",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              }
   },
@@ -1831,9 +1833,6 @@
              },
     "Children":  [
              {
-               "Id":  "bh-drunkard"
-             },
-             {
                "Id":  "bh-giant_see_giant_do"
              },
              {
@@ -1856,10 +1855,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "7",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
@@ -1898,7 +1897,7 @@
                "HP":  "9",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
@@ -1964,7 +1963,7 @@
                "HP":  "4",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },

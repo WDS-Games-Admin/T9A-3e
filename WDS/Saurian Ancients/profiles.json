@@ -37,36 +37,36 @@
     ]
   },
   {
-    "Id": "ProfileSaCaimanMentor",
-    "Name": "Caiman Mentor",
+    "Id": "ProfileSaCaimanVeteran",
+    "Name": "Caiman Veteran",
     "Type": "Profile",
     "BaseId": "6",
     "Children": [
       {
-        "Id": "StatlineGlobalSaCaimanMentor"
+        "Id": "StatlineGlobalSaCaimanVeteran"
       },
       {
-        "Id": "StatlineDefensiveSaCaimanMentor"
+        "Id": "StatlineDefensiveSaCaimanVeteran"
       },
       {
-        "Id": "StatlineOffensiveSaCaimanMentor"
+        "Id": "StatlineOffensiveSaCaimanVeteran"
       }
     ]
   },
   {
-    "Id": "ProfileSaCaimanMentorCombatArtist",
-    "Name": "Caiman Mentor - Combat Artist",
+    "Id": "ProfileSaCaimanVeteranCombatArtist",
+    "Name": "Caiman Veteran - Combat Artist",
     "Type": "Profile",
     "BaseId": "4",
     "Children": [
       {
-        "Id": "StatlineGlobalSaCaimanMentorCombatArtist"
+        "Id": "StatlineGlobalSaCaimanVeteranCombatArtist"
       },
       {
-        "Id": "StatlineDefensiveSaCaimanMentor"
+        "Id": "StatlineDefensiveSaCaimanVeteran"
       },
       {
-        "Id": "StatlineOffensiveSaCaimanMentorCombatArtist"
+        "Id": "StatlineOffensiveSaCaimanVeteranCombatArtist"
       },
       {
         "Id": "sa-combat_artist"
@@ -74,19 +74,19 @@
     ]
   },
   {
-    "Id": "ProfileSaCaimanMentorCombatMaster",
-    "Name": "Caiman Mentor - Combat Legend",
+    "Id": "ProfileSaCaimanVeteranCombatMaster",
+    "Name": "Caiman Veteran - Combat Legend",
     "Type": "Profile",
     "BaseId": "6",
     "Children": [
       {
-        "Id": "StatlineGlobalSaCaimanMentorCombatMaster"
+        "Id": "StatlineGlobalSaCaimanVeteranCombatMaster"
       },
       {
-        "Id": "StatlineDefensiveSaCaimanMentor"
+        "Id": "StatlineDefensiveSaCaimanVeteran"
       },
       {
-        "Id": "StatlineOffensiveSaCaimanMentorCombatMaster"
+        "Id": "StatlineOffensiveSaCaimanVeteranCombatMaster"
       },
       {
         "Id": "sa-combat_legend"
@@ -94,19 +94,19 @@
     ]
   },
   {
-    "Id": "ProfileSaCaimanMentorCombatLegend",
-    "Name": "Caiman Mentor - Combat Master",
+    "Id": "ProfileSaCaimanVeteranCombatLegend",
+    "Name": "Caiman Veteran - Combat Master",
     "Type": "Profile",
     "BaseId": "6",
     "Children": [
       {
-        "Id": "StatlineGlobalSaCaimanMentorCombatLegend"
+        "Id": "StatlineGlobalSaCaimanVeteranCombatLegend"
       },
       {
-        "Id": "StatlineDefensiveSaCaimanMentor"
+        "Id": "StatlineDefensiveSaCaimanVeteran"
       },
       {
-        "Id": "StatlineOffensiveSaCaimanMentorCombatLegend"
+        "Id": "StatlineOffensiveSaCaimanVeteranCombatLegend"
       },
       {
         "Id": "sa-combat_master"
@@ -587,23 +587,6 @@
     ]
   },
   {
-    "Id": "ProfileSaWeaponBeasts",
-    "Name": "Weapon Beasts",
-    "Type": "Profile",
-    "BaseId": "4",
-    "Children": [
-      {
-        "Id": "StatlineGlobalSaWeaponBeasts"
-      },
-      {
-        "Id": "StatlineDefensiveSaWeaponBeasts"
-      },
-      {
-        "Id": "StatlineOffensiveSaWeaponBeasts"
-      }
-    ]
-  },
-  {
     "Id": "ProfileSaPteradonRiders",
     "Name": "Pteradon Riders",
     "Type": "Profile",
@@ -700,6 +683,40 @@
       },
       {
         "Id": "StatlineMountSaTitanopod"
+      }
+    ]
+  },
+  {
+    "Id": "ProfileSaSpearbacks",
+    "Name": "Spearbacks",
+    "Type": "Profile",
+    "BaseId": "4",
+    "Children": [
+      {
+        "Id": "StatlineGlobalSaSpearbacks"
+      },
+      {
+        "Id": "StatlineDefensiveSaSpearbacks"
+      },
+      {
+        "Id": "StatlineOffensiveSaSpearbacks"
+      }
+    ]
+  },
+  {
+    "Id": "ProfileSaSalamanders",
+    "Name": "Salamanders",
+    "Type": "Profile",
+    "BaseId": "4",
+    "Children": [
+      {
+        "Id": "StatlineGlobalSaSalamanders"
+      },
+      {
+        "Id": "StatlineDefensiveSaSalamanders"
+      },
+      {
+        "Id": "StatlineOffensiveSaSalamanders"
       }
     ]
   }

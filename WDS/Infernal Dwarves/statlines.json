@@ -19,9 +19,6 @@
                "Id":  "rulebook-disciplined"
              },
              {
-               "Id":  "id-keys_to_the_citadel"
-             },
-             {
                "Id":  "rulebook-light_troops"
              }
            ]
@@ -34,7 +31,7 @@
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -104,9 +101,6 @@
              {
                "Id":  "rulebook-commanding_presence",
                "Info":  "(6\", Insignificant)"
-             },
-             {
-               "Id":  "id-keys_to_the_citadel"
              }
            ]
   },
@@ -118,7 +112,7 @@
                "HP":  "3",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -153,9 +147,6 @@
                "Id":  "rulebook-fly"
              },
              {
-               "Id":  "id-keys_to_the_citadel"
-             },
-             {
                "Id":  "rulebook-light_troops"
              },
              {
@@ -174,11 +165,11 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "4",
-               "Aeg":  "5"
+               "Arm":  "3+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -253,9 +244,6 @@
                "Id":  "rulebook-fly"
              },
              {
-               "Id":  "id-keys_to_the_citadel"
-             },
-             {
                "Id":  "rulebook-solitary"
              },
              {
@@ -274,11 +262,11 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "7",
+               "HP":  "6",
                "Def":  "5",
                "Res":  "6",
-               "Arm":  "2",
-               "Aeg":  "5"
+               "Arm":  "5+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -359,7 +347,7 @@
                "HP":  "3",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -468,7 +456,7 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -532,7 +520,7 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "5",
+               "Arm":  "2+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -649,8 +637,8 @@
                "HP":  "5",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "4",
-               "Aeg":  "5"
+               "Arm":  "3+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -675,7 +663,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-commanding_presence",
@@ -704,7 +692,7 @@
                "HP":  "8",
                "Def":  "1",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -825,7 +813,7 @@
                "HP":  "3",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -872,6 +860,9 @@
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-light_troops"
              }
            ]
   },
@@ -923,6 +914,9 @@
              },
              {
                "Id":  "id-vassal_governor"
+             },
+             {
+               "Id":  "rulebook-light_troops"
              }
            ]
   },
@@ -934,7 +928,7 @@
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -984,11 +978,11 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "5",
+               "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "4",
-               "Aeg":  "5"
+               "Arm":  "3+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -1013,7 +1007,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-commanding_presence",
@@ -1079,6 +1073,9 @@
              },
              {
                "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "id-lord_of_bulls"
              }
            ]
   },
@@ -1090,7 +1087,7 @@
                "HP":  "4",
                "Def":  "6",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1168,7 +1165,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -1225,6 +1222,9 @@
              },
              {
                "Id":  "rulebook-wizard_adept"
+             },
+             {
+               "Id":  "rulebook-hit_and_run"
              }
            ]
   },
@@ -1236,7 +1236,7 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              }
   },
@@ -1254,6 +1254,9 @@
     "Children":  [
              {
                "Id":  "rule_tag_mount"
+             },
+             {
+               "Id":  "rule_tag_beast"
              }
            ]
   },
@@ -1302,7 +1305,7 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1375,10 +1378,13 @@
              },
     "Children":  [
              {
+               "Id":  "rulebook-courageous"
+             },
+             {
                "Id":  "rulebook-fearless"
              },
              {
-               "Id":  "id-full_steam_ahead"
+               "Id":  "rulebook-full_steam_ahead"
              },
              {
                "Id":  "rulebook-solitary"
@@ -1405,12 +1411,15 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "6",
                "Def":  "1",
-               "Res":  "8",
-               "Arm":  "4",
+               "Res":  "6",
+               "Arm":  "1+",
                "Aeg":  "-"
-             }
+             },
+    "Children":  [
+
+           ]
   },
   {
     "Id":  "StatlineOffensiveIdAbazzalemTheMechanicalLamassu",
@@ -1443,11 +1452,18 @@
     "Children":  [
              {
                "Id":  "rulebook-devastating_charge",
-               "Info":  "(+1 Str, +1 AP, +10 Agi)"
+               "Info":  "(+1 Str, +1 AP)"
              },
              {
                "Id":  "rulebook-grind_attack",
                "Info":  "(3D3 hits)"
+             },
+             {
+               "Id":  "rulebook-impact_hits",
+               "Info":  "(3D3 hits)"
+             },
+             {
+               "Id":  "rulebook-quick_to_fire"
              },
              {
                "Id":  "rule_tag_construct"
@@ -1497,8 +1513,8 @@
                "HP":  "5",
                "Def":  "7",
                "Res":  "5",
-               "Arm":  "4",
-               "Aeg":  "4"
+               "Arm":  "3+",
+               "Aeg":  "4+"
              },
     "Children":  [
              {
@@ -1601,6 +1617,9 @@
              {
                "Id":  "rulebook-impact_hits",
                "Info":  "(D6+2 hits)"
+             },
+             {
+               "Id":  "rule_tag_construct"
              }
            ]
   },
@@ -1634,7 +1653,7 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1693,7 +1712,7 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1754,7 +1773,7 @@
                "HP":  "1",
                "Def":  "3",
                "Res":  "3",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -1793,15 +1812,12 @@
     "Type":  "Statline",
     "Attributes":  {
                "Cha":  "4",
-               "Mob":  "6",
+               "Mob":  "4",
                "Dis":  "4",
                "Hgt":  "1",
                "Rsr":  "-"
              },
     "Children":  [
-             {
-               "Id":  "id-chained_together"
-             },
              {
                "Id":  "rulebook-insignificant"
              },
@@ -1813,6 +1829,9 @@
              },
              {
                "Id":  "rulebook-unstable"
+             },
+             {
+               "Id":  "id-powder_haulers"
              }
            ]
   },
@@ -1824,7 +1843,7 @@
                "HP":  "1",
                "Def":  "2",
                "Res":  "4",
-               "Arm":  "0",
+               "Arm":  "-",
                "Aeg":  "-"
              }
   },
@@ -1886,8 +1905,8 @@
                "HP":  "3",
                "Def":  "3",
                "Res":  "4",
-               "Arm":  "2",
-               "Aeg":  "5"
+               "Arm":  "5+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -1965,8 +1984,8 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "5",
-               "Arm":  "2",
-               "Aeg":  "5"
+               "Arm":  "5+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2028,6 +2047,9 @@
              {
                "Id":  "rulebook-first_strike",
                "Info":  "(Stubborn)"
+             },
+             {
+               "Id":  "rulebook-dying_blow"
              }
            ]
   },
@@ -2039,7 +2061,7 @@
                "HP":  "1",
                "Def":  "5",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2110,8 +2132,8 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "0",
-               "Aeg":  "5"
+               "Arm":  "-",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2180,10 +2202,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "1",
+               "HP":  "2",
                "Def":  "4",
-               "Res":  "5",
-               "Arm":  "3",
+               "Res":  "4",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2256,7 +2278,7 @@
                "HP":  "3",
                "Def":  "5",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2325,6 +2347,9 @@
              },
              {
                "Id":  "rulebook-vanguard"
+             },
+             {
+               "Id":  "rulebook-rally_and_shoot"
              }
            ]
   },
@@ -2336,7 +2361,7 @@
                "HP":  "1",
                "Def":  "4",
                "Res":  "3",
-               "Arm":  "2",
+               "Arm":  "5+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2363,10 +2388,6 @@
     "Children":  [
              {
                "Id":  "id-oil_flasks"
-             },
-             {
-               "Id":  "rulebook-bow",
-               "Info":  "(4+)"
              },
              {
                "Id":  "rulebook-light_lance"
@@ -2410,7 +2431,7 @@
                "HP":  "5",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "1",
+               "Arm":  "6+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2457,7 +2478,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-commanding_presence",
@@ -2480,7 +2501,7 @@
                "HP":  "4",
                "Def":  "4",
                "Res":  "4",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2551,7 +2572,7 @@
                "HP":  "5",
                "Def":  "1",
                "Res":  "4",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2599,7 +2620,7 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-attached"
+               "Id":  "rulebook-assigned"
              },
              {
                "Id":  "rulebook-commanding_presence",
@@ -2628,7 +2649,7 @@
                "HP":  "8",
                "Def":  "1",
                "Res":  "6",
-               "Arm":  "4",
+               "Arm":  "3+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2670,6 +2691,9 @@
              },
              {
                "Id":  "rulebook-unstable"
+             },
+             {
+               "Id":  "rulebook-courageous"
              }
            ]
   },
@@ -2678,10 +2702,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "6",
                "Def":  "1",
-               "Res":  "8",
-               "Arm":  "4",
+               "Res":  "6",
+               "Arm":  "1+",
                "Aeg":  "-"
              }
   },
@@ -2704,6 +2728,13 @@
              {
                "Id":  "rulebook-grind_attack",
                "Info":  "(3D3)"
+             },
+             {
+               "Id":  "rulebook-impact_hits",
+               "Info":  "(3D3)"
+             },
+             {
+               "Id":  "rulebook-quick_to_fire"
              },
              {
                "Id":  "rule_tag_construct"
@@ -2782,8 +2813,8 @@
                "HP":  "7",
                "Def":  "4",
                "Res":  "6",
-               "Arm":  "2",
-               "Aeg":  "5"
+               "Arm":  "5+",
+               "Aeg":  "5+"
              },
     "Children":  [
              {
@@ -2819,6 +2850,9 @@
              {
                "Id":  "rulebook-stomp_attack",
                "Info":  "(D6)"
+             },
+             {
+               "Id":  "rulebook-quick_to_fire"
              },
              {
                "Id":  "rule_tag_kadim"
@@ -2938,10 +2972,10 @@
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
-               "HP":  "8",
+               "HP":  "7",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [
@@ -2988,7 +3022,7 @@
                "HP":  "9",
                "Def":  "3",
                "Res":  "5",
-               "Arm":  "3",
+               "Arm":  "4+",
                "Aeg":  "-"
              },
     "Children":  [

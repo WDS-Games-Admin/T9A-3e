@@ -9,13 +9,13 @@
     "Id": "wdg-additional_limbs",
     "Name": "Additional Limbs",
     "Type": "Rule",
-    "Description": "The model's  Mobility is <b>set</b> to 10\" and its Armour is <b>set</b> to 3."
+    "Description": "The model's Mob is <b>set</b> to 10\", and its Arm is <b>set</b> to 4+."
   },
   {
     "Id": "wdg-brand_of_the_dragon",
     "Name": "Brand of the Dragon",
     "Type": "Rule",
-    "Description": "<u><link=\"rulebook-breath_attack\">Breath Attack</link></u> (Str 4, AP 1, <u><link=\"rulebook-flaming_attacks\">Flaming Attacks</link></u>), <u><link=\"rulebook-fly\">Fly</link></u>, and <u><link=\"rulebook-swiftstride\">Swiftstride</link></u>"
+    "Description": "<u><link=\"rulebook-fly\">Fly</link></u>, <u><link=\"rulebook-swiftstride\">Swiftstride</link></u>, and <u><link=\"rulebook-breath_attack\">Breath Attack (Str 4, AP 1, Flaming Attacks)</link></u>."
   },
   {
     "Id": "wdg-burning_portent",
@@ -27,13 +27,13 @@
     "Id": "wdg-cibareshs_curse",
     "Name": "Cibaresh's Curse",
     "Type": "Rule",
-    "Description": "At the start of your turn, choose one of the following options; Mraven gains that rule with Duration: One Turn. You cannot choose the same option twice in a row.\n\n • <u><link=\"wdg-false_hydra\">False Hydra</link></u>: Mraven gains <u><link=\"rulebook-breath_attack\">Breath Attack</link></u> (Str 3, AP 1), <u><link=\"rulebook-rage\">Rage</link></u>, and <u><link=\"rulebook-regeneration\">Regeneration</link></u> (4+).\n\n • <u><link=\"wdg-giant_yeti\">Giant Yeti</link></u>: Mraven sets his Height to 5, gains +1 Res, <u><link=\"rulebook-stomp_attack\">Stomp Attack</link></u> (D6 hits), and <u><link=\"ok-touch_of_frost\">Touch of Frost</link></u>.\n\n • <u><link=\"wdg-wasteland_spearback\">Wasteland Spearback</link></u>: Mraven gains <u><link=\"rulebook-channel\">Channel</link></u> (1), and the following shooting weapon:\n\nShoot Spikes: Aim 3+, Range 12″, Shots 2D3+2, Str 5, AP 2, <u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>.\n\n • <u><link=\"wdg-debauched_gortach\">Debauched Gortach</link></u>: Mraven gains <u><link=\"rulebook-hatred\">Hatred</link></u>, <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>, and <u><link=\"bh-strength_from_flesh\">Strength from Flesh</link></u>."
+    "Description": "At the start of each friendly Player Turn, select one of the following options. Mraven gains that rule with <b>Duration: One Game Round</b>. You cannot select the same option twice in a row.\n-   <b>False Hydra</b>: Mraven gains <b><u><link=\"rulebook-breath_attack\">Breath Attack (Str 3</b>, <b>AP 1)</link></u></b>, <u><link=\"rulebook-regeneration\">Regeneration (4+)</link></u>, and <u><link=\"rulebook-rage\">Rage</link></u>.\n-   <b>Giant Yeti</b>: Mraven <b>sets</b> his Height to 5, gains +1 Res, and <b>Touch of Frost</b> and <u><link=\"rulebook-stomp_attack\">Stomp Attack (D6)</link></u>.\n-   <b>Wasteland Spearback</b>: Mraven gains <u><link=\"rulebook-channel\">Channel (1)</link></u>, and the following shooting weapon: Shoot Spikes312\"2D3+252<u><link=\"rulebook-march_and_shoot\">March and Shoot</link></u>\n-   <b>Debauched Gortach</b>: Mraven gains <u><link=\"rulebook-hatred\">Hatred</link></u>, <u><link=\"rulebook-lethal_strike\">Lethal Strike</link></u>, and <b>Strength from Flesh</b>."
   },
   {
     "Id": "wdg-daemonic_wings",
     "Name": "Daemonic Wings",
     "Type": "Rule",
-    "Description": "The bearer gains +3 Cha, +3 Mob, <u><link=\"rulebook-fly\">Fly</link></u>, and <u><link=\"rulebook-swiftstride\">Swiftstride</link></u>."
+    "Description": "+3 Cha, +3 Mob, <u><link=\"rulebook-fly\">Fly</link></u> and <u><link=\"rulebook-swiftstride\">Swiftstride</link></u>."
   },
   {
     "Id": "wdg-damnation",
@@ -45,7 +45,7 @@
     "Id": "wdg-dark_familiar",
     "Name": "Dark Familiar",
     "Type": "Rule",
-    "Description": "Learned Spells cast by the model part gain +6\" Range. (Aura Spells gain +3\" Range instead)."
+    "Description": "Learned Spells with Type: Damage cast by the model part gain +6\" Range."
   },
   {
     "Id": "wdg-dark_prelate",
@@ -69,7 +69,7 @@
     "Id": "wdg-dying_embers",
     "Name": "Dying Embers",
     "Type": "Rule",
-    "Description": "After using this <u><link=\"rulebook-breath_attack\">Breath Attack</link></u>, the model loses a Health Point (with no saves of any kind allowed)."
+    "Description": "After using its <u><link=\"rulebook-breath_attack\">Breath Attack</link></u>, the model loses a HP."
   },
   {
     "Id": "wdg-emissary_of_chaos",
@@ -81,7 +81,7 @@
     "Id": "wdg-entropic_aura",
     "Name": "Entropic Aura",
     "Type": "Rule",
-    "Description": "Ignore all the <u><link=\"rulebook-weapon_enchantments\">Weapon Enchantments</link></u>, <u><link=\"rulebook-armour_enchantments\">Armour Enchantments</link></u> and <u><link=\"rulebook-shield_enchantments\">Shield Enchantments</link></u> in units that are in contact with the bearer, including his own, for as long as the units remain in contact with the bearer."
+    "Description": "Ignore all the <u><link=\"rulebook-weapon_enchantments\">Weapon Enchantments</link></u>, <u><link=\"rulebook-armour_enchantments\">Armour Enchantments</link></u> and <u><link=\"rulebook-shield_enchantments\">Shield Enchantments</link></u> in units that are in contact with the bearer, including its own, for as long as those units remain in contact with the bearer."
   },
   {
     "Id": "wdg-envy",
@@ -96,16 +96,10 @@
     "Description": "Mraven gains <u><link=\"rulebook-breath_attack\">Breath Attack</link></u> (Str 3, AP 1), <u><link=\"rulebook-rage\">Rage</link></u>, and <u><link=\"rulebook-regeneration\">Regeneration</link></u> (4+)."
   },
   {
-    "Id": "wdg-favours_of_the_dark_gods",
-    "Name": "Favours of the Dark Gods",
-    "Type": "Rule",
-    "Description": "A Character with a Favour cannot join a unit that contains any model with a different Favour.\n\n• <u><link=\"wdg-envy\">Favour of Kuulima, Goddess of Envy</link></u>\n• <u><link=\"wdg-gluttony\">Favour of Akaan, God of Gluttony</link></u>\n• <u><link=\"wdg-greed\">Favour of Sugulag, God of Greed</link></u>\n• <u><link=\"wdg-lust\">Favour of Cibaresh, God of Lust</link></u>\n• <u><link=\"wdg-pride\">Favour of Savar, God of Pride</link></u>\n• <u><link=\"wdg-sloth\">Favour of Nukuja, Goddess of Sloth</link></u>\n• <u><link=\"wdg-wrath\">Favour of Vanadra, Goddess of Wrath</link></u>"
-  },
-  {
     "Id": "wdg-gateway",
     "Name": "Gateway",
     "Type": "Rule",
-    "Description": "During Pre-game Selections, mark a point on the Battlefield with a <u>Gateway Marker</u>: it must be within 24\" of your Deployment Zone, outside the opponent's Deployment Zone, and more than 1\" from any Impassable Terrain.\nThere can never be more than 4 friendly Gateway Markers on the Battlefield.\nIf a Gateway Marker is removed, all units within 3\" of the marker suffer 3D3 hits with <u><link=\"rulebook-toxic_attacks\">Toxic Attacks</link></u>.\nRemove all friendly Gateway Markers if there are no friendly Hellmaws or friendly models with a <u><link=\"wdg-veilgate_orb\">Veilgate Orb</link></u> on the Battlefield, at the end of any phase.\n\nAt the start of each friendly Magic Phase, if this model was allowed to move during the preceding Movement Phase (ie. it is not shaken, did not Ambush, Fail Charge, is Unengaged etc.), you can apply one of the following effects:\n\n• Mark a single point on the Battlefield within 24\" of the model with a <u>Gateway Marker</u>, and more than 1\" from any <u><link=\"rulebook-impassable_terrain\">Impassable Terrain</link></u>. Before doing so, you may remove from the Battlefield a friendly <u>Gateway Marker</u> that was not placed during this Player Turn.\n\n• Target a single friendly unit within 9\" of the model, not containing any model of Height 5, and that was allowed to move in the preceding Movement Phase (i.e. it is not shaken, did not <u><link=\"rulebook-ambush\">Ambush</link></u>, Fail Charge, is Unengaged etc.). Remove the unit from the Battlefield and immediately place it back on the Battlefield, in the same formation, with <u><link=\"rulebook-ambush\">Ambush</link></u> (friendly <u>Gateway Marker</u>, that was not placed during this Player Turn)."
+    "Description": "During <u><link=\"rulebook-pregame_selections\">Pre-game Selections</link></u>, mark a point on the Battlefield with a Gateway Marker: it must be within 24\" of your Deployment Zone, outside the opponent's Deployment Zone, and more than 1\" from any <u><link=\"rulebook-impassable_terrain\">Impassable Terrain</link></u>.\nThere can never be more than 4 friendly Gateway Markers on the Battlefield.\nIf a Gateway Marker is removed, all units within 3\" of the marker then suffer 3D3 hits with <u><link=\"rulebook-toxic_attacks\">Toxic Attacks</link></u>.\nRemove all friendly Gateway Markers if there are no friendly Hellmaws or friendly models with a Veilgate Orb on the Battlefield, at the end of any phase.\nAt the start of each friendly <u><link=\"rulebook-magic_phase\">Magic Phase</link></u>, if this model was allowed to move during the preceding <u><link=\"rulebook-movement_phase\">Movement Phase</link></u> <i>(ie. it is not <b>shaken</b>, did not Ambush, Failed a Charge, is Unengaged, etc.)</i>, you can apply one of the following effects:\n-   Mark a single point on the Battlefield within 24\" of the model with a Gateway Marker, and more than 1\" from <u><link=\"rulebook-impassable_terrain\">Impassable Terrain</link></u>.\nBefore doing so, you <b>may</b> remove from the Battlefield a friendly Gateway Marker that was not placed during this Player Turn.\n-   Target a single friendly unit within 8\" of the model, not containing any model of Height 5, and that was allowed to move in the preceding <u><link=\"rulebook-movement_phase\">Movement Phase</link></u> <i>(i.e. it is not <b>shaken</b>, did not Ambush, Failed a Charge, is Unengaged, etc.)</i>: remove the unit from the Battlefield and immediately place it back on the Battlefield, in the same formation, with <u><link=\"rulebook-ambush\">Ambush (friendly Gateway Marker that was not placed during this Player Turn)</link></u>."
   },
   {
     "Id": "wdg-giant_see_giant_do",
@@ -120,12 +114,6 @@
     "Description": "Mraven sets his Height to 5, gains +1 Res, <u><link=\"rulebook-stomp_attack\">Stomp Attack</link></u> (D6 hits), and <u><link=\"ok-touch_of_frost\">Touch of Frost</link></u>."
   },
   {
-    "Id": "wdg-gifts_of_the_dark_gods",
-    "Name": "Gifts of the Dark Gods",
-    "Type": "Rule",
-    "Description": "<u>Gifts of the Dark Gods</u> follow the general rules of Magic Items including being Legendary."
-  },
-  {
     "Id": "wdg-gladiators_spirit",
     "Name": "Gladiator's Spirit",
     "Type": "Rule",
@@ -135,7 +123,7 @@
     "Id": "wdg-gluttony",
     "Name": "Gluttony",
     "Type": "Rule",
-    "Description": "Favour of Akaan, God of Gluttony.\n\nThe first time a model with this <u><link=\"wdg-favours_of_the_dark_gods\">Favour</link></u> is on the winning side of a combat, its model parts with <i>Path of the Favoured</i> gain +1 Str. Duration: Permanent."
+    "Description": "At the end of the first Round of Combat in which the model was on the winning side, its model parts with <i>Path of the Favoured</i> gain +1 Str with Duration: Permanent.\nThis bonus can only be gained once per game."
   },
   {
     "Id": "wdg-greed",
@@ -165,7 +153,7 @@
     "Id": "wdg-idol_of_spite",
     "Name": "Idol of Spite",
     "Type": "Rule",
-    "Description": "One use only. <b>Can</b> be activated during Combat Choices: the bearer gains +1 Att, +1 Str, and +1 AP, with Duration: Round of Combat."
+    "Description": "One use only. Duration: Round of Combat.\n<b>May</b> be activated during Combat Choices: the bearer gains +1 Att, +1 Str and +1 AP."
   },
   {
     "Id": "wdg-immortal_gauntlets",
@@ -201,7 +189,7 @@
     "Id": "wdg-manifestation",
     "Name": "Manifestation",
     "Type": "Rule",
-    "Description": "During Pre-game Selections, each 'Exalted Herald' model part must choose two different Manifestations from the list below and apply the effects during the game. The model must select two spells out of those indicated in the selecte Manifestations, <u><link=\"rulebook-wrath_of_god\">Wrath of God</link></u> (Thaumaturgy), and <u><link=\"wdg-hellfire\">Hellfire</link></u> (Hereditary Spell) (this replaces the normal rules for Spell Selection connected to being a Wizard Adept).\n\nManifestation\t\tThe Exalted Herald gains:\t\tThe Exalted Herald has access to:\n\n • Abiding Spirit\t\tHard Target (1).\t\t\t\tHand of Glory (Occultism).\n\n • Brand of the Dragon\tBreath Attack (Str4, AP1, Flaming),\tThe Devouring Dark (Occultism)\n\t\t\t\tFly, and Swiftstride.\n\n • Emissary of Chaos\tCourageous and Stomp Attack (D6).\tPentagram of Pain (Occultism)\n\n • Sorcerer Immortal\tVeil Walker.\t\t\t\t\tUmbra Majesty (Occultism) and\n\t\t\t\t\t\t\t\t\t\tThe Grave Calls (Occultism)\n\n • Unholy Avatar\t\t+1 Str, + 1AP, and Divine Attacks.\tBlood Curse (Occultism)."
+    "Description": "During <u><link=\"rulebook-pregame_selections\">Pre-game Selections</link></u>, each Exalted Herald must choose two different Manifestations from the list below, and select two spells out of those indicated in the selected Manifestations, <u><link=\"rulebook-wrath_of_god\">Wrath of God</link></u> (Thaumaturgy), and <u><link=\"wdg-hellfire\">Hellfire</link></u> (Hereditary Spell) <i>(this replaces the normal rules for Spell Selection connected to being a Wizard Adept)</i>."
   },
   {
     "Id": "wdg-master_of_battle",
@@ -219,7 +207,7 @@
     "Id": "wdg-meeting_of_minds",
     "Name": "Meeting of Minds (WDG)",
     "Type": "Rule",
-    "Description": "When initiating a <u><link=\"rulebook-move_manoeuvre\">Move Manoeuvre</link></u>, the model can choose to lose <u><link=\"rulebook-fly\">Fly</link></u> and gain +2 Mobility, with Duration: One Phase."
+    "Description": "When initiating a Move Manoeuvre, the model can choose to lose <u><link=\"rulebook-fly\">Fly</link></u> and gain +2 Mob, with Duration: End of Phase."
   },
   {
     "Id": "wdg-memory_of_a_hoarded_blade",
@@ -237,7 +225,7 @@
     "Id": "wdg-pride",
     "Name": "Pride",
     "Type": "Rule",
-    "Description": "Favour of Savar, God of Pride.\n\nThe model gains <u><link=\"rulebook-disciplined\">Disciplined</link></u>.\n<u><link=\"rulebook-courage_tests\">Courage Tests</link></u> taken by units containing this Favour are <b>Minimised</b>."
+    "Description": "The model gains <u><link=\"rulebook-disciplined\">Disciplined</link></u>.\n<u><link=\"rulebook-courage_tests\">Courage Tests</link></u> taken by units containing this Favour are <b>Minimised</b>."
   },
   {
     "Id": "wdg-primal_legend",
@@ -267,7 +255,7 @@
     "Id": "wdg-sloth",
     "Name": "Sloth",
     "Type": "Rule",
-    "Description": "Favour of Nukuja, Goddess of Sloth.\n\nThe model gains <u><link=\"rulebook-aegis\">Aegis</link></u> (6+).\nIn addition, if the model is Height 1-4 it gains <u><link=\"rulebook-aegis\">Aegis</link></u> (+1, max. 4+, against no <u><link=\"rulebook-armour_saves\">Armour Save</link></u> *).\n\n* Can only be used for attacks against which the model cannot take or would automatically fail its <u><link=\"rulebook-armour_saves\">Armour Saves</link></u>."
+    "Description": "The model gains <u><link=\"rulebook-aegis\">Aegis (6+)</link></u>.\nIn addition, if the model is Height(1-4), it gains <u><link=\"rulebook-aegis\">Aegis (+1, max. 4+, against no Armour Save*)</link></u>.\n*Can only be used for attacks against which the model cannot take or would automatically fail its Armour Saves."
   },
   {
     "Id": "wdg-sorcerer_immortal",
@@ -279,7 +267,7 @@
     "Id": "wdg-spiked_shield",
     "Name": "Spiked Shield",
     "Type": "Rule",
-    "Description": "When a Height 1-3 model is using a <u><link=\"rulebook-hand_weapon\">Hand Weapon</link></u> and is using a <u>Spiked Shield</u> simultaneously, and the bearer successfully passes an <u><link=\"rulebook-armour_saves\">Armour Save</link></u> roll of 4+ against a <u><link=\"rulebook-melee_attacks\">Melee Attack</link></u> from an enemy model Engaged in its Front Facing, the bearer immediately inflicts 1 hit with the bearers Str and AP and <u><link=\"rulebook-automatic_hits\">Automatic Hits</link></u> towards the Health Pool of the model that caused the wound, before any casualties are removed."
+    "Description": "<u><link=\"rulebook-shield\">Shield</link></u>.\nWhen a Height 1-3 model is using a <u><link=\"rulebook-hand_weapon\">Hand Weapon</link></u> and is <u><link=\"wdg-spiked_shield\">Spiked Shield</link></u> simultaneously, and the bearer successfully passes an Armour Save roll of 4+ against a Melee Attack from an enemy model Engaged in its <b>Front Facing</b>, the bearer immediately inflicts 1 hit with <u><link=\"rulebook-automatic_hits\">Automatic Hits</link></u> and the bearers Str and AP versus the Health Pool of the model that caused the wound, before any casualties are removed."
   },
   {
     "Id": "wdg-supernal_shield",
@@ -303,13 +291,13 @@
     "Id": "wdg-the_fathers_gifts",
     "Name": "The Father's Gifts",
     "Type": "Rule",
-    "Description": "At the beginning of each friendly Player Turn, Joulgrim can choose a single friendly unit within 12\" to gain one of the following abilities, with Duration: One Turn.\n\n• <u><link=\"wdg-supernal_shield\"></link>Supernal Shield</u>: the chosen unit suffers -3 Arm and gains <u><link=\"rulebook-aegis\"></link>Aegis (5+)</u>.\n• <u><link=\"wdg-unholy_edge\">Unholy Edge</link></u>: the chosen unit always strikes at Agility Step 0 and gains +1 AP.\n• <u><link=\"wdg-the_eight_point_crown\">The Eight-Point Crown</link></u>: the chosen unit suffers -1 Str and -1 AP, and gains <u><link=\"rulebook-stubborn\">Stubborn</link></u> and <u><link=\"rulebook-unstable\">Unstable</link></u>."
+    "Description": "At the start of each friendly Player Turn, Joulgrim <b>may</b> choose a single friendly unit within 12\" to gain one of the following abilities, with Duration: One Game Round.\n-   <b>Supernal Shield:</b> the chosen unit suffers -3 Arm and gains <u><link=\"rulebook-aegis\">Aegis (5+)</link></u>.\n-   <b>Unholy Edge:</b> the chosen unit always strikes at Agility Step 0 and gains +1 AP.\n-   <b>The Eight-Point Crown:</b> the chosen unit suffers -1 Str and -1 AP, and gains <u><link=\"rulebook-unstable\">Unstable</link></u> and <u><link=\"rulebook-stubborn\">Stubborn</link></u>."
   },
   {
     "Id": "wdg-thriceforged",
     "Name": "Thrice-Forged",
     "Type": "Rule",
-    "Description": "Arm <b>set</b> to 6."
+    "Description": "Arm <b>set</b> to 1+."
   },
   {
     "Id": "wdg-tribal_warspear",
@@ -321,7 +309,7 @@
     "Id": "wdg-trophy_rack",
     "Name": "Trophy Rack",
     "Type": "Rule",
-    "Description": "The model may take a single <u><link=\"rulebook-banner_enchantments\">Banner Enchantment</link></u> (using the bearer’s Special Item allowance as normal).\nIn addition, the first time an Enemy unit engaged with the bearer's unit is removed as a casualty, including all <u><link=\"rulebook-attached\">Attached</link></u> Models, the bearer gains <u><link=\"rulebook-resolute\">Resolute</link></u>."
+    "Description": "The model may take a single Banner Enchantment <i>(using the bearer's Special Item allowance as normal)</i>.\nIn addition, at the end of the first Round of Combat in which the model was on the winning side, it gains the following rule, with Duration: Permanent:\n<b>New Trophy:</b> Add +1 to the Combat Score of a side containing <b>New Trophy</b> <i>(note: the bonus remains +1 even if multiple instances of New Trophy are taking part in the same combat)</i>."
   },
   {
     "Id": "wdg-unholy_avatar",
@@ -345,7 +333,7 @@
     "Id": "wdg-veilgate_orb",
     "Name": "Veilgate Orb",
     "Type": "Rule",
-    "Description": "During Pre-game Selections, mark a point on the Battlefield with a <u><link=\"wdg-gateway\">Gateway Marke</link></u> : it must be within 24\" of your Deployment Zone, outside the opponent’s Deployment Zone, and more than 1\" from Impassable Terrain.\n\nOne use only. At the start of a friendly <u><link=\"rulebook-magic_phase\">Magic Phase</link></u>, if the bearer’s unit was allowed to move in the preceding <u><link=\"rulebook-movement_phase\">Movement Phase</link></u> (i.e. it is not <u><link=\"rulebook-shaken\">Shaken</link></u>, did not <u><link=\"rulebook-ambush\">Ambush</link></u>, did not fail a Charge, is Unengaged, etc.), you may remove it from the Battlefield and immediately place it back on the Battlefield with <u><link=\"rulebook-ambush\">Ambush</link></u> (friendly <u><link=\"wdg-gateway\">Gateway Marke</link></u>, that was not placed during this Player Turn)."
+    "Description": "During <u><link=\"rulebook-pregame_selections\">Pre-game Selections</link></u>, mark a point on the Battlefield with a Gateway Marker: it must be within 24\" of your Deployment Zone, outside the opponent's Deployment Zone, and more than 1\" from any <u><link=\"rulebook-impassable_terrain\">Impassable Terrain</link></u>.\nOne use only. At the start of a friendly <u><link=\"rulebook-magic_phase\">Magic Phase</link></u>, if the bearer's unit was allowed to move in the preceding <u><link=\"rulebook-movement_phase\">Movement Phase</link></u> <i>(ie. it is not <u><link=\"rulebook-shaken\">Shaken</link></u>, did not <u><link=\"rulebook-ambush\">Ambush</link></u>, did not Fail a Charge, is Unengaged, etc.)</i>, you <b>may</b> remove it from the Battlefield and immediately place it back on the Battlefield with <u><link=\"rulebook-ambush\">Ambush (friendly Gateway Marker that was not placed during this Player Turn)</link></u>."
   },
   {
     "Id": "wdg-wasteland_spearback",
@@ -387,6 +375,6 @@
     "Id": "wdg-zealots_banner",
     "Name": "Zealots' Banner",
     "Type": "Rule",
-    "Description": "Models in the bearer's unit gain <u><link=\"rulebook-extra_support\">Extra Support (2)</link></u>."
+    "Description": "Models in the bearer's unit benefit from <u><link=\"rulebook-extra_support\">Extra Support (+1)</link></u> (to a maximum of 2 Restricted Attacks)."
   }
 ]
