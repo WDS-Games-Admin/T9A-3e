@@ -106,14 +106,25 @@
     "Formation": 0
   },
   {
-    "Id": "DfCorsairsDf",
-    "Name": "Corsairs",
+    "Id": "DfCorsairRavagers",
+    "Name": "Corsair Ravagers",
     "Type": "Unit",
     "Attributes": {},
     "BasicProfileIds": [
-      "ProfileDfCorsairsDf"
+      "ProfileDfCorsairRavagers"
     ],
-    "DefaultFront": 5,
+    "DefaultFront": 1,
+    "Formation": 0
+  },
+  {
+    "Id": "DfCorsairBoarders",
+    "Name": "Corsair Boarders",
+    "Type": "Unit",
+    "Attributes": {},
+    "BasicProfileIds": [
+      "ProfileDfCorsairBoarders"
+    ],
+    "DefaultFront": 1,
     "Formation": 0
   },
   {
