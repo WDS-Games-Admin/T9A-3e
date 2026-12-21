@@ -68,7 +68,7 @@
       "Cha": "8",
       "Mob": "8",
       "Dis": "9",
-      "Hgt": "3",
+      "Hgt": "2",
       "Rsr": "-"
     },
     "Children": [
@@ -153,9 +153,6 @@
         "Id": "rulebook-disciplined"
       },
       {
-        "Id": "rulebook-horror"
-      },
-      {
         "Id": "rulebook-light_troops"
       },
       {
@@ -178,10 +175,10 @@
     "Name": "",
     "Type": "Statline",
     "Attributes": {
-      "HP": "5",
+      "HP": "4",
       "Def": "7",
       "Res": "5",
-      "Arm": "3+",
+      "Arm": "4+",
       "Aeg": "-"
     },
     "Children": [
@@ -214,9 +211,6 @@
       },
       {
         "Id": "rulebook-poison_attacks"
-      },
-      {
-        "Id": "rulebook-solitary"
       },
       {
         "Id": "rulebook-stomp_attack",
@@ -393,7 +387,7 @@
       "Cha": "8",
       "Mob": "8",
       "Dis": "9",
-      "Hgt": "3",
+      "Hgt": "2",
       "Rsr": "-"
     },
     "Children": [
@@ -571,16 +565,13 @@
         "Info": "(Battlefield Edge, Water Terrain)"
       },
       {
-        "Id": "de-a_watery_grave"
+        "Id": "df-a_watery_grave"
       },
       {
-        "Id": "de-barbed_nets"
+        "Id": "df-barbed_nets"
       },
       {
         "Id": "rulebook-disciplined"
-      },
-      {
-        "Id": "rulebook-horror"
       },
       {
         "Id": "rulebook-light_troops"
@@ -602,7 +593,7 @@
     "Name": "",
     "Type": "Statline",
     "Attributes": {
-      "HP": "5",
+      "HP": "4",
       "Def": "8",
       "Res": "5",
       "Arm": "3+",
@@ -610,7 +601,7 @@
     },
     "Children": [
       {
-        "Id": "de-blessed_by_harag"
+        "Id": "df-blessed_by_harag"
       },
       {
         "Id": "de-coastal_predator"
@@ -636,7 +627,7 @@
         "Id": "rulebook-elven_finesse"
       },
       {
-        "Id": "de-grim_harpoon"
+        "Id": "df-grim_harpoon"
       },
       {
         "Id": "rule_tag_elf"
@@ -678,124 +669,7 @@
     ]
   },
   {
-    "Id": "StatlineGlobalDfCorsairsDf",
-    "Name": "",
-    "Type": "Statline",
-    "Attributes": {
-      "Cha": "5",
-      "Mob": "5",
-      "Dis": "8",
-      "Hgt": "1",
-      "Rsr": "-"
-    },
-    "Children": [
-      {
-        "Id": "df-worshipper_of_harag"
-      }
-    ]
-  },
-  {
-    "Id": "StatlineDefensiveDfCorsairsDf",
-    "Name": "",
-    "Type": "Statline",
-    "Attributes": {
-      "HP": "1",
-      "Def": "5",
-      "Res": "3",
-      "Arm": "6+",
-      "Aeg": "-"
-    },
-    "Children": [
-      {
-        "Id": "de-krakens_hide"
-      }
-    ]
-  },
-  {
-    "Id": "StatlineOffensiveDfCorsairsDf",
-    "Name": "Corsair",
-    "Type": "Statline",
-    "Attributes": {
-      "Att": "1",
-      "Off": "5",
-      "Str": "3",
-      "AP": "0",
-      "Agi": "5"
-    },
-    "Children": [
-      {
-        "Id": "rulebook-first_strike",
-        "Info": "(Artistry Of Death)"
-      },
-      {
-        "Id": "rulebook-paired_weapons"
-      },
-      {
-        "Id": "rule_tag_academy"
-      },
-      {
-        "Id": "rule_tag_elf"
-      },
-      {
-        "Id": "rule_tag_light_armour"
-      },
-      {
-        "Id": "rule_tag_slaver"
-      }
-    ]
-  },
-  {
-    "Id": "StatlineDefensiveDfCorsairsDfCorsairBoarders",
-    "Name": "",
-    "Type": "Statline",
-    "Attributes": {
-      "HP": "1",
-      "Def": "5",
-      "Res": "3",
-      "Arm": "5+",
-      "Aeg": "-"
-    },
-    "Children": [
-      {
-        "Id": "de-krakens_hide"
-      }
-    ]
-  },
-  {
-    "Id": "StatlineOffensiveDfCorsairsDfCorsairBoarders",
-    "Name": "Corsair",
-    "Type": "Statline",
-    "Attributes": {
-      "Att": "1",
-      "Off": "5",
-      "Str": "3",
-      "AP": "0",
-      "Agi": "5"
-    },
-    "Children": [
-      {
-        "Id": "rulebook-first_strike",
-        "Info": "(Artistry Of Death)"
-      },
-      {
-        "Id": "rulebook-paired_weapons"
-      },
-      {
-        "Id": "rule_tag_academy"
-      },
-      {
-        "Id": "rule_tag_elf"
-      },
-      {
-        "Id": "rule_tag_metal_armour"
-      },
-      {
-        "Id": "rule_tag_slaver"
-      }
-    ]
-  },
-  {
-    "Id": "StatlineGlobalDfCorsairsDfCorsairRavagers",
+    "Id": "StatlineGlobalDfCorsairRavagers",
     "Name": "",
     "Type": "Statline",
     "Attributes": {
@@ -815,6 +689,111 @@
       },
       {
         "Id": "df-worshipper_of_harag"
+      }
+    ]
+  },
+  {
+    "Id": "StatlineDefensiveDfCorsairRavagers",
+    "Name": "",
+    "Type": "Statline",
+    "Attributes": {
+      "HP": "1",
+      "Def": "5",
+      "Res": "3",
+      "Arm": "6+",
+      "Aeg": "-"
+    },
+    "Children": [
+      {
+        "Id": "de-krakens_hide"
+      }
+    ]
+  },
+  {
+    "Id": "StatlineOffensiveDfCorsairRavagers",
+    "Name": "Ravager",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": "1",
+      "Off": "5",
+      "Str": "3",
+      "AP": "0",
+      "Agi": "5"
+    },
+    "Children": [
+      {
+        "Id": "rulebook-first_strike",
+        "Info": "(Artistry Of Death)"
+      },
+      {
+        "Id": "rulebook-paired_weapons"
+      },
+      {
+        "Id": "rule_tag_elf"
+      },
+      {
+        "Id": "rule_tag_light_armour"
+      }
+    ]
+  },
+  {
+    "Id": "StatlineGlobalDfCorsairBoarders",
+    "Name": "",
+    "Type": "Statline",
+    "Attributes": {
+      "Cha": "5",
+      "Mob": "5",
+      "Dis": "8",
+      "Hgt": "1",
+      "Rsr": "-"
+    },
+    "Children": [
+      {
+        "Id": "df-worshipper_of_harag"
+      }
+    ]
+  },
+  {
+    "Id": "StatlineDefensiveDfCorsairBoarders",
+    "Name": "",
+    "Type": "Statline",
+    "Attributes": {
+      "HP": "1",
+      "Def": "5",
+      "Res": "3",
+      "Arm": "5+",
+      "Aeg": "-"
+    },
+    "Children": [
+      {
+        "Id": "de-krakens_hide"
+      }
+    ]
+  },
+  {
+    "Id": "StatlineOffensiveDfCorsairBoarders",
+    "Name": "Boarder",
+    "Type": "Statline",
+    "Attributes": {
+      "Att": "1",
+      "Off": "5",
+      "Str": "3",
+      "AP": "0",
+      "Agi": "5"
+    },
+    "Children": [
+      {
+        "Id": "rulebook-first_strike",
+        "Info": "(Artistry Of Death)"
+      },
+      {
+        "Id": "rulebook-paired_weapons"
+      },
+      {
+        "Id": "rule_tag_elf"
+      },
+      {
+        "Id": "rule_tag_metal_armour"
       }
     ]
   },
@@ -1013,7 +992,7 @@
       "HP": "1",
       "Def": "3",
       "Res": "4",
-      "Arm": "7+",
+      "Arm": "-",
       "Aeg": "-"
     },
     "Children": [
@@ -1035,10 +1014,6 @@
       "Agi": "4"
     },
     "Children": [
-      {
-        "Id": "rulebook-devastating_charge",
-        "Info": "(+1 Att)"
-      },
       {
         "Id": "rulebook-sweeping_attack",
         "Info": "(1)"
@@ -1277,7 +1252,7 @@
     "Children": [
       {
         "Id": "rulebook-extra_support",
-        "Info": "(2)"
+        "Info": "(1)"
       },
       {
         "Id": "rulebook-poison_attacks"
@@ -1444,7 +1419,7 @@
       "Def": "5",
       "Res": "5",
       "Arm": "5+",
-      "Aeg": "5"
+      "Aeg": "5+"
     },
     "Children": [
       {
@@ -1654,9 +1629,6 @@
     },
     "Children": [
       {
-        "Id": "df-advancing_gloom"
-      },
-      {
         "Id": "rulebook-fly"
       },
       {
@@ -1691,7 +1663,7 @@
       "HP": "8",
       "Def": "3",
       "Res": "5",
-      "Arm": "7+",
+      "Arm": "-",
       "Aeg": "-"
     },
     "Children": [
@@ -1787,8 +1759,8 @@
       "HP": "3",
       "Def": "6",
       "Res": "4",
-      "Arm": "7+",
-      "Aeg": "5"
+      "Arm": "-",
+      "Aeg": "5+"
     },
     "Children": [
       {

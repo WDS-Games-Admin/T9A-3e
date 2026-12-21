@@ -177,7 +177,7 @@
       "Level": "11"
     },
     "UIConfig": {
-       "ImageURL": "https://raw.githubusercontent.com/WDS-Games-Admin/T9A-3e/refs/heads/pre-production-WDSv2/Images/11.png",
+      "ImageURL": "https://raw.githubusercontent.com/WDS-Games-Admin/T9A-3e/refs/heads/pre-production-WDSv2/Images/11.png",
       "ImageURLBack": "https://raw.githubusercontent.com/WDS-Games-Admin/T9A-3e/refs/heads/pre-production-WDSv2/Images/FluBack.png",
       "IsRound": false,
       "ShowInitials": false,
@@ -194,7 +194,7 @@
       "Level": "12"
     },
     "UIConfig": {
-       "ImageURL": "https://raw.githubusercontent.com/WDS-Games-Admin/T9A-3e/refs/heads/pre-production-WDSv2/Images/12.png",
+      "ImageURL": "https://raw.githubusercontent.com/WDS-Games-Admin/T9A-3e/refs/heads/pre-production-WDSv2/Images/12.png",
       "ImageURLBack": "https://raw.githubusercontent.com/WDS-Games-Admin/T9A-3e/refs/heads/pre-production-WDSv2/Images/FluBack.png",
       "IsRound": false,
       "ShowInitials": false,
@@ -311,7 +311,7 @@
       "Width": 63.5,
       "Length": 88.0
     },
-    "Description": "<u>Pre-game Selections:</u> on the opponent’s Army List, mark the TWO most expensive Non-Scoring Rank-and-File units or Characters of Height 4-5 with Solitary.\n\n<u>End of Game Completion:</u> at least one of the marked units is removed as a casualty, Decimated, or Shaken.\n\n<u>Note</u>: If an Army List does not contain enough units that fulfil the requirements of a Secondary Objective, the relevant player first selects all units that fulfil the criteria and can then choose any units for the remaining choices."
+    "Description": "<u>Pre-game Selections:</u> on the opponent's Army List, mark the TWO most expensive units fulfilling either of:\n-   Rank-and-File unit without Scoring.\n-   Character with Solitary and Height 4-5.\n\n<u>End of Game Completion:</u> at least one of the marked units is removed as a casualty, Decimated, or Shaken.\n\n<u>Note</u>: If an Army List does not contain enough units that fulfil the requirements of a Secondary Objective, the relevant player first selects all units that fulfil the criteria and can then choose any units for the remaining choices."
   },
   {
     "Id": "assassinate/secondary objectives",
@@ -325,7 +325,7 @@
       "Width": 63.5,
       "Length": 88.0
     },
-    "Description": "<u>Pre-game Selections:</u> on the opponent’s Army List, mark TWO Characters. These must be: Characters who can be Deployed during Battle Setup. (Note: you cannot mark Hidden Characters.)\n\n<u>End of Game Completion:</u> at least one of the marked units is removed as a casualty, Decimated, or Shaken.\n\n<u>Note</u>: If an Army List does not contain enough units that fulfil the requirements of a Secondary Objective, the relevant player first selects all units that fulfil the criteria and can then choose any units for the remaining choices."
+    "Description": "<u>Pre-game Selections:</u> on the opponent's Army List, mark TWO Characters who can be Deployed during Battle Setup.\n(Note: you cannot mark Hidden Characters.)\n\n<u>End of Game Completion:</u> at least one of the marked units is removed as a casualty, Decimated, or Shaken.\n\n<u>Note</u>: If an ArmyList does not contain enough units that fulfil the requirements of a Secondary Objective, the relevant player first selects all units that fulfil the criteria and can then choose any units for the remaining choices."
   },
   {
     "Id": "capture their banners/secondary objectives",
@@ -342,9 +342,11 @@
     "Description": "<u>Pre-game Selections:</u> on the opponent’s Army List, mark ALL Scoring units and The Battle Standard Bearer. At least 3 units must be marked.\n\n<u>End of Game Completion:</u> three or more of the marked units are removed as a casualty, Decimated, or Shaken.\n\n<u>Note</u>: If an Army List does not contain enough units that fulfil the requirements of a Secondary Objective, the relevant player first selects all units that fulfil the criteria and can then choose any units for the remaining choices."
   },
   {
-    "Id": "conserve our numbers/secondary objectives",
-    "Name": "6 Conserve our Numbers",
+    "Id": "prove your worth/secondary objectives",
+    "Name": "Prove your Worth",
     "Type": "Card",
+    "Attributes": {},
+    "Description": "<u>Pre-game Selections:</u> select a single friendly RnF unit or character with Solitary.\n\n<u>End of Game Completion:</u> If a enemy unit that was scoring on the army list was removed as a casualty whilst Engaged in Combat with your selected unit or in the same phase after fleeing away from your selected unit.\n\n<u>Note</u>: If an Army List does not contain enough units that fulfil the requirements of a Secondary Objective, the relevant player first selects all units that fulfil the criteria and can then choose any units for the remaining choices.",
     "UIConfig": {
       "ImageURL": "https://raw.githubusercontent.com/WDS-Games-Admin/T9A-3e/refs/heads/main/Images/SP/Secondary Objectives/Sec_Obj_6_Conserve_our_Numbers.png",
       "ImageURLBack": "https://raw.githubusercontent.com/WDS-Games-Admin/T9A-3e/refs/heads/main/Images/SP/Secondary Objectives/Sec_Obj_back.png",
@@ -352,8 +354,7 @@
       "ShowInitials": false,
       "Width": 63.5,
       "Length": 88.0
-    },
-    "Description": "<u>Pre-game Selections:</u> on YOUR Army List, the opponent marks ALL Scoring units and the Battle Standard Bearer. At least 3 units must be marked.\n\n<u>End of Game Completion:</u> three or more of the marked units are NEITHER removed as a casualty, nor Decimated, nor Shaken.\n\n<u>Note</u>: If an Army List does not contain enough units that fulfil the requirements of a Secondary Objective, the relevant player first selects all units that fulfil the criteria and can then choose any units for the remaining choices."
+    }
   },
   {
     "Id": "living steel/alchemy",
@@ -366,7 +367,7 @@
       "Duration": "1 Turn",
       "Type": "Augment, Replicable"
     },
-    "Description": "The target's Standard Melee Attacks gains +1 to hit, +1 AP, and Magical Attacks.\n\nNo model can be affected by more than one instance of this spell simultaneously.",
+    "Description": "The target's Standard Melee Attacks gain +1 to hit, +1 AP, and Magical Attacks.\nNo model can be affected by more than one instance of this spell simultaneously.",
     "UIConfig": {
       "Color": "#F0D996"
     }
@@ -398,7 +399,7 @@
       "Duration": "Permanent",
       "Type": "Augment, Focused*"
     },
-    "Description": "* Can only target Characters. Cannot target model parts containing Mount or Construct.\n\nThe target gains one of the following Magic Items: Dragon's Brew, Potion of Healing, Potion of Power Preservation, or Potion of Swiftness.\nSee the Common Potions and Scrolls.\nThe target cannot gain an item that they already have unless it has already been activated.",
+    "Description": "*Can only target Characters. Cannot target model parts containing Mount or Construct.\n\nThe target gains one of the following Magic Items: Potion of Power Preservation, Potion of Healing, Dragon's Brew, or Potion of Swiftness.\nSee Common Potions and Scrolls.\nThe target cannot gain an item that they already have unless it has already been activated.",
     "UIConfig": {
       "Color": "#F0D996"
     }
@@ -414,7 +415,7 @@
       "Duration": "Instant",
       "Type": "Damage, Hex, Missile"
     },
-    "Description": "The target suffers 1 hit with Str 3, AP 10, Area Attack (1×5), Direct Hit (Str 6, Multiple Wounds (D3)), and Magical Attacks.",
+    "Description": "The target suffers 1 hit with Str 3, AP 10, Area Attack (1x5), Direct Hit (Str 6, Multiple Wounds (D3)), and Magical Attacks.",
     "UIConfig": {
       "Color": "#F0D996"
     }
@@ -446,7 +447,7 @@
       "Duration": "Instant",
       "Type": "Damage, Hex, Missile"
     },
-    "Description": "The target suffers 2D3+1 hits with AP 4, Flaming Attacks, Magical Attacks and Zeal (against Metal Armour). These hits Always wound on 4+.",
+    "Description": "The target suffers 2D3+1 hits with AP 4, Flaming Attacks, Magical Attacks, and Zeal (versus Metal Armour).\nThese hits always wound on 4+.",
     "UIConfig": {
       "Color": "#F0D996"
     }
@@ -499,10 +500,10 @@
     "Type": "Card",
     "Attributes": {
       "Level": "3",
-      "CastingValue": "8",
+      "CastingValue": "9",
       "Range": "18",
       "Duration": "1 Turn",
-      "Type": "Universal, "
+      "Type": "Universal"
     },
     "Description": "The target's Melee Attacks to wound rolls are modified by [α] and gain Magical Attacks.\n\n\tCosmos: [α]: +1\n\n\tChaos: [α]: -1",
     "UIConfig": {
@@ -520,7 +521,7 @@
       "Duration": "Instant",
       "Type": "Damage, Hex, Missile"
     },
-    "Description": "The target suffers 2D6 hits with Str 4, AP0, and Magical Attacks. Successful [α] against wounds caused by this spell must be rerolled.\n\n\tCosmos: [α]: Regeneration and Aegis Saves\n\n\tChaos: [α]: Armour Saves",
+    "Description": "The target suffers 2D6 hits with Str 4, AP 0, and Magical Attacks. Successful [α] against wounds caused by this spell must be re-rolled.\n\n\tCosmos: [α]: Regeneration and Aegis saves\n\n\tChaos: [α]: Armour Saves",
     "UIConfig": {
       "Color": "#87A6EB"
     }
@@ -536,7 +537,7 @@
       "Duration": "1 Turn",
       "Type": "Universal"
     },
-    "Description": "Melee Attacks [α] the target can never hit nor wound on better than 4.\n\n\tCosmos: [α]: allocated against\n\n\tChaos: [α]: allocated by",
+    "Description": "Melee Attacks [α] the target can never hit nor wound on better than 4+.\n\n\tCosmos: [α]: allocated against\n\n\tChaos: [α]: allocated by",
     "UIConfig": {
       "Color": "#87A6EB"
     }
@@ -552,7 +553,7 @@
       "Duration": "Instant",
       "Type": "Damage, Hex, Missile"
     },
-    "Description": "All hits are resolved with Str 6, AP 2, Lightning Attacks and Magical Attacks. The target suffers 3 hits. Before removing casualties, apply [α].\n\n\tCosmos: [α]: The target suffers 1 additional hit\n\n\tChaos: [α]: Select a new Unengaged enemy unit within 6″ of the target: it suffers 2 hits. Before removing casualties, select a 3rd Unengaged enemy unit within 6″ of the 2nd unit: it suffers 1 hit.",
+    "Description": "* Note that the Type restrictions only apply to the original target\n\nThe target suffers 3 hits. All those hits are resolved with Str 6, AP 2, Lightning Attacks and Magical Attacks. Before removing casualties, apply [α].\n\n\tCosmos: [α]: The target suffers 1 additional hit\n\n\tChaos: [α]: Select a new Unengaged enemy unit within 6\" of the target: it suffers 2 hits. Before removing casualties, select a 3rd Unengaged enemy unit within 6\" of the 2nd unit: it suffers 1 hit.",
     "UIConfig": {
       "Color": "#87A6EB"
     }
@@ -632,7 +633,7 @@
       "Duration": "1 Turn",
       "Type": "Augment"
     },
-    "Description": "The target's side gains a bonus to its Static Combat Score bonus equal to the Game Turn number.",
+    "Description": "The target's side gains a bonus to its Static Combat Score equal to the Game Round number.",
     "UIConfig": {
       "Color": "#78D1EB"
     }
@@ -664,7 +665,7 @@
       "Duration": "Instant",
       "Type": "Augment, Replicable"
     },
-    "Description": "* Alternatively, the Range can be set to 6\" and be measured from a Field, Forest, Hill, Impassable Terrain, or Water Terrain Feature.\n\nChoose one of the following effects for the target:\n\n• One Health Pool in the target Recovers 1 HP.\n\n• A Rank-and-File part of the target Raises 2 HP.\nThe Rank-and-File Health Pool cannot start the game as a 'Single model' unit.\n\nEach Health Pool can only be chosen once per Magic Phase.",
+    "Description": "* Alternatively, the Range can be set to 6\" and be measured from a Forest, Hill, Water, Impassable Terrain, or Field Terrain Feature.\n\nChoose one of the following effects for the target:\n-   One Health Pool in the target Recovers 1 HP.\n-   The target's Rank-and-File Health Pool (if it has one) Raises 2 HP.\nThe Rank-and-File Health Pool cannot have a 'Single model' unit limitation.\nEach Health Pool can only be chosen once per Magic Phase.",
     "UIConfig": {
       "Color": "#ADD49C"
     }
@@ -696,7 +697,7 @@
       "Duration": "1 Turn",
       "Type": "Hex"
     },
-    "Description": "* Alternatively, the Range can be set to 6\" and be measured from a Water Terrain Feature.\n\nAll units within 12\" of the target when the spell is cast suffer a −2 modifier to their Casting Rolls except spells with Augment and a −1 to hit with Shooting Attacks.",
+    "Description": "* Alternatively, the Range can be set to 6\" and be measured from a Water Terrain Feature.\n\nAll enemy units within 12\" of the target suffer a -1 to hit with Shooting Attacks and a -2 modifier to Casting Rolls.\nCasting Rolls that target friendly units, from the perspective of their Caster are unaffected.\nThe affected units are determined when the spell is cast.",
     "UIConfig": {
       "Color": "#ADD49C"
     }
@@ -706,13 +707,13 @@
     "Name": "Stone Skin",
     "Type": "Card",
     "Attributes": {
-      "Level": "4",
+      "Level": "5",
       "CastingValue": "10",
       "Range": "18\"*",
       "Duration": "1 Turn",
       "Type": "Augment"
     },
-    "Description": "* Alternatively, the Range can be set to 6\" and be measured from an Impassable Terrain.\n\nThe target gains +1 Res.\nIn addition, Melee Attacks allocated towards it never wound on better than 4+.",
+    "Description": "* Alternatively, the Range can be set to 6\" and be measured from an Impassable Terrain Feature.\n\nThe target gains +1 Res.\nIn addition, Melee Attacks allocated against it never wound on better than 4+.",
     "UIConfig": {
       "Color": "#ADD49C"
     }
@@ -722,10 +723,11 @@
     "Name": "Shield of Thorns",
     "Type": "Card",
     "Attributes": {
-      "Level": "5",
-      "CastingValue": "9",
+      "Level": "4",
+      "CastingValue": "8",
       "Range": "18\"*",
-      "Duration": "1 Turn"
+      "Duration": "1 Turn",
+      "Type": "Augment"
     },
     "Description": "* Alternatively, the Range can be set to 6\" and be measured from a Field.\n\nThe target gains Parry.\nFor each Standard Melee Attack allocated against the model that rolls a '6' to hit, the attacking model's Health Pool suffers one hit at the same Agility Step, with Str 5, AP 2, and Unmodifiable.",
     "UIConfig": {
@@ -791,7 +793,7 @@
       "Duration": "1 Turn",
       "Type": "Augment"
     },
-    "Description": "The target gains Distracting (1)",
+    "Description": "The target gains Distracting.",
     "UIConfig": {
       "Color": "#94619C"
     }
@@ -839,7 +841,7 @@
       "Duration": "Instant",
       "Type": "Damage, Hex, Missile"
     },
-    "Description": "The target suffer 2D3+1 hits with Str 9, AP 10, Magical Attacks and Psychic Attacks.",
+    "Description": "The target suffers 2D3+1 hits with Str 9, AP 10, Magical Attacks and Psychic Attacks.",
     "UIConfig": {
       "Color": "#94619C"
     }
@@ -851,11 +853,11 @@
     "Attributes": {
       "Level": "1",
       "CastingValue": "8",
-      "Range": "12",
+      "Range": "18",
       "Duration": "Instant",
       "Type": "Hex, Replicable"
     },
-    "Description": "The target suffers a hit with Area Attack (3x2), Str 5, AP 2, and Magical Attacks.",
+    "Description": "The target suffers D6 (The Sacrifice: Maximised) hits with Str 5, AP 2, and Magical Attacks.",
     "UIConfig": {
       "Color": "#E35CCE"
     }
@@ -865,11 +867,11 @@
     "Name": "The Sacrifice",
     "Type": "Card",
     "Attributes": {},
-    "Description": "Before casting any Occultism spell, the Caster may select a friendly unit within 18\": this unit loses a number of Health Points equal to 9 − its unmodified Discipline, to a minimum of 1.\nNo Health Pool can be chosen more than once per Magic Phase.\nIf The Sacrifice was performed, the Range of the spell is increased by +6\".",
+    "Description": "Before casting any Occultism spell, the Caster may select a Health Pool in a friendly unit within 18\": this Health Pool loses a number of Health Points equal to 10 − the Discipline in its profile, to a minimum of 1. No Health Pool can be selected more than once per Magic Phase. If The Sacrifice was performed, the spell has an additional effect, as indicated in its Effect (marked 'The Sacrifice').",
     "UIConfig": {
       "Color": "#E35CCE"
     }
-  },    
+  },
   {
     "Id": "blood curse/occultism",
     "Name": "Blood Curse",
@@ -877,11 +879,11 @@
     "Attributes": {
       "Level": "2",
       "CastingValue": "6",
-      "Range": "18",
+      "Range": "24",
       "Duration": "Permanent",
       "Type": "Hex"
     },
-    "Description": "The target suffers -1 Off and -1 Def.",
+    "Description": "The target suffers −1 Def and −1 Off.\n(The Sacrifice: Moreover, the Caster's* model gains +1 Def and +1 Off.)\n*Unless cast by a Wizard Conclave.",
     "UIConfig": {
       "Color": "#E35CCE"
     }
@@ -893,11 +895,11 @@
     "Attributes": {
       "Level": "3",
       "CastingValue": "8",
-      "Range": "12",
+      "Range": "18",
       "Duration": "1 Turn",
       "Type": "Augment"
     },
-    "Description": "The target gains Aegis (6+) and Aegis (+1, max. 3+).",
+    "Description": "The target gains Aegis (6+) and Aegis (+1, max. 3+).\n(The Sacrifice: A different friendly unit on which The Sacrifice was performed gains Aegis (6+) and Aegis (+1, max. 3+).)",
     "UIConfig": {
       "Color": "#E35CCE"
     }
@@ -908,12 +910,12 @@
     "Type": "Card",
     "Attributes": {
       "Level": "4",
-      "CastingValue": "9",
+      "CastingValue": "8",
       "Range": "12",
       "Duration": "Instant",
-      "Type": "Aura *, Universal"
+      "Type": "Aura*, Universal"
     },
-    "Description": "* The Caster's unit is not targeted.\n\nThe target suffers 3 hits with Str 5, AP 2, and Magical Attacks.\nIf this spell causes at least one HP loss, the Caster of the spell Recovers 1 HP.",
+    "Description": "* The Caster's unit is not targeted.\n\nThe target suffers 3 hits with Str 5, AP 2, and Magical Attacks.\n(The Sacrifice: Moreover, if this spell causes at least one HP loss on an enemy unit, the Caster recovers 1 HP.)",
     "UIConfig": {
       "Color": "#E35CCE"
     }
@@ -925,11 +927,11 @@
     "Attributes": {
       "Level": "5",
       "CastingValue": "10",
-      "Range": "12",
+      "Range": "18",
       "Duration": "1 Turn",
-      "Type": "Augment"
+      "Type": "Augment, Incarnation"
     },
-    "Description": "In each Round of Combat, one model in the target unit gains a 'Majesty' model part, with Duration: Round of Combat.\nSelect the affected model immediately before the “Majesty” model part allocates its attacks.\nThe 'Majesty' model part has the following Offensive Profile:\n\nMajesty: Att 6, Off 9, Str 5, AP 2, Agi 8.",
+    "Description": "The targeted Health Pool gains an Incarnation: Majesty.\nMajesty: Att 6, Off 9, Str 5, AP 2, Agi 8.\nAt the beginning of a friendly Magic Phase, the Caster may perform The Sacrifice on at most one unit affected by this spell: if so, extend that spell's Duration by One Turn.",
     "UIConfig": {
       "Color": "#E35CCE"
     }
@@ -945,7 +947,7 @@
       "Duration": "Instant",
       "Type": "Damage, Hex"
     },
-    "Description": "The target suffers 8 hits with Str 5, AP 2, and Magical Attacks.",
+    "Description": "The target suffers 8 hits with Str 5, AP 2, and Magical Attacks.\n(The Sacrifice: Range 18\")",
     "UIConfig": {
       "Color": "#E35CCE"
     }
@@ -977,7 +979,7 @@
       "Duration": "1 Turn",
       "Type": "Augment"
     },
-    "Description": "The target gains +1 to wound, Flaming Attacks (Melee & Shooting) and Magical Attacks (Melee & Shooting).",
+    "Description": "The target gains +1 to wound, Magical Attacks (Melee & Shooting) and Flaming Attacks (Melee & Shooting).",
     "UIConfig": {
       "Color": "#C75252"
     }
@@ -988,12 +990,12 @@
     "Type": "Card",
     "Attributes": {
       "Level": "3",
-      "CastingValue": "9",
+      "CastingValue": "10",
       "Range": "18",
       "Duration": "1 Turn",
-      "Type": "Augment"
+      "Type": "Augment, Incarnation"
     },
-    "Description": "Choose a single model part in the target unit when casting the spell. This model part gains Breath Attack (Str 4,  AP 0, Flaming Attacks and Magical Attacks) and Grind Attack (2D6, Str 4, AP 0, Flaming Attacks, Magical Attacks and Unmodifiable).",
+    "Description": "The targeted Health Pool gains an Incarnation: Dragon's Roar. Agi 4, with\nBreath Attack (Str 4, AP 0, Flaming Attacks and Magical Attacks), and\nGrind Attack (2D6, Str 4, AP 0, Flaming Attacks, Magical Attacks, and Unmodifiable).",
     "UIConfig": {
       "Color": "#C75252"
     }
@@ -1025,7 +1027,7 @@
       "Duration": "1 Turn",
       "Type": "Augment"
     },
-    "Description": "Standard Melee Attacks from Rank-and-File models in the target are always Str 4 and AP 0, and gain Automatic Hits, Fight in Extra Rank, Flaming Attacks, and Magical Attacks.",
+    "Description": "Standard Melee Attacks from Rank-and-File models in the target are always Str 4 and AP 0, and gain Flaming Attacks, Magical Attacks, Automatic Hits, and Fight in Extra Rank.",
     "UIConfig": {
       "Color": "#C75252"
     }
@@ -1041,7 +1043,7 @@
       "Duration": "Instant",
       "Type": "Damage, Hex, Missile"
     },
-    "Description": "The target suffers 1 hit with Str 3, AP 0, Area Attack (5×5), Direct Hit (Str 6, AP2, Multiple Wounds (2)), Flaming Attacks, and Magical Attacks.",
+    "Description": "The target suffers 1 hit with Str 3, AP 0, Area Attack (5x5), Direct Hit (Str 6, AP 2, Multiple Wounds (2)), Flaming Attacks, and Magical Attacks.",
     "UIConfig": {
       "Color": "#C75252"
     }
@@ -1057,7 +1059,7 @@
       "Duration": "1 Turn",
       "Type": "Damage, Hex, Missile, Replicable"
     },
-    "Description": "Immediately when the spell is cast, the target suffers 5D6 hits with AP 0 and Magical Attacks, and that always wound on 6+.\nIn addition, it suffers -1 to hit with Shooting Attacks.",
+    "Description": "Immediately when the spell is cast, the target suffers 5D6 hits that always wound on 6+, with AP 0 and Magical Attacks.\nIn addition, it suffers -1 to hit with Shooting Attacks.",
     "UIConfig": {
       "Color": "#966645"
     }
@@ -1073,7 +1075,7 @@
       "Duration": "1 Turn",
       "Type": "Universal"
     },
-    "Description": "The target gains Fearless, Frenzy, Fury and Unruly.",
+    "Description": "The target gains Fury, Fearless, Unruly, and Frenzy.",
     "UIConfig": {
       "Color": "#966645"
     }
@@ -1118,10 +1120,10 @@
       "Level": "5",
       "CastingValue": "10",
       "Range": "24",
-      "Duration": "Permanent*",
-      "Type": "Augment"
+      "Duration": "Permanent",
+      "Type": "Augment, Incarnation"
     },
-    "Description": "* This spell only ever affects the marked Health Pool.\n\nMark a Health Pool in the target. In each Round of Combat one model in the marked Health Pool gains a Guardian Model Part with the Duration: Round of Combat. Select which model immediately before the Wild Guardian allocates its attacks. A unit can never have more than one Wild Guardian Model Part.\nThe Guardian model part has:\n\nGuardian: Att 4, Off 3, Str 6, AP 3, Agi 3.",
+    "Description": "The targeted Health Pool gains an Incarnation: Wild Guardian.\nWild Guardian: Att 4, Off 3, Str 6, AP 3, Agi 3..",
     "UIConfig": {
       "Color": "#966645"
     }
@@ -1134,9 +1136,9 @@
       "Level": "6",
       "CastingValue": "11",
       "Duration": "Instant",
-      "Type": "Ground *"
+      "Type": "Ground*"
     },
-    "Description": "* Battlefield Edge.\n\nSummon a Totemic Beast and immediately place it on the Battlefield using Ambush (Target Point).",
+    "Description": "* Battlefield Edge\n\nSummon a Totemic Beast (see profile below), and immediately place it on the Battlefield using Ambush (Target Point).",
     "UIConfig": {
       "Color": "#966645"
     }
@@ -1146,7 +1148,7 @@
     "Name": "Divine Intervention",
     "Type": "Card",
     "Attributes": {},
-    "Description": "During casting of a Thaumaturgy spell 'Spell Effect' (5.A Casting Spells - 6), first roll a D6 and apply the corresponding effect (if any) either 1D6 or 2D6:\n\n • '5' or '6': apply the 'Blessing' effect (marked with a '*').\n\n • '1': apply the 'Admonition' effect (marked with a '×').",
+    "Description": "Upon resolving the effects of a Thaumaturgy spell (when resolving the spell's effect (step 6 of the Casting Spells sequence)), first roll a D6 and apply the corresponding effect (if any):\n-   5 or 6: apply the 'Blessing' effect (marked with a '✠').\n-   1: apply the 'Admonition' effect (marked with a '×').",
     "UIConfig": {
       "Color": "#57996F"
     }
@@ -1162,7 +1164,7 @@
       "Duration": "Instant",
       "Type": "Damage, Hex, Missile, Replicable"
     },
-    "Description": "All hits are Str 5, AP 2, and Magical Attacks. Target suffers D6 +1 hits.\n\n* : select an additional different target to suffer D3+1 hits, following the same targeting restrictions.\n\nx : select a different target to suffer D3+1 hits, following the same targeting restrictions.",
+    "Description": "The target suffers D6+1 hits. All hits have Str 5, AP 2, and Magical Attacks.\n-   ✠: Select an extra target, following the same targeting restrictions: that extra target suffers D3+1 hits.\n-   ×: Select a different target, following the same targeting restrictions. That target suffers D3+1 hits.",
     "UIConfig": {
       "Color": "#57996F"
     }
@@ -1178,7 +1180,7 @@
       "Duration": "1 Turn",
       "Type": "Augment"
     },
-    "Description": "The target adds +1 to the Combat Score of its side, and gains +1 Dis.\n\n✠ : the target gains Courageous.\n\nx : the target's Charge, Flee, and Pursue rolls are Minimised.",
+    "Description": "The target adds +1 to the Combat Score of its side, and gains +1 Dis.\n-   ✠: The target gains Courageous.\n-   ×: The target's Charge Range, Flee Distance, and Pursue Distance rolls are Minimised.",
     "UIConfig": {
       "Color": "#57996F"
     }
@@ -1194,7 +1196,7 @@
       "Duration": "1 Turn",
       "Type": "Hex"
     },
-    "Description": "The target suffers -2 Def, and -2 Agi to a minimum of 1.\n\n✠ : the target suffers -2 Off.\n\nx : the target does not suffer -2 Def (i.e. it only suffers -2 Agi)",
+    "Description": "The target suffers -2 Def, and -2 Agi (Agi to a minimum of 1).\n-   ✠: The target suffers -2 Off.\n-   ×: The target does not suffer −2 Def (i.e. it only suffers -2 Agi).",
     "UIConfig": {
       "Color": "#57996F"
     }
@@ -1210,7 +1212,7 @@
       "Duration": "1 Turn",
       "Type": "Hex"
     },
-    "Description": "The target suffers -1 to wound with its Melee Attacks.\n\n✠ : the target suffers -1 AP.\n\nx : the target gains +1 AP",
+    "Description": "The target suffers -1 to wound with its Melee Attacks.\n-   ✠: The target suffers -1 AP.\n-   ×: The target gains +1 AP.",
     "UIConfig": {
       "Color": "#57996F"
     }
@@ -1226,7 +1228,7 @@
       "Duration": "Permanent",
       "Type": "Ground"
     },
-    "Description": "Place a marker on the target point. Do not roll for Divine Intervention when resolving the effects of this spell. You must roll for Divine Intervention at the start of each subsequent Magic Phase:\n\n✠ : each unit with in 2D6″ of the centre of the marker suffers 2D6 hits with Str 5, AP 2, and Magical Attacks. Then remove the marker.\n\nx : your opponent may move the marker up to 3″ in any direction.",
+    "Description": "Place a marker on the target point. Do not roll for Divine Intervention when resolving the effects of this spell.\nYou must roll for Divine Intervention at the start of each subsequent Magic Phase:\n-   ✠: Each unit within 2D6\" of the centre of the marker suffers 2D6 hits with Str 5, AP 2, and Magical Attacks.\nThen remove the marker.\n-   ×: Your opponent may move the marker up to 3\" in any direction.",
     "UIConfig": {
       "Color": "#57996F"
     }
@@ -1242,7 +1244,7 @@
       "Duration": "Instant",
       "Type": "Damage, Hex"
     },
-    "Description": "The target suffers D3+1 hits. All other units within 3\" of the target suffer 1 hit. All hits are resolved with Str 9, AP 4, Flaming Attacks and Magical Attacks.\n\n✠ : increase the number of hits each unit suffers by 1.\n\nx : decrease the number of hits each unit suffers by 1.",
+    "Description": "The target suffers D3+1 hits. All other units within 3\" of the target suffer 1 hit.\nAll hits are resolved with Str 9, AP 4, Magical Attacks and Flaming Attacks.\n-   ✠: Increase the number of hits each unit suffers by 1.\n-   ×: Decrease the number of hits each unit suffers by 1.",
     "UIConfig": {
       "Color": "#57996F"
     }
@@ -1258,7 +1260,7 @@
       "Duration": "1 Turn",
       "Type": "Hex, Replicable"
     },
-    "Description": "Each Range Attack made by the target that fails its to-hit roll is instead allocated towards the attacking model’s Health Pool with Automatic Hits.\nEach Standard Melee Attack made by the target that results in a to-hit roll of ‘1’ to hit, is instead allocated back at allocated towards the attacking model’s Health Pool with Automatic Hits.",
+    "Description": "Each Range Attack made by the target that fails its to-hit roll is instead allocated versus the attacking model's Health Pool with Automatic Hits.\nEach Standard Melee Attack made by the target that results in a to-hit roll of 1 to hit, is instead allocated versus the attacking model's Health Pool with Automatic Hits.",
     "UIConfig": {
       "Color": "#878CA6"
     }
@@ -1272,9 +1274,9 @@
       "CastingValue": "5",
       "Range": "24",
       "Duration": "1 Turn",
-      "Type": "Augment *"
+      "Type": "Augment*"
     },
-    "Description": "* Can only target units of Height 0-3.\n\nThe next two hits the target would suffer are ignored.\nIf the target is hit by several simultaneous hits, the owner of the unit chooses which hits to ignore. (Hits that are multiplied into several hits (e.g. due to Fury or Area Attack) are ignored after multiplication.)",
+    "Description": "* Can only target units of Height 0-3.\n\nThe next three hits the target would suffer are ignored.\nIf the target is hit by several simultaneous hits, the owner of the unit chooses which hits to ignore. Hits that are multiplied into several hits (e.g. due to Fury or Area Attack) are ignored only after multiplication.",
     "UIConfig": {
       "Color": "#878CA6"
     }
@@ -1303,7 +1305,7 @@
       "Level": "4",
       "CastingValue": "8",
       "Range": "18",
-      "Duration": "Instant",
+      "Duration": "1 Turn",
       "Type": "Augment"
     },
     "Description": "The target gains Hard Target (1).\nIn addition, it may immediately perform a Magical Move (6 Mob).",
@@ -1317,7 +1319,7 @@
     "Type": "Card",
     "Attributes": {
       "Level": "5",
-      "CastingValue": "11",
+      "CastingValue": "8",
       "Range": "24",
       "Duration": "1 Turn",
       "Type": "Hex"
@@ -1333,7 +1335,7 @@
     "Type": "Card",
     "Attributes": {
       "Level": "6",
-      "CastingValue": "11",
+      "CastingValue": "10",
       "Range": "24",
       "Duration": "1 Turn",
       "Type": "Hex"
@@ -1354,14 +1356,14 @@
       "Duration": "Instant",
       "Type": "Augment, Replicable"
     },
-    "Description": "Choose one of the following effects, for each target:\n\n• The Rank-and-File part of the target Raises HP equal to its Rsr value.\n\n• One model in the target Recovers HP equal to its Rsr value.\n\nThe following models cannot Recover more than 2 HP from this sell each Magic Phase:\n\n• Height 4-5 models with Solitary.\n\n• Characters and models with WarPlatform.",
+    "Description": "Choose either effect, for each target:\n• The target's Rank-and-File Health Pool Raises a number of HP equal to its Rea value.\n• One model in the target Recovers a number of HP equal to its Rea value.\nThese models can max Recover 2 HP from this spell each Magic Phase:\n• Height 4-5 models with Solitary.\n• Characters and models with War10000 Platform.",
     "UIConfig": {
       "Color": "#D9D9CE"
     }
   },
   {
-    "Id": "astral union/hereditary spells",
-    "Name": "Astral Union",
+    "Id": "life finds a way/hereditary spells",
+    "Name": "Life Finds a Way",
     "Type": "Card",
     "Attributes": {
       "Level": "H",
@@ -1385,7 +1387,7 @@
       "Duration": "Instant",
       "Type": "Caster"
     },
-    "Description": "Add 2 Blessing Tokens to your pool.",
+    "Description": "Add two Blessing Tokens to your pool.",
     "UIConfig": {
       "Color": "#D9D9CE"
     }
@@ -1449,7 +1451,7 @@
       "Duration": "1 Turn",
       "Type": "Hex"
     },
-    "Description": "The target gains an Incendiary Marker, and suffers -1 Def and -1 Off.\nIn addition, for as long as the target contains an Incendiary Marker it suffersan additional -1 Def and -1 Off.",
+    "Description": "The target gains an Incendiary Marker, and suffers -1 Def and -1 Off.\nIn addition, for as long as the target contains an Incendiary Marker it suffers an additional-1 Def and -1 Off.",
     "UIConfig": {
       "Color": "#D9D9CE"
     }
@@ -1471,17 +1473,17 @@
     }
   },
   {
-    "Id": "duty is eternal/hereditary spells",
-    "Name": "Duty is Eternal",
+    "Id": "scouring sands/hereditary spells",
+    "Name": "Scouring Sands",
     "Type": "Card",
     "Attributes": {
       "Level": "H",
-      "CastingValue": "8",
-      "Range": "12",
+      "CastingValue": "6",
+      "Range": "18",
       "Duration": "1 Turn",
       "Type": "Augment"
     },
-    "Description": "The target gains +1 Res.",
+    "Description": "The target gains Hard Target (1).\nIn addition, it gains an Incarnation: Sandstorm, which has Agi 10 and Grind Attack (2D6, Str 2, AP 1, Unmodifiable).",
     "UIConfig": {
       "Color": "#D9D9CE"
     }
@@ -1497,7 +1499,7 @@
       "Duration": "1 Turn",
       "Type": "Augment"
     },
-    "Description": "The target gains Fearless.\nIn addition, it may immediately perform a Magical Move (5 Mob).\nThis spell may target units in Ambush. If so, the target unit immediately enters the Battlefied following normal Ambush rules, instead of performing a Magical Move.",
+    "Description": "The target gains Fearless, and it may immediately perform a Magical Move (5\" Mob).\nIf targeting a unit in Ambush, instead the target unit (as well as any Attachable Model in Ambush that are joined to it) immediately enters the Battlefield following normal Ambush rules and gains Fearless.\n\n* =4pt*The spell may target a friendly unit in Ambush.",
     "UIConfig": {
       "Color": "#D9D9CE"
     }
@@ -1512,7 +1514,7 @@
       "Duration": "1 Turn",
       "Type": "Caster"
     },
-    "Description": "The target  gains 2 Protection Tokens which are removed when the spell ends. When a friendly unit within 18\" of the target suffers a wound, after Armour Saves have been taken, but before any Special Saves are taken, the target may discard a Protection Token and ignore the wound applying the following rules:\n\n• Rank-and-File models of Height 1 ignore up to 2 wounds per token (provided they are suffered simultaneously).\n\n• Characters, and models of Height 4 or 5, can each only ignore a single wound per Phase.\n\n• Wounds from attacks with Multiple Wounds are not ignored, they inflict one less wound instead.",
+    "Description": "The target gains two Protection Tokens with Duration: One Turn. Whenever a friendly Health Pool within 18\" suffers an unsaved wound, before special saves, the Caster may discard one Protection Token to prevent:\n• Two HP losses for Rank-and-File models with Height 1.\n• One HP loss otherwise.\nA given Health Pool cannot benefit more than twice from this effect during each phase.\nCharacters and models with Height 4-5 can only benefit once per phase.",
     "UIConfig": {
       "Color": "#D9D9CE"
     }
@@ -1528,7 +1530,7 @@
       "Duration": "1 Turn",
       "Type": "Augment"
     },
-    "Description": "Place a Forest * underneath the target until the last model in the unit is removed as a casualty. This Forest always extends up to the edges of the target's Unit Boundary (even if the unit moves or changes formation). Whenever the target is within 3″ of another Forest or an another unit entirely with Sylvan Spirit, it must reroll to-hit and to-wound rolls of ‘1’ with its Melee Attacks.\n\n* You may place a marker next to the unit instead",
+    "Description": "Place a Forest* underneath the target until the last model in the unit is removed as a casualty. This Forest always extends up to the edges of the target's Unit Boundary (even if the unit moves or changes formation). Whenever the target is within 3\" of another Forest or another unit entirely with Sylvan Spirit, it must re-roll to-hit and to-wound rolls of 1 with its Melee Attacks.\n* You may place a marker next to the unit instead\n\n* Note: the target gains Soft Cover and activates the effects of Elven Cloak and Forest Dweller, if it has it. Enemy units in contact are considered in contact with a Forest (ie. they suffer from Disruptive and may need to take Dangerous Terrain Tests).",
     "UIConfig": {
       "Color": "#D9D9CE"
     }
@@ -1602,12 +1604,12 @@
     "Type": "Card",
     "Attributes": {
       "Level": "H",
-      "CastingValue": "6",
+      "CastingValue": "5",
       "Range": "24",
       "Duration": "Instant",
       "Type": "Damage, Hex, Missile, Replicable"
     },
-    "Description": "The target suffers 1 hit with Str 2, AP 2, Area Attack (1x5), Direct Hit (Str 4, AP 3, Multiple Wounds (2)), and Magical Attacks. The hits from Spear of Infinity gain +1 Str for each spell successfully cast before this spell in this Magic Phase (including other instances of Spear of Infinity).",
+    "Description": "The target suffers one hit with Str 2, AP 0, Area Attack (1x5), Magical Attacks, and Direct Hit (Str 4, AP 1, Multiple Wounds (2)).\nThe hits from Spear of Infinity gain +1 Str and +1 AP for each successful Casting Roll (regardless whether dispelled or not) before this spell during the current Magic Phase.",
     "UIConfig": {
       "Color": "#D9D9CE"
     }
@@ -1623,7 +1625,7 @@
       "Duration": "1 Turn",
       "Type": "Augment"
     },
-    "Description": "Target gains <u><link=\"rulebook-lightning_attacks\">Lightning Attacks</link></u> and +1 AP against <i>Metal Armour</i>.",
+    "Description": "Target gains +1 AP and Fury.",
     "UIConfig": {
       "Color": "#D9D9CE"
     }
@@ -2131,7 +2133,7 @@
       "Level": "",
       "Duration": "Instant"
     },
-    "Description": "The bearer's model Recovers 1 HP.\n\nNote: Height 1-4 only."
+    "Description": "May be activated at the start of any phase, or during 'Combat Choices' (step 2.C of the Round of Combat sequence): the bearer's model Recovers 1 HP."
   },
   {
     "Id": "potion of power preservation/potions & scrolls",
@@ -2141,7 +2143,7 @@
       "Level": "",
       "Duration": "Instant"
     },
-    "Description": "May be used immediately when a Casting Rollor Dispel Roll fails, due to not rolling high enough: do not discard the Magic Dice used in this unsuccessful attempt."
+    "Description": "May be activated immediately when any friendly Casting Roll or Dispelling Roll fails, due to not rolling high enough: do not discard the Magic Dice used in this unsuccessful attempt."
   },
   {
     "Id": "potion of swiftness/potions & scrolls",
@@ -2151,7 +2153,7 @@
       "Level": "",
       "Duration": "Round of Combat"
     },
-    "Description": "+3 Agi"
+    "Description": "May be activated during 'Combat Choices' (step 2.C of the Round of Combat sequence): the bearer gains +3 Agi."
   },
   {
     "Id": "dragon's brew/potions & scrolls",
@@ -2159,9 +2161,9 @@
     "Type": "Card",
     "Attributes": {
       "Level": "",
-      "Duration": "End of Turn"
+      "Duration": "End of Phase"
     },
-    "Description": "Breath Attack (Str 4, AP 1, Flaming Attacks, Stand and Shoot)."
+    "Description": "May be activated when successfully charged, at the start of any phase or during 'Combat Choices' (step 2.C of the Round of Combat sequence): Breath Attack (Str 4, AP 1, Flaming Attacks, Magical Attacks, and Stand and Shoot)."
   },
   {
     "Id": "binding scroll/potions & scrolls",
@@ -2169,9 +2171,19 @@
     "Type": "Card",
     "Attributes": {
       "Level": "",
-      "Duration": "One Phase"
+      "Duration": "End of Phase – Lingering"
     },
-    "Description": "One use only. Duration: One Phase\nCan be activated during the opponent’s 'Siphon the Veil' (Magic Phase, step 2).\nWhen activated, choose a Caster and select one of their spells (Bound or Learned): the chosen Caster cannot voluntarily cast the selected instance of this spell, e.g. if a caster has the same spell more than one time, only a single instance cannot be cast, and this has no effect on Magical Mishap."
+    "Description": "May be activated during the opponent's 'Siphon the Veil' (step 2 of the Magic Phase): select a Caster and select one of their spells (Bound or Learned): the chosen Caster cannot voluntarily cast the selected instance of this spell.\nE.g. if a caster has the same spell more than one time, only a single instance cannot be cast, and this has no effect on Magical Mishap."
+  },
+  {
+    "Id": "scroll of shapeshifting/potions & scrolls",
+    "Name": "Scroll of Shapeshifting",
+    "Type": "Card",
+    "Attributes": {
+      "Level": "",
+      "Duration": "One Turn"
+    },
+    "Description": "May be activated at the start of any phase, or during 'Combat Choices' (step 2.C of the Round of Combat sequence): set the bearer's Att to 4, Str to 5, and AP to 3; the bearer gains Regeneration (4+) and Innate Weapons.\nWhile this effect is active, the model part can only use Innate Weapons.\n\nNote: Wizards only, Height 1-3 only."
   },
   {
     "Id": "scroll of draining/potions & scrolls",
@@ -2181,7 +2193,7 @@
       "Level": "",
       "Duration": "Instant"
     },
-    "Description": "May be activated in the opponent's Magic Phase, immediately after Excess Magic: the opponent immediately discards 1 Magic Dice."
+    "Description": "May be activated immediately after seeing the result of a Dispelling Roll ('Dispelling Roll' (step 5 of the Casting Spells sequence)): add one free Magic Dice to this Dispelling Roll."
   },
   {
     "Id": "scroll of power/potions & scrolls",
@@ -2191,17 +2203,17 @@
       "Level": "",
       "Duration": "Instant"
     },
-    "Description": "Wizards only.\n\nMay be activated immediately after a Casting Roll: the bearer may add one additional free Magic Dice to this Casting Roll. (The limit of 5 Magic Dice still applies)."
+    "Description": "May be activated immediately after seeing the result of a Casting Roll ('Casting Roll' (step 3 of the Casting Spells sequence)) of a Learned Spell by the bearer: add one free Magic Dice to this Casting Roll.\nThe limit of five Magic Dice still applies.\nNote: The usage of Scroll of Power can change a Casting Roll to a Miscast.\n\nNote: Wizards only."
   },
   {
-    "Id": "scroll of the free mind/potions & scrolls",
-    "Name": "Scroll of the Free Mind",
+    "Id": "scroll of a flexible mind/potions & scrolls",
+    "Name": "Scroll of a Flexible Mind",
     "Type": "Card",
     "Attributes": {
       "Level": "",
-      "Duration": "Permanent"
+      "Duration": "End of Phase"
     },
-    "Description": "Wizard Apprentice, Wizard Adept or Wizard Master only.\n\nWhen activated the bearer selects a Path from among the Paths they can select during List Creation.\nThey then replace all Learned Spells with spells from the selected Path, replacing the first with the #1, spell the second with the #2 spell and so on, until they have replaced all their Learned Spells.\nSpells granted by other sources than Wizard Apprentice, Wizard Adept or Wizard Master are unaffected,and this does not change the bearer’s Path Selection.\n\nNote: This means a single Wizard can gain the same spell twice, yet still not cast the same spell multiple times.\n\nExample: a Vampire Wizard Adept with Gates of the Netherworld that selected #1, and #3 from Occultism and swapped to Arise! during List Creation selects Evocation with Scroll of the Free Mind, now knows Whispers of the Veil twice. Danse Macabre, and Arise!."
+    "Description": "May be activated before 'Draw Flux Card' (step 1 of the Magic Phase): the bearer replaces all Learned Spells granted by its Wizard level with those it would know if it had chosen another Path of Magic available to it during 'Build an Army' (step 1.B of Battle Preparations). This does not change its chosen Path of Magic.\n\nNote: Wizard Apprentice, Wizard Adept or Wizard Master only."
   },
   {
     "Id": "spell scroll/potions & scrolls",
@@ -2209,9 +2221,9 @@
     "Type": "Card",
     "Attributes": {
       "Level": "",
-      "Duration": "One Phase"
+      "Duration": "End of Phase"
     },
-    "Description": "Wizards only.\n\nMay be activated at any time during your Magic Phase.\n\nThe bearer knows the spell indicated in brackets (X) in addition to its other spells, unless the bearer already knew it."
+    "Description": "May be activated at any time during friendly Magic Phase: the bearer knows the spell indicated in brackets in addition to its other spells, unless they already know it.\n\nNote: Wizards only."
   },
   {
     "Id": "mesmerising plumage/dl - morphlings",
@@ -2548,7 +2560,7 @@
     "Attributes": {
       "Duration": "Permanent",
       "Type": "Army Specific Rule"
-    },	
+    },
     "Description": "During Pre-game Selections, a Dwarven Holds army marks units on the opponent's Army List with Grudge Markers (note that Characters can be marked, too).\nThe number of Grudge Markers placed is equal to the number of instances of <u>Ancient Grudge</u> on units in your Army List.\nAll models with <i>Dwarf</i> in your army gain <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred (towards units with a Grudge Marker)</link></u>)."
   },
   {
@@ -2558,7 +2570,7 @@
     "Attributes": {
       "Duration": "Permanent",
       "Type": "Model Rule"
-    },	
+    },
     "Description": "At the beginning of each friendly Melee Phase, select an enemy unit (as appearing on the Army List). The selected unit becomes marked for the purpose of <u><link=\"dh-ancient_grudge\">Ancient Grudge</link></u>.\nAll models with <i>Dwarf</i> in your army gain <u><link=\"rulebook-first_strike\">First Strike</link></u> (<u><link=\"rulebook-hatred\">Hatred</link></u> (towards units with a Grudge Marker))."
   },
   {
@@ -2949,37 +2961,79 @@
     "Description": "Riddle of the Lamassu: During the opponent's Pre-game Selections, the opponent must choose 'Power' or 'Wisdom'.\n\n • Wisdom: immediately choose up to two units from the opponent's ArmyList: the chosen units begin the game with an Incendiary Marker."
   },
   {
-    "Id": "orison of s h ielding/koe - blessing tokens",
-    "Name": "Orison of S h ielding",
+    "Id": "orison of s h ielding-a/koe - blessing tokens",
+    "Name": "Orison of S h ielding-A",
     "Type": "Card",
     "Attributes": {
       "Level": "1",
       "Duration": "1 Turn",
       "Type": "Blessing"
     },
-    "Description": "The target gains Aegis (5+).\n\n\nAdd an additional coloured token next to the spell token.\nKoE player own turn: white token\nOpponent turn: purple token"
+    "Description": "The target gains Aegis (5+).\n\nA = KoE player's turn - grey token"
   },
   {
-    "Id": "orison of s t riking/koe - blessing tokens",
-    "Name": "Orison of S t riking",
+    "Id": "orison of s t riking-a/koe - blessing tokens",
+    "Name": "Orison of S t riking-A",
     "Type": "Card",
     "Attributes": {
       "Level": "2",
       "Duration": "1 Turn",
       "Type": "Blessing"
     },
-    "Description": "The target gains +2 Off, Magical Attacks, and ignore Parry.\nModel parts with Mount are not affected.\n\n\nAdd an additional coloured token next to the spell token.\nKoE player own turn: white token\nOpponent turn: purple token"
+    "Description": "The target gains +2 Off, Magical Attacks, and ignore Parry.\nModel parts with Mount are not affected.\n\nA = KoE player's turn - grey token"
   },
   {
-    "Id": "orison of discipline/koe - blessing tokens",
-    "Name": "Orison of Discipline",
+    "Id": "orison of discipline-a/koe - blessing tokens",
+    "Name": "Orison of Discipline-A",
     "Type": "Card",
     "Attributes": {
       "Level": "3",
       "Duration": "1 Turn",
       "Type": "Blessing"
     },
-    "Description": "The target's Discipline is set to 9.\n\n\nAdd an additional coloured token next to the spell token.\nKoE player own turn: white token\nOpponent turn: purple token"
+    "Description": "The target's Discipline is set to 9.\n\nA = KoE player's turn - grey token"
+  },
+  {
+    "Id": "orison of s h ielding-b/koe - blessing tokens",
+    "Name": "Orison of S h ielding-B",
+    "Type": "Card",
+    "Attributes": {
+      "Level": "1",
+      "Duration": "1 Turn",
+      "Type": "Blessing"
+    },
+    "Description": "The target gains Aegis (5+).\n\nB = opponent player's turn - teal token",
+    "UIConfig": {
+      "Color": "#75B5BA"
+    }
+  },
+  {
+    "Id": "orison of s t riking-b/koe - blessing tokens",
+    "Name": "Orison of S t riking-B",
+    "Type": "Card",
+    "Attributes": {
+      "Level": "2",
+      "Duration": "1 Turn",
+      "Type": "Blessing"
+    },
+    "Description": "The target gains +2 Off, Magical Attacks, and ignore Parry.\nModel parts with Mount are not affected.\n\nB = opponent player's turn - teal token",
+    "UIConfig": {
+      "Color": "#75B5BA"
+    }
+  },
+  {
+    "Id": "orison of discipline-b/koe - blessing tokens",
+    "Name": "Orison of Discipline-B",
+    "Type": "Card",
+    "Attributes": {
+      "Level": "3",
+      "Duration": "1 Turn",
+      "Type": "Blessing"
+    },
+    "Description": "The target's Discipline is set to 9.\n\nB = opponent player's turn - teal token",
+    "UIConfig": {
+      "Color": "#75B5BA"
+    }
   },
   {
     "Id": "goblin gardens - field/ong - goblin gardens",
