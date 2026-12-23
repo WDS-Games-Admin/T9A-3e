@@ -532,6 +532,51 @@
            ]
   },
   {
+    "Id":  "StatlineGlobalVcVampireCountColossalZombieDragon",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Cha":  "7",
+               "Mob":  "7",
+               "Dis":  "9",
+               "Hgt":  "5",
+               "Rsr":  "1"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-autonomous"
+             },
+             {
+               "Id":  "vc-awaken",
+               "Info":  "(Zombies)"
+             },
+             {
+               "Id":  "rulebook-fearless"
+             },
+             {
+               "Id":  "rulebook-fly"
+             },
+             {
+               "Id":  "vc-meeting_of_minds"
+             },
+             {
+               "Id":  "rulebook-solitary"
+             },
+             {
+               "Id":  "rulebook-swiftstride"
+             },
+             {
+               "Id":  "rulebook-terror"
+             },
+             {
+               "Id":  "rulebook-undead"
+             },
+             {
+               "Id":  "rulebook-unstable"
+             }
+           ]
+  },
+  {
     "Id":  "StatlineDefensiveVcZombieDragon",
     "Name":  "",
     "Type":  "Statline",
@@ -575,6 +620,62 @@
              },
              {
                "Id":  "rule_tag_zombie"
+             },
+             {
+               "Id":  "rule_tag_beast"
+             },
+             {
+               "Id":  "rule_tag_dragon"
+             },
+             {
+               "Id":  "rule_tag_mount"
+             },
+             {
+               "Id":  "rule_tag_zombie"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineDefensiveVcVampireCountColossalZombieDragon",
+    "Name":  "",
+    "Type":  "Statline",
+    "Attributes":  {
+               "HP":  "8",
+               "Def":  "5",
+               "Res":  "6",
+               "Arm":  "4+",
+               "Aeg":  "-"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-distracting",
+               "Info":  "(1)"
+             },
+             {
+               "Id":  "rulebook-regeneration",
+               "Info":  "(6+)"
+             }
+           ]
+  },
+  {
+    "Id":  "StatlineMountVcVampireCountColossalZombieDragon",
+    "Name":  "Colossal Zombie Dragon",
+    "Type":  "Statline",
+    "Attributes":  {
+               "Att":  "6",
+               "Off":  "5",
+               "Str":  "7",
+               "AP":  "4",
+               "Agi":  "2"
+             },
+    "Children":  [
+             {
+               "Id":  "rulebook-breath_attack",
+               "Info":  "(Str 3, AP 2)"
+             },
+             {
+               "Id":  "rulebook-stomp_attack",
+               "Info":  "(D6)"
              },
              {
                "Id":  "rule_tag_beast"

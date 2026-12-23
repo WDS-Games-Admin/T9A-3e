@@ -161,12 +161,6 @@
                "Id":  "rulebook-light_troops"
              },
              {
-               "Id":  "sa-mentor"
-             },
-             {
-               "Id":  "rulebook-stand_behind"
-             },
-             {
                "Id":  "rulebook-strider",
                "Info":  "(Water Terrain)"
              }
@@ -189,7 +183,7 @@
     "Name":  "Caiman Veteran",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "3",
+               "Att":  "4",
                "Off":  "5",
                "Str":  "5",
                "AP":  "2",
@@ -197,7 +191,10 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-fight_in_extra_rank"
+               "Id":  "rulebook-weapon_master"
+             },
+             {
+               "Id":  "sa-tooth_and_claw"
              },
              {
                "Id":  "rule_tag_caiman"
@@ -208,7 +205,7 @@
            ]
   },
   {
-    "Id":  "StatlineGlobalSaCaimanVeteranCombatArtist",
+    "Id":  "StatlineGlobalSaCaimanVeteranSkinkMentor",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -230,25 +227,22 @@
              },
              {
                "Id":  "rulebook-exclusive",
-                 "Info": "(Skink Warriors)"
+               "Info":  "(Skink Warriors, Caiman Warriors)"
              },
              {
                "Id":  "rulebook-light_troops"
              },
              {
-               "Id":  "sa-mentor"
-             },
-             {
-               "Id":  "rulebook-stand_behind"
-             },
-             {
                "Id":  "rulebook-strider",
                "Info":  "(Water Terrain)"
+             },
+             {
+               "Id":  "rulebook-war_platform"
              }
            ]
   },
   {
-    "Id":  "StatlineGlobalSaCaimanVeteranCombatMaster",
+    "Id":  "StatlineGlobalSaCaimanVeteranTeguMentor",
     "Name":  "",
     "Type":  "Statline",
     "Attributes":  {
@@ -260,6 +254,9 @@
              },
     "Children":  [
              {
+               "Id":  "rulebook-assigned"
+             },
+             {
                "Id":  "sa-communal_bond"
              },
              {
@@ -267,20 +264,17 @@
              },
              {
                "Id":  "rulebook-exclusive",
-                 "Info": "(Caiman Elders)"
+               "Info":  "(Tegu Warriors, Caiman Elders)"
              },
              {
                "Id":  "rulebook-light_troops"
              },
              {
-               "Id":  "sa-mentor"
-             },
-             {
-               "Id":  "rulebook-stand_behind"
-             },
-             {
                "Id":  "rulebook-strider",
                "Info":  "(Water Terrain)"
+             },
+             {
+               "Id":  "rulebook-war_platform"
              }
            ]
   },
@@ -297,26 +291,16 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-assigned"
-             },
-             {
                "Id":  "sa-communal_bond"
              },
              {
                "Id":  "rulebook-disciplined"
              },
              {
-               "Id":  "rulebook-exclusive",
-                 "Info": "(Tegu Warriors)"
-             },
-             {
                "Id":  "rulebook-light_troops"
              },
              {
-               "Id":  "sa-mentor"
-             },
-             {
-               "Id":  "rulebook-stand_behind"
+               "Id":  "rulebook-solitary"
              },
              {
                "Id":  "rulebook-strider",
@@ -325,11 +309,11 @@
            ]
   },
   {
-    "Id":  "StatlineOffensiveSaCaimanVeteranCombatArtist",
+    "Id":  "StatlineOffensiveSaCaimanVeteranSkinkMentor",
     "Name":  "Caiman Veteran",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "3",
+               "Att":  "4",
                "Off":  "5",
                "Str":  "5",
                "AP":  "2",
@@ -337,7 +321,10 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-fight_in_extra_rank"
+               "Id":  "rulebook-weapon_master"
+             },
+             {
+               "Id":  "rulebook-halberd"
              },
              {
                "Id":  "sa-tooth_and_claw"
@@ -351,11 +338,11 @@
            ]
   },
   {
-    "Id":  "StatlineOffensiveSaCaimanVeteranCombatMaster",
+    "Id":  "StatlineOffensiveSaCaimanVeteranTeguMentor",
     "Name":  "Caiman Veteran",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "3",
+               "Att":  "4",
                "Off":  "5",
                "Str":  "5",
                "AP":  "2",
@@ -363,16 +350,10 @@
              },
     "Children":  [
              {
-               "Id":  "rulebook-fight_in_extra_rank"
-             },
-             {
                "Id":  "rulebook-weapon_master"
              },
              {
                "Id":  "rulebook-great_weapon"
-             },
-             {
-               "Id":  "rulebook-halberd"
              },
              {
                "Id":  "sa-tooth_and_claw"
@@ -390,16 +371,13 @@
     "Name":  "Caiman Veteran",
     "Type":  "Statline",
     "Attributes":  {
-               "Att":  "3",
+               "Att":  "5",
                "Off":  "5",
                "Str":  "5",
                "AP":  "2",
                "Agi":  "2"
              },
     "Children":  [
-             {
-               "Id":  "rulebook-fight_in_extra_rank"
-             },
              {
                "Id":  "rulebook-weapon_master"
              },

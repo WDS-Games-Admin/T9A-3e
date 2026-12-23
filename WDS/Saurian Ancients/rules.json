@@ -69,25 +69,13 @@
     "Id": "sa-closely_guarded",
     "Name": "Closely Guarded",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Caiman Elders, Tegu Guards, Tegu Warriors)</link></u>, <u><link=\"rulebook-stand_behind\">Stand Behind</link></u>, <u><link=\"rulebook-strider\">Strider</link></u>, and <b>War10000 Platform</b>. Enemy models Engaged with the front of the Anurarch Archmage's unit cannot allocate attacks versus that model as long as there are 5 or more Rank-and-File models in the unit."
-  },
-  {
-    "Id": "sa-combat_artist",
-    "Name": "Combat Artist",
-    "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Skink Warriors)</link></u>, and and its base size is changed to 40×40mm.\nThe ‘Caiman Mentor’ model part gains <u><link=\"sa-tooth_and_claw\">Tooth and Claw</link></u>."
+    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Caiman Elders, Tegu Guards, Tegu Warriors)</link></u>, <u><link=\"rulebook-stand_behind\">Stand Behind</link></u>, <u><link=\"rulebook-strider\">Strider</link></u>, and <u><link=\"rulebook-war_platform\">War Platform</link></u>. Enemy models Engaged with the front of the Anurarch Archmage's unit cannot allocate attacks versus that model as long as there are 5 or more Rank-and-File models in the unit."
   },
   {
     "Id": "sa-combat_legend",
     "Name": "Combat Legend",
     "Type": "Rule",
-    "Description": "The 'Caiman Mentor' model part gains <u><link=\"rulebook-solitary\">Solitary</link></u>, +1 Att, as well as Great Weapon and a Halberd.\nWhile the 'Caiman Mentor' model part is using a Melee Weapon without a Weapon Enchantment, add the following rules to the weapon, depending on the weapon used:\n-   <u><link=\"rulebook-great_weapon\">Great Weapon</link></u>: +1 to wound.\n-   <u><link=\"rulebook-halberd\">Halberd</link></u>: <u><link=\"rulebook-distracting\">Distracting</link></u>.\n-   <u><link=\"sa-tooth_and_claw\">Tooth and Claw</link></u>: +1 Att."
-  },
-  {
-    "Id": "sa-combat_master",
-    "Name": "Combat Master",
-    "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u> and <u><link=\"rulebook-exclusive\">Exclusive (Tegu Warriors)</link></u>.\nThe 'Caiman Mentor' model part gains <u><link=\"rulebook-weapon_master\">Weapon Master</link></u>, and <u><link=\"rulebook-great_weapon\">Great Weapon</link></u>, <u><link=\"rulebook-halberd\">Halberd</link></u>, and <u><link=\"sa-tooth_and_claw\">Tooth and Claw</link></u>."
+    "Description": "The model gains +1 Att, <u><link=\"rulebook-halberd\">Halberd</link></u>, <u><link=\"rulebook-great_weapon\">Great Weapon</link></u> and <u><link=\"rulebook-solitary\">Solitary</link></u>. While the model part is using a Melee Weapon without a Weapon Enchantment, add the following rules to the weapon, depending on the weapon used:\n-   <u><link=\"rulebook-great_weapon\">Great Weapon</link></u>: +1 to wound.\n-   <u><link=\"rulebook-halberd\">Halberd</link></u>: <u><link=\"rulebook-distracting\">Distracting</link></u> (1).\n-   <u><link=\"sa-tooth_and_claw\">Tooth and Claw</link></u>: +1 Att."
   },
   {
     "Id": "sa-communal_bond",
@@ -240,12 +228,6 @@
     "Description": "While joined to a unit consisting entirely of Height 1 <i>Skinks</i>, the unit gains <u><link=\"rulebook-feigned_flight\">Feigned Flight</link></u>,<u><link=\"rulebook-hit_and_run\"> Hit and Run</link></u>, and <u><link=\"rulebook-vanguard\">Vanguard</link></u>."
   },
   {
-    "Id": "sa-mentor",
-    "Name": "Mentor",
-    "Type": "Rule",
-    "Description": "No more than two models with <u><link=\"mentor\">Mentor</link></u> can ever be joined to the same unit."
-  },
-  {
     "Id": "sa-monolith_of_vitalism",
     "Name": "Monolith of Vitalism",
     "Type": "Rule",
@@ -321,13 +303,13 @@
     "Id": "sa-shoot_spikes",
     "Name": "Shoot Spikes",
     "Type": "Rule",
-    "Description": "Range 12\", Shots 4, Str 5, AP 2, Quick to Fire."
+    "Description": "Aim (3+), Range 12\", Shots 4, Str 5, AP 2, <u><link=\"rulebook-quick_to_fire\">Quick to Fire</link></u>, <u><link=\"rulebook-stand_and_shoot\">Stand and Shoot</link></u>."
   },
   {
     "Id": "sa-skink_mentor",
     "Name": "Skink Mentor",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Skink Warriors, Caiman Warriors)</link></u>, and <b>War10000 Platform</b>, a <u><link=\"rulebook-halberd\">Halberd</link></u> and its base size is changed to 40x40 mm."
+    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Skink Warriors, Caiman Warriors)</link></u>, <u><link=\"rulebook-war_platform\">War Platform</link></u>, <u><link=\"rulebook-halberd\">Halberd</link></u>, and its base size is changed to 40x40 mm."
   },
   {
     "Id": "sa-spearback",
@@ -381,7 +363,7 @@
     "Id": "sa-tegu_mentor",
     "Name": "Tegu Mentor",
     "Type": "Rule",
-    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Tegu Warriors, Caiman Elders)</link></u>, and <b>War10000 Platform</b>, as well as a <u><link=\"rulebook-great_weapon\">Great Weapon</link></u>."
+    "Description": "The model gains <u><link=\"rulebook-assigned\">Assigned</link></u>, <u><link=\"rulebook-exclusive\">Exclusive (Tegu Warriors, Caiman Elders)</link></u>, <u><link=\"rulebook-war_platform\">War Platform</link></u>, <u><link=\"rulebook-great_weapon\">Great Weapon</link></u>."
   },
   {
     "Id": "sa-tooth_and_claw",
@@ -405,7 +387,7 @@
     "Id": "sa-venomous_fortress",
     "Name": "Venomous Fortress",
     "Type": "Rule",
-    "Description": "The model's base size is changed to 60×100 mm, it gains 6 additional Skink Riders, <b>War10000 Platform</b> and <u><link=\"rulebook-exclusive\">Exclusive (Skink Warriors, Skink Hunters)</link></u> and it loses <u><link=\"rulebook-stubborn\">Stubborn</link></u>.\nModel parts with <i>Skink</i> in the bearer's unit benefit from <u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>."
+    "Description": "The model's base size is changed to 60×100 mm, it gains 6 additional Skink Riders, <u><link=\"rulebook-war_platform\">War Platform</link></u> and <u><link=\"rulebook-exclusive\">Exclusive (Skink Warriors, Skink Hunters)</link></u> and it loses <u><link=\"rulebook-stubborn\">Stubborn</link></u>.\nModel parts with <i>Skink</i> in the bearer's unit benefit from <u><link=\"rulebook-poison_attacks\">Poison Attacks</link></u>."
   },
   {
     "Id": "sa-violence_of_the_storm",
